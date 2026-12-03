@@ -9,7 +9,7 @@ export default defineConfig({
     port: 3007,
     proxy: {
       '/api': {
-        target: 'http://211.189.207.75:3000',
+        target: 'https://slot.dainchat.com',
         changeOrigin: true,
       }
     }
