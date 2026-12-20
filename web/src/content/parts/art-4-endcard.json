@@ -1,0 +1,32 @@
+{
+  "id": "art-4-endcard",
+  "title": "로고 엔드카드와 완성",
+  "summary": "5분",
+  "slides": [
+    {
+      "id": "art-4-endcard-1",
+      "title": "로고 엔드카드",
+      "notes": [
+        {
+          "n": 1,
+          "head": "최종 재생",
+          "body": "강사가 먼저 시연해요. 같은 프롬프트의 자료와 제품을 내 것으로 바꿔 실행하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s4/finished-ad.mp4"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "제공한 로고 원본과 승인된 짧은 문구로 Remotion 엔드카드를 만들어 주세요. 마지막 화면에서 로고와 글자가 읽히고 잘리지 않는지 확인하고, 음악이 갑자기 끊기지 않게 해 주세요. 완성본이 30초인지 확인한 뒤 product-ad-30s.mp4로 렌더하고 저장 위치를 알려 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

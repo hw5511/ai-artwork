@@ -1,22 +1,19 @@
 {
   "step": 4,
-  "title": "4회차 내 이야기로 만드는 30초 멀티샷 영상",
+  "title": "4회차 제품 광고 30초",
   "hours": "2시간",
   "goal": "",
   "topics": [],
   "practice": "",
   "parts": [
-    "art-4-1",
-    "art-4-2",
-    "art-4-3",
-    "art-4-4",
-    "art-4-5",
-    "art-4-6",
-    "art-4-7",
-    "art-4-8",
-    "art-4-9",
-    "art-4-10",
-    "art-4-11",
-    "art-4-12"
+    "art-4-planning",
+    "art-4-reference",
+    "art-4-treatment",
+    "art-4-storyboard",
+    "art-4-direction",
+    "art-4-product",
+    "art-4-edit",
+    "art-4-endcard",
+    "art-4-next"
   ]
 }
