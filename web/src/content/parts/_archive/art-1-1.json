@@ -1,0 +1,93 @@
+{
+  "id": "art-1-1",
+  "title": "Comfy 가입",
+  "slides": [
+    {
+      "title": "Comfy Cloud 로그인",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session1/step1/comfy-cloud-login.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 8,
+            "y": 8
+          },
+          {
+            "n": 2,
+            "x": 8,
+            "y": 39
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Comfy Cloud",
+          "body": "브라우저의 ComfyUI · 계정에 워크플로우·결과 연결"
+        },
+        {
+          "n": 2,
+          "head": "Sign up here",
+          "body": "가입 화면으로 이동"
+        }
+      ],
+      "id": "art-1-1-1"
+    },
+    {
+      "title": "Comfy 계정",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session1/step1/comfy-cloud-signup.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 15,
+            "y": 50
+          },
+          {
+            "n": 2,
+            "x": 15,
+            "y": 59
+          },
+          {
+            "n": 3,
+            "x": 32,
+            "y": 66
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Google 가입",
+          "body": "SIGN UP WITH GOOGLE 선택"
+        },
+        {
+          "n": 2,
+          "head": "GitHub 가입",
+          "body": "SIGN UP WITH GITHUB 선택"
+        },
+        {
+          "n": 3,
+          "head": "이메일 가입",
+          "body": "Use email instead 선택"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://cloud.comfy.org/",
+            "text": "Comfy Cloud"
+          }
+        ]
+      },
+      "id": "art-1-1-2"
+    }
+  ],
+  "summary": "Comfy 계정 생성과 Cloud 작업 화면 진입"
+}
