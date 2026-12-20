@@ -1,0 +1,62 @@
+{
+  "id": "art-7-choice",
+  "title": "내 작품 정하기",
+  "summary": "10분 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "작품과 레퍼런스",
+      "template": "table",
+      "columns": [
+        "확인 항목",
+        "남길 것"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "광고",
+            "제품과 전할 말"
+          ]
+        },
+        {
+          "cells": [
+            "숏드라마",
+            "인물과 사건"
+          ]
+        },
+        {
+          "cells": [
+            "레퍼런스",
+            "작품 한 편"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "작품 한 줄",
+          "body": "강사가 한 줄을 먼저 써요. 그다음 내 광고나 숏드라마 중 하나를 골라 적어요."
+        }
+      ],
+      "id": "art-7-choice-1",
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "제가 고른 작품 유형, 제품이나 로그라인 한 줄, 레퍼런스 링크를 물어봐 주세요. 광고라면 30초로, 숏드라마라면 한 화 분량으로 잡고 work-brief.md에 저장해 주세요. 레퍼런스는 대한민국광고대상 수상 광고나 비글루 페스티벌 작품 한 편만 넣어 주세요."
+          },
+          {
+            "kind": "link",
+            "href": "https://adawards.ad.co.kr/",
+            "text": "대한민국광고대상"
+          },
+          {
+            "kind": "link",
+            "href": "https://vigshot.com/ko/contests/2026-short-drama-festival",
+            "text": "비글루 페스티벌"
+          }
+        ]
+      }
+    }
+  ]
+}

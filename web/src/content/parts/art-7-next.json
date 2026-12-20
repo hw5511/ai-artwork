@@ -1,0 +1,52 @@
+{
+  "id": "art-7-next",
+  "title": "다음 시간 준비",
+  "summary": "수업 전 확인 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "수정 컷과 히어로 컷",
+      "template": "table",
+      "columns": [
+        "확인 항목",
+        "남길 것"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "수정 후보",
+            "컷 번호 · 시각 · 문제"
+          ]
+        },
+        {
+          "cells": [
+            "유료 검토",
+            "히어로 컷 한 개"
+          ]
+        },
+        {
+          "cells": [
+            "가져올 파일",
+            "Remotion · case-board.md"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "다음 작업 목록",
+          "body": "강사가 한 컷의 문제를 시각으로 적어요. 나도 고칠 컷과 유료 모델을 검토할 한 컷을 골라 와요."
+        }
+      ],
+      "id": "art-7-next-1",
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "practice-rough.mp4와 cut-list.md를 대조해 고칠 컷의 번호·시작과 끝 시각·문제를 fix-list.md에 적어 주세요. 유료 모델을 검토할 히어로 컷은 하나만 별도로 적고, 이번에는 생성하지 마세요. Remotion 프로젝트와 case-board.md의 위치도 같이 적어 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
