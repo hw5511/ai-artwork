@@ -1,20 +1,16 @@
 {
   "step": 3,
-  "title": "3회차 Codex와 Comfy CLI",
+  "title": "3회차 소리와 편집, 15초 쇼츠",
   "hours": "2시간",
   "goal": "",
   "topics": [],
   "practice": "",
   "parts": [
-    "art-3-1",
-    "art-3-2",
-    "art-3-3",
-    "art-3-4",
-    "art-3-5",
-    "art-3-6",
-    "art-3-7",
-    "art-3-8",
-    "art-3-9",
-    "art-3-10"
+    "art-3-skills",
+    "art-3-voice",
+    "art-3-music",
+    "art-3-sound",
+    "art-3-short",
+    "art-3-next"
   ]
 }

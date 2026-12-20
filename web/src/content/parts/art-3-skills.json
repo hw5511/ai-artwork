@@ -1,0 +1,37 @@
+{
+  "id": "art-3-skills",
+  "title": "스킬 설치",
+  "summary": "earshot과 Remotion 준비",
+  "slides": [
+    {
+      "id": "art-3-skills-1",
+      "title": "earshot · Remotion 설치",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/codex-skills.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Remotion 먼저",
+          "body": "Remotion 설치를 먼저 보내세요. 설치가 도는 동안 다른 대화에서 소리 실습을 시작하세요."
+        },
+        {
+          "n": 2,
+          "head": "earshot 준비",
+          "body": "효과음 실습 전에는 earshot의 검사 결과를 확인해요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "공식 저장소의 안내에 따라 Remotion 스킬(https://www.remotion.dev/docs/ai/skills)부터 설치하고, 이어 earshot(https://github.com/Leonxlnx/earshot) 스킬을 설치해 주세요. 이 작업 폴더에서 두 스킬을 읽고 실행할 수 있게 필요한 프로그램과 패키지를 설정해 주세요. 설치 후 각 스킬이 인식되는지와 간단한 실행 검사가 통과하는지 확인하고, 제가 직접 해야 할 로그인이나 승인이 있다면 그 단계만 알려 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
