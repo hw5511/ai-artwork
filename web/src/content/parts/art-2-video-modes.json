@@ -1,0 +1,236 @@
+{
+  "id": "art-2-video-modes",
+  "title": "영상 생성 4가지 방식",
+  "summary": "T2V · I2V · FLF2V 는 LTX 로, R2V 는 MiniMax 로컬 모델로 목적에 맞게 선택합니다.",
+  "slides": [
+    {
+      "id": "art-2-video-modes-1",
+      "title": "영상 방식과 로컬 모델",
+      "template": "table",
+      "columns": [
+        "방식",
+        "입력 자료",
+        "사용 상황",
+        "로컬 모델"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "T2V",
+            "글",
+            "새 장면 바로 생성",
+            "LTX"
+          ]
+        },
+        {
+          "cells": [
+            "I2V",
+            "글 + 첫 이미지",
+            "이미지에서 움직임 시작",
+            "LTX"
+          ]
+        },
+        {
+          "cells": [
+            "FLF2V",
+            "글 + 첫 · 끝 이미지",
+            "시작과 끝 구도 고정",
+            "LTX"
+          ]
+        },
+        {
+          "cells": [
+            "R2V",
+            "글 + 레퍼런스",
+            "인물 · 물체 모습 유지",
+            "MiniMax"
+          ],
+          "highlight": true
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "LTX 담당 3가지",
+          "body": "글만으로 만드는 T2V, 첫 장면으로 시작하는 I2V, 시작과 끝을 연결하는 FLF2V 는 모두 로컬 LTX 모델로 빠르고 저렴하게 연습합니다."
+        },
+        {
+          "n": 2,
+          "head": "R2V 는 MiniMax 계열",
+          "body": "인물이나 소품 레퍼런스를 유지하는 R2V 로컬 모델은 현재 MiniMax 계열뿐입니다."
+        },
+        {
+          "n": 3,
+          "head": "사전 제공 자료",
+          "body": "실습에 필요한 시작 이미지, 끝 이미지, 레퍼런스 이미지는 수업 자료로 미리 제공합니다."
+        },
+        {
+          "n": "!",
+          "head": "방식 선택 기준",
+          "body": "첫 구도를 고정하려면 I2V 나 FLF2V 를, 같은 인물을 새 구도로 옮기려면 R2V 를 고르세요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-video-modes-2",
+      "title": "LTX와 MiniMax 템플릿",
+      "template": "compare",
+      "left": {
+        "label": "LTX-2.5 (T2V · I2V · FLF2V)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/comfy-ltx25-templates.jpg"
+        }
+      },
+      "right": {
+        "label": "MiniMax R2V (44.5GB · 42.9GB)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/comfy-minimax-r2v.jpg"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "LTX-2.5 로컬 템플릿",
+          "body": "LTX-2.5 는 I2V, T2V, FLF2V(56.9GB) 세 가지 로컬 템플릿이 모두 있어 기본 영상 연습에 적합합니다."
+        },
+        {
+          "n": 2,
+          "head": "MiniMax H3 로컬 R2V",
+          "body": "로컬 R2V 는 Pika H3 Flex(44.5GB)와 FastH3 OmniRef(42.9GB) 두 가지 MiniMax 계열 템플릿을 사용합니다."
+        },
+        {
+          "n": "!",
+          "head": "로컬과 유료 구분",
+          "body": "템플릿 정보에 모델 용량(GB)이 표시되면 로컬 모델이고, 용량 없이 크레딧만 뜨면 외부 유료 모델입니다."
+        }
+      ]
+    },
+    {
+      "id": "art-2-video-modes-3",
+      "title": "LTX 영상 생성 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "desktop",
+        "capture": "/lectures/images/session3/captures/cli-request.png",
+        "project": "artwork-s2",
+        "prompt": "Comfy CLI 로 로컬 LTX-2.5 I2V 템플릿을 써서, 이 폴더의 reference_apple_portrait.png 를 첫 프레임으로 5초짜리 720p 영상을 만들어 줘. 움직임은 빨간 사과를 천천히 들어 올려 한 입 베어 물고 미소 짓는 장면으로 해 줘.",
+        "badges": [
+          {
+            "n": 1,
+            "x": 94,
+            "y": 78
+          },
+          {
+            "n": 2,
+            "x": 8,
+            "y": 71
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "I2V 기본 요청",
+          "body": "오른쪽 실습 상자의 프롬프트를 복사해 Codex 에 붙여 넣으면 LTX-2.5 로 5초 영상을 생성합니다."
+        },
+        {
+          "n": 2,
+          "head": "T2V · FLF2V 응용",
+          "body": "첫 이미지 없이 시키면 T2V, 시작과 끝 이미지 2장을 넘기면 FLF2V 로 같은 방식대로 요청할 수 있습니다."
+        },
+        {
+          "n": "!",
+          "head": "연습 자료 준비",
+          "body": "오른쪽 아래에서 시작 이미지와 끝 이미지를 내려받아 작업 폴더에 넣어 두세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI 로 로컬 LTX-2.5 I2V 템플릿을 써서, 이 폴더의 reference_apple_portrait.png 를 첫 프레임으로 5초짜리 720p 영상을 만들어 줘. 움직임은 빨간 사과를 천천히 들어 올려 한 입 베어 물고 미소 짓는 장면으로 해 줘.",
+            "desc": "LTX-2.5 I2V 생성 프롬프트"
+          },
+          {
+            "kind": "copy",
+            "value": "Comfy CLI 로 로컬 LTX-2.5 FLF2V 템플릿을 써서, minimax_first.png 를 첫 프레임으로, minimax_last.png 를 마지막 프레임으로 이어 주는 5초 720p 공원 산책 영상을 만들어 줘.",
+            "desc": "LTX-2.5 FLF2V 생성 프롬프트"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/s2-20261220/reference_apple_portrait.png",
+            "text": "I2V 시작 이미지 (.png)"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step2/minimax_first.png",
+            "text": "FLF2V 첫 프레임 (.png)"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step2/minimax_last.png",
+            "text": "FLF2V 마지막 프레임 (.png)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-video-modes-4",
+      "title": "MiniMax R2V 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "desktop",
+        "capture": "/lectures/images/session3/captures/cli-request.png",
+        "project": "artwork-s2",
+        "prompt": "Comfy CLI 로 로컬 MiniMax R2V 템플릿(Pika H3 Flex 또는 FastH3 OmniRef)을 써서, 이 폴더의 minimax_subject.png 인물이 햇살 드는 공원 길을 걸어가는 5초 영상을 만들어 줘. 결과는 r2v_sample.mp4 로 저장해 줘.",
+        "badges": [
+          {
+            "n": 1,
+            "x": 94,
+            "y": 78
+          },
+          {
+            "n": 2,
+            "x": 8,
+            "y": 71
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "로컬 R2V 지정",
+          "body": "R2V 는 로컬 모델인 Pika H3 Flex(44.5GB) 나 FastH3 OmniRef(42.9GB) 를 명시해 유료 API 로 빠지지 않게 막습니다."
+        },
+        {
+          "n": 2,
+          "head": "인물 레퍼런스 전달",
+          "body": "미리 제공한 인물 이미지를 작업 폴더에 두면 Codex 가 같은 인물의 외모를 유지한 새 구도의 영상을 만듭니다."
+        },
+        {
+          "n": "!",
+          "head": "I2V 와의 차이",
+          "body": "I2V 는 사진의 첫 구도에서 그대로 이어지지만, R2V 는 인물의 특징만 가져와 새로운 구도로 시작합니다."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI 로 로컬 MiniMax R2V 템플릿(Pika H3 Flex 또는 FastH3 OmniRef)을 써서, 이 폴더의 minimax_subject.png 인물이 햇살 드는 공원 길을 걸어가는 5초 영상을 만들어 줘. 결과는 r2v_sample.mp4 로 저장해 줘.",
+            "desc": "MiniMax 로컬 R2V 프롬프트"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step2/minimax_subject.png",
+            "text": "R2V 인물 레퍼런스 (.png)"
+          }
+        ]
+      }
+    }
+  ]
+}
