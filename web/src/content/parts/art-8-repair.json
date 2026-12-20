@@ -1,0 +1,163 @@
+{
+  "id": "art-8-repair",
+  "title": "고칠 컷 다시 뽑기",
+  "summary": "25분 · 강사 시연 뒤 내 작품에 적용",
+  "slides": [
+    {
+      "id": "art-8-repair-1",
+      "title": "7회차 작업 파일",
+      "notes": [
+        {
+          "n": 1,
+          "head": "작업 복사본",
+          "body": "강사가 먼저 보여 줘요. 그다음 내 작업 폴더에서 같은 순서로 해 보세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "7회차 작업 폴더에서 practice-rough.mp4, fix-list.md, cut-list.md와 기존 Remotion 프로젝트를 찾아 주세요. 원본을 덮지 말고 같은 작업 폴더에 편집 사본을 만든 뒤, 찾지 못한 파일만 알려 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "table",
+      "columns": [
+        "파일",
+        "용도"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "practice-rough.mp4",
+            "연습본"
+          ]
+        },
+        {
+          "cells": [
+            "fix-list.md",
+            "수정 후보"
+          ]
+        },
+        {
+          "cells": [
+            "cut-list.md",
+            "컷 번호와 범위"
+          ]
+        },
+        {
+          "cells": [
+            "Remotion 프로젝트",
+            "편집 원본"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-8-repair-2",
+      "title": "교체 구간 표시",
+      "notes": [
+        {
+          "n": 1,
+          "head": "문제 프레임",
+          "body": "어색한 얼굴이나 손, 앞뒤가 끊긴 동작이 있는 프레임만 표시해요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "영상 분석 스킬로 practice-rough.mp4를 보고 fix-list.md의 수정 후보를 컷과 프레임으로 확인해 주세요. 앞뒤에 맞춰야 할 인물, 시선, 동작, 소품과 대사를 repair-plan.md에 적고 제가 고칠 컷을 확인할 때까지 생성하지 마세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/repair-plan.png"
+      }
+    },
+    {
+      "id": "art-8-repair-3",
+      "title": "승인 컷 재생성",
+      "notes": [
+        {
+          "n": 1,
+          "head": "같은 조건",
+          "body": "광고는 원래 시작 그림, 드라마는 원래 인물과 장소 참조를 다시 써요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "제가 승인한 문제 컷만 기존 길이와 화면 비율로 다시 만들어 주세요. 광고면 원래 시작 그림으로 LTX I2V, 드라마면 원래 인물과 장소 참조로 MiniMax R2V 싱글샷을 사용해 주세요. 무료로 실행 가능한 설정만 쓰고 결과는 컷 번호가 붙은 새 파일로 저장해 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/repair-generation.png"
+      }
+    },
+    {
+      "id": "art-8-repair-4",
+      "title": "앞뒤 컷 대조",
+      "notes": [
+        {
+          "n": 1,
+          "head": "연결 확인",
+          "body": "같은 시각에 멈춰 전후를 보고, 대사와 동작이 자연스럽게 이어지는 쪽을 골라요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "수정 전후 결과를 같은 시각에 맞춰 비교하고 앞뒤 컷을 포함한 검토본을 만들어 주세요. 얼굴, 손, 동작, 대사가 맞지 않으면 어떤 프레임이 문제인지 적고 편집은 바꾸지 마세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/repair-before-after.png"
+      }
+    },
+    {
+      "id": "art-8-repair-5",
+      "title": "Remotion 구간 교체",
+      "notes": [
+        {
+          "n": 1,
+          "head": "범위 고정",
+          "body": "바꾸기로 한 컷만 바꿔요. 전체 시간이나 나머지 컷은 그대로 둬요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Remotion 편집 사본에서 제가 고른 컷의 시작과 끝 프레임 사이만 새 파일로 교체해 주세요. 총 길이와 나머지 영상, 자막과 오디오는 유지하고 교체한 범위를 기록해 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/remotion-repair.png"
+      }
+    }
+  ]
+}
