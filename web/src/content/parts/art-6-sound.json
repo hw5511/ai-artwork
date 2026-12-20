@@ -1,0 +1,99 @@
+{
+  "id": "art-6-sound",
+  "title": "효과음과 배경음",
+  "summary": "15분",
+  "slides": [
+    {
+      "id": "art-6-sound-1",
+      "title": "대사와 추가 소리",
+      "notes": [
+        {
+          "n": 1,
+          "head": "대사 우선",
+          "body": "카페 장면에서 문종과 종이 소리가 대사를 가리지 않는지 들어요. 내 장면에서도 말하지 않는 구간부터 찾아요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "소리",
+        "출처",
+        "기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "대사",
+            "MiniMax H3",
+            "말 선명도"
+          ]
+        },
+        {
+          "cells": [
+            "효과음",
+            "earshot",
+            "동작과 시각 일치"
+          ]
+        },
+        {
+          "cells": [
+            "배경음",
+            "로컬 음악 모델",
+            "낮은 배경 레벨"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-sound-2",
+      "title": "효과음 선택",
+      "notes": [
+        {
+          "n": 1,
+          "head": "동작에 맞는 소리",
+          "body": "강사가 후보를 듣고 고르는 걸 본 뒤 내 장면에 맞는 소리를 골라요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/earshot-candidates.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "earshot 스킬을 사용해 내 영상에서 효과가 필요한 동작을 찾고 후보를 직접 들어 주세요. 동작에 맞고 사용 조건이 확인되는 소리만 골라 작업 폴더에 저장하고, 소리별 출처와 넣을 시각을 sound-plan.md에 적어 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-sound-3",
+      "title": "로컬 배경음",
+      "notes": [
+        {
+          "n": 1,
+          "head": "가사 없는 곡",
+          "body": "강사 예시처럼 대사의 분위기를 해치지 않는 곡을 만들어요. 소리가 겹치는 곳을 들어요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/music-local.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Comfy CLI로 이 환경에서 쓸 수 있는 로컬 음악 모델을 확인하고, 내 장면의 길이와 분위기에 맞는 가사 없는 배경음을 만들어 bgm.wav에 저장해 주세요. 유료 모델로 바꾸지 말고 모델 이름과 어울리는 구간을 sound-plan.md에 적어 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
