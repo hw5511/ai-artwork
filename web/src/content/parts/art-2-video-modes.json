@@ -51,23 +51,13 @@
       "notes": [
         {
           "n": 1,
-          "head": "LTX 담당 3가지",
-          "body": "글만으로 만드는 T2V, 첫 장면으로 시작하는 I2V, 시작과 끝을 연결하는 FLF2V 는 모두 로컬 LTX 모델로 빠르고 저렴하게 연습합니다."
+          "head": "LTX의 입력 자료",
+          "body": "글만 있으면 T2V, 시작 이미지가 있으면 I2V를 써요. 시작과 끝 이미지를 연결할 때는 FLF2V를 써요."
         },
         {
           "n": 2,
-          "head": "R2V 는 MiniMax 계열",
-          "body": "인물이나 소품 레퍼런스를 유지하는 R2V 로컬 모델은 현재 MiniMax 계열뿐입니다."
-        },
-        {
-          "n": 3,
-          "head": "사전 제공 자료",
-          "body": "실습에 필요한 시작 이미지, 끝 이미지, 레퍼런스 이미지는 수업 자료로 미리 제공합니다."
-        },
-        {
-          "n": "!",
-          "head": "방식 선택 기준",
-          "body": "첫 구도를 고정하려면 I2V 나 FLF2V 를, 같은 인물을 새 구도로 옮기려면 R2V 를 고르세요."
+          "head": "MiniMax 레퍼런스",
+          "body": "인물의 모습을 유지하되 시작 구도는 새로 잡고 싶으면 R2V를 써요."
         }
       ]
     },
@@ -76,7 +66,7 @@
       "title": "LTX와 MiniMax 템플릿",
       "template": "compare",
       "left": {
-        "label": "LTX-2.5 (T2V · I2V · FLF2V)",
+        "label": "LTX",
         "screen": {
           "kind": "shot",
           "src": "/shots/s2/comfy-ltx25-templates.jpg"
@@ -92,142 +82,239 @@
       "notes": [
         {
           "n": 1,
-          "head": "LTX-2.5 로컬 템플릿",
-          "body": "LTX-2.5 는 I2V, T2V, FLF2V(56.9GB) 세 가지 로컬 템플릿이 모두 있어 기본 영상 연습에 적합합니다."
+          "head": "LTX 템플릿",
+          "body": "T2V, I2V, FLF2V는 로컬 LTX를 선택하세요."
         },
         {
           "n": 2,
-          "head": "MiniMax H3 로컬 R2V",
-          "body": "로컬 R2V 는 Pika H3 Flex(44.5GB)와 FastH3 OmniRef(42.9GB) 두 가지 MiniMax 계열 템플릿을 사용합니다."
-        },
-        {
-          "n": "!",
-          "head": "로컬과 유료 구분",
-          "body": "템플릿 정보에 모델 용량(GB)이 표시되면 로컬 모델이고, 용량 없이 크레딧만 뜨면 외부 유료 모델입니다."
+          "head": "MiniMax 템플릿",
+          "body": "로컬 R2V는 MiniMax 계열 Pika H3 Flex(44.5GB)나 FastH3 OmniRef(42.9GB)를 골라요."
         }
       ]
     },
     {
-      "id": "art-2-video-modes-3",
-      "title": "LTX 영상 생성 요청",
-      "template": "screen",
-      "screen": {
-        "kind": "desktop",
-        "capture": "/lectures/images/session3/captures/cli-request.png",
-        "project": "artwork-s2",
-        "prompt": "Comfy CLI 로 로컬 LTX-2.5 I2V 템플릿을 써서, 이 폴더의 reference_apple_portrait.png 를 첫 프레임으로 5초짜리 720p 영상을 만들어 줘. 움직임은 빨간 사과를 천천히 들어 올려 한 입 베어 물고 미소 짓는 장면으로 해 줘.",
-        "badges": [
-          {
-            "n": 1,
-            "x": 94,
-            "y": 78
-          },
-          {
-            "n": 2,
-            "x": 8,
-            "y": 71
-          }
-        ]
-      },
+      "id": "art-2-video-modes-7",
+      "title": "Comfy Cloud 작업 순서",
+      "template": "table",
+      "columns": [
+        "시점",
+        "할 일"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "대기열 등록",
+            "짧은 영상부터"
+          ]
+        },
+        {
+          "cells": [
+            "영상 실행 중",
+            "다음 프롬프트 준비"
+          ]
+        }
+      ],
       "notes": [
         {
           "n": 1,
-          "head": "I2V 기본 요청",
-          "body": "오른쪽 실습 상자의 프롬프트를 복사해 Codex 에 붙여 넣으면 LTX-2.5 로 5초 영상을 생성합니다."
-        },
+          "head": "한 번에 한 영상",
+          "body": "Comfy Cloud는 한 번에 영상 하나를 실행해요. 짧은 것부터 대기열에 넣고 기다리는 동안 다음 지시를 적어 두세요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-video-modes-5",
+      "title": "T2V 실습",
+      "notes": [
         {
-          "n": 2,
-          "head": "T2V · FLF2V 응용",
-          "body": "첫 이미지 없이 시키면 T2V, 시작과 끝 이미지 2장을 넘기면 FLF2V 로 같은 방식대로 요청할 수 있습니다."
-        },
-        {
-          "n": "!",
-          "head": "연습 자료 준비",
-          "body": "오른쪽 아래에서 시작 이미지와 끝 이미지를 내려받아 작업 폴더에 넣어 두세요."
+          "n": 1,
+          "head": "T2V 실습",
+          "body": "글로 배경과 움직임을 정해요."
         }
       ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-t2v.png"
+      },
       "action": {
         "label": "실습",
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI 로 로컬 LTX-2.5 I2V 템플릿을 써서, 이 폴더의 reference_apple_portrait.png 를 첫 프레임으로 5초짜리 720p 영상을 만들어 줘. 움직임은 빨간 사과를 천천히 들어 올려 한 입 베어 물고 미소 짓는 장면으로 해 줘.",
-            "desc": "LTX-2.5 I2V 생성 프롬프트"
-          },
+            "value": "Comfy CLI로 로컬 LTX T2V 템플릿을 써서 바람에 나뭇잎이 흔들리는 공원 길을 720p 영상으로 만들어 t2v_sample.mp4로 저장해 줘.",
+            "desc": "T2V 실습"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-video-modes-3",
+      "title": "I2V 실습",
+      "notes": [
+        {
+          "n": 1,
+          "head": "I2V 실습",
+          "body": "첫 프레임 이미지에서 움직임을 이어 가요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-i2v.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI 로 로컬 LTX-2.5 FLF2V 템플릿을 써서, minimax_first.png 를 첫 프레임으로, minimax_last.png 를 마지막 프레임으로 이어 주는 5초 720p 공원 산책 영상을 만들어 줘.",
-            "desc": "LTX-2.5 FLF2V 생성 프롬프트"
+            "value": "Comfy CLI로 로컬 LTX I2V 템플릿을 써 줘. reference_apple_portrait.png를 첫 프레임으로 삼아 니트 상의를 입은 성인 인물이 사과를 천천히 들어 올리는 720p 영상을 만들고 i2v_sample.mp4로 저장해 줘.",
+            "desc": "I2V 실습"
           },
           {
             "kind": "download",
             "href": "/downloads/session2/s2-20261220/reference_apple_portrait.png",
-            "text": "I2V 시작 이미지 (.png)"
+            "text": "I2V 시작 이미지"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-video-modes-6",
+      "title": "FLF2V 실습",
+      "notes": [
+        {
+          "n": 1,
+          "head": "FLF2V 실습",
+          "body": "시작과 끝 이미지를 정해 두고 중간 움직임을 만들어요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-flf2v.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI로 로컬 LTX FLF2V 템플릿을 써 줘. minimax_first.png에서 시작해서 minimax_last.png로 이어지는 공원 산책 장면을 720p 영상으로 만들고 flf2v_sample.mp4로 저장해 줘.",
+            "desc": "FLF2V 실습"
           },
           {
             "kind": "download",
             "href": "/downloads/session2/step2/minimax_first.png",
-            "text": "FLF2V 첫 프레임 (.png)"
+            "text": "첫 프레임"
           },
           {
             "kind": "download",
             "href": "/downloads/session2/step2/minimax_last.png",
-            "text": "FLF2V 마지막 프레임 (.png)"
+            "text": "마지막 프레임"
           }
         ]
       }
     },
     {
       "id": "art-2-video-modes-4",
-      "title": "MiniMax R2V 요청",
-      "template": "screen",
-      "screen": {
-        "kind": "desktop",
-        "capture": "/lectures/images/session3/captures/cli-request.png",
-        "project": "artwork-s2",
-        "prompt": "Comfy CLI 로 로컬 MiniMax R2V 템플릿(Pika H3 Flex 또는 FastH3 OmniRef)을 써서, 이 폴더의 minimax_subject.png 인물이 햇살 드는 공원 길을 걸어가는 5초 영상을 만들어 줘. 결과는 r2v_sample.mp4 로 저장해 줘.",
-        "badges": [
-          {
-            "n": 1,
-            "x": 94,
-            "y": 78
-          },
-          {
-            "n": 2,
-            "x": 8,
-            "y": 71
-          }
-        ]
-      },
+      "title": "R2V 실습",
       "notes": [
         {
           "n": 1,
-          "head": "로컬 R2V 지정",
-          "body": "R2V 는 로컬 모델인 Pika H3 Flex(44.5GB) 나 FastH3 OmniRef(42.9GB) 를 명시해 유료 API 로 빠지지 않게 막습니다."
-        },
-        {
-          "n": 2,
-          "head": "인물 레퍼런스 전달",
-          "body": "미리 제공한 인물 이미지를 작업 폴더에 두면 Codex 가 같은 인물의 외모를 유지한 새 구도의 영상을 만듭니다."
-        },
-        {
-          "n": "!",
-          "head": "I2V 와의 차이",
-          "body": "I2V 는 사진의 첫 구도에서 그대로 이어지지만, R2V 는 인물의 특징만 가져와 새로운 구도로 시작합니다."
+          "head": "R2V 실습",
+          "body": "레퍼런스 속 인물의 모습은 유지하고 구도는 새로 만들어요."
         }
       ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-r2v.png"
+      },
       "action": {
         "label": "실습",
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI 로 로컬 MiniMax R2V 템플릿(Pika H3 Flex 또는 FastH3 OmniRef)을 써서, 이 폴더의 minimax_subject.png 인물이 햇살 드는 공원 길을 걸어가는 5초 영상을 만들어 줘. 결과는 r2v_sample.mp4 로 저장해 줘.",
-            "desc": "MiniMax 로컬 R2V 프롬프트"
+            "value": "Comfy CLI로 로컬 MiniMax 계열 Pika H3 Flex나 FastH3 OmniRef의 R2V 템플릿을 써 줘. minimax_subject.png의 옷차림과 인물 특징을 유지하면서 햇살 드는 공원을 걷는 장면을 새 구도로 만들고, 720p 영상으로 뽑아 r2v_sample.mp4로 저장해 줘.",
+            "desc": "R2V 실습"
           },
           {
             "kind": "download",
             "href": "/downloads/session2/step2/minimax_subject.png",
-            "text": "R2V 인물 레퍼런스 (.png)"
+            "text": "인물 레퍼런스"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-video-modes-8",
+      "title": "해상도별 영상 비교",
+      "template": "compare",
+      "left": {
+        "label": "480p · 13분 00초",
+        "screen": {
+          "kind": "video",
+          "src": "/shots/s2/ltx-480p.mp4"
+        }
+      },
+      "right": {
+        "label": "720p · 14분 11초",
+        "screen": {
+          "kind": "video",
+          "src": "/shots/s2/ltx-720p.mp4"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "480p 측정",
+          "body": "같은 시드로 뽑아도 720p와 다른 영상이 나왔어요. 실습 PC에서 13분 00초 걸렸어요."
+        },
+        {
+          "n": 2,
+          "head": "720p 측정",
+          "body": "같은 PC의 720p는 14분 11초였어요. 이 실측에서는 480p가 싸고 빠른 미리보기가 아니었어요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-video-modes-9",
+      "title": "2초부터 갈라지는 프레임",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/ltx-frame-sheet.jpg"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "동일 시드 비교",
+          "body": "480p와 720p를 같은 시점에서 잘라 나란히 보세요. 2초부터 프레임이 달라져요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-video-modes-10",
+      "title": "720p 시드 고정",
+      "notes": [
+        {
+          "n": 1,
+          "head": "720p 시드 고정",
+          "body": "해상도와 시드를 고정한 채 프롬프트만 바꿔 두 결과를 비교하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-fixed-seed.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI로 로컬 LTX를 써서 아침 햇살이 드는 공원 길 장면을 처음부터 720p로 만들어 줘. 사용한 시드를 기록하고, 해상도와 시드 및 다른 설정은 그대로 둔 채 프롬프트의 빛을 아침 햇살에서 흐린 날로만 바꿔 다시 만들어 줘. 결과 파일을 각각 저장한 뒤 내가 고른 영상을 best_720p.mp4로 복사해 줘.",
+            "desc": "720p 시드 고정"
           }
         ]
       }

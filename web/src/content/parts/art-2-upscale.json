@@ -34,7 +34,7 @@
           "cells": [
             "영상",
             "RelayVSR 2x · 4x",
-            "5.2GB · 5.3GB",
+            "5.2GB",
             "로컬 우선"
           ]
         }
@@ -48,7 +48,7 @@
         {
           "n": 2,
           "head": "영상 업스케일",
-          "body": "720p 에서 고른 최종 영상만 로컬 SeedVR2 3B(4.0GB) 나 RelayVSR 2x(5.2GB) · 4x(5.3GB) 로 선명하게 키웁니다."
+          "body": "영상은 로컬 SeedVR2 3B(4.0GB)나 RelayVSR 2x · 4x(5.2GB)로 키워요."
         },
         {
           "n": "!",
@@ -69,7 +69,7 @@
         }
       },
       "right": {
-        "label": "RelayVSR (5.2GB · 5.3GB)",
+        "label": "RelayVSR (5.2GB)",
         "screen": {
           "kind": "shot",
           "src": "/shots/s2/comfy-relayvsr-templates.jpg"
@@ -78,18 +78,13 @@
       "notes": [
         {
           "n": 1,
-          "head": "SeedVR2 이미지 · 영상",
-          "body": "SeedVR2 는 이미지(3B 4.0GB · 7B 8.8GB)와 영상(3B 4.0GB) 템플릿이 따로 준비되어 있습니다."
+          "head": "SeedVR2 템플릿",
+          "body": "이미지용 3B와 7B, 영상용 3B 중에서 대상에 맞게 골라요."
         },
         {
           "n": 2,
-          "head": "RelayVSR 영상 전용",
-          "body": "RelayVSR 은 2배(5.2GB)와 4배(5.3GB) 영상 업스케일에 특화된 로컬 템플릿입니다."
-        },
-        {
-          "n": "!",
-          "head": "가벼운 용량",
-          "body": "두 계열 모두 4~9GB 대의 가벼운 로컬 모델이라 Comfy Cloud 에서 빠르게 실행됩니다."
+          "head": "RelayVSR 템플릿",
+          "body": "영상용 로컬 템플릿이에요. 2x나 4x를 고를 수 있어요."
         }
       ]
     },
@@ -98,38 +93,19 @@
       "title": "업스케일 실행 요청",
       "template": "screen",
       "screen": {
-        "kind": "desktop",
-        "capture": "/lectures/images/session3/captures/cli-request.png",
-        "project": "artwork-s2",
-        "prompt": "Comfy CLI 로 로컬 SeedVR2 3B 영상 업스케일 템플릿을 써서, 방금 고른 best_720p.mp4 를 2배 해상도로 업스케일해 줘. 결과는 best_upscaled.mp4 로 저장하고, 이미지 한 장(krea2_sample.png)도 SeedVR2 7B 로 업스케일해 줘.",
-        "badges": [
-          {
-            "n": 1,
-            "x": 94,
-            "y": 78
-          },
-          {
-            "n": 2,
-            "x": 8,
-            "y": 71
-          }
-        ]
+        "kind": "shot",
+        "src": "/shots/s2/codex-upscale.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "로컬 업스케일 지시",
-          "body": "오른쪽 실습 상자에서 프롬프트를 복사해 Codex 에 붙여 넣으세요. 영상은 SeedVR2 3B 나 RelayVSR 2x 로, 이미지는 SeedVR2 7B 로 키웁니다."
+          "head": "업스케일 전후 비교",
+          "body": "원본과 결과의 옷감이나 머리카락을 같은 확대율로 비교하세요."
         },
         {
           "n": 2,
-          "head": "유료 모델 전환",
-          "body": "최종 포트폴리오 이미지의 질감을 더 끌어올리고 싶으면 모델 이름만 유료 Nano Banana 3 로 바꿔 요청하세요."
-        },
-        {
-          "n": "!",
-          "head": "전후 비교 확인",
-          "body": "업스케일 전후 파일의 머리카락 결이나 옷 질감을 확대해서 선명도 차이를 확인해 보세요."
+          "head": "유료 이미지 선택지",
+          "body": "이미지에 유료 모델을 쓸 때는 Nano Banana 3를 지정하세요."
         }
       ],
       "action": {
@@ -137,13 +113,8 @@
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI 로 로컬 SeedVR2 3B 영상 업스케일 템플릿을 써서, 방금 고른 best_720p.mp4 를 2배 해상도로 업스케일해 줘. 결과는 best_upscaled.mp4 로 저장하고, 이미지 한 장(krea2_sample.png)도 SeedVR2 7B 로 업스케일해 줘.",
-            "desc": "SeedVR2 영상 · 이미지 업스케일 프롬프트"
-          },
-          {
-            "kind": "copy",
-            "value": "Comfy CLI 로 로컬 RelayVSR 2x 템플릿을 써서 best_720p.mp4 영상을 2배로 업스케일하고 best_relay2x.mp4 로 저장해 줘.",
-            "desc": "RelayVSR 2x 영상 업스케일 프롬프트"
+            "value": "Comfy CLI로 로컬 SeedVR2 7B로 krea2_sample.png를 업스케일하고, 로컬 RelayVSR 2x로 best_720p.mp4를 업스케일해 줘. 원본은 그대로 두고 결과를 krea2_upscaled.png와 best_upscaled.mp4로 저장해 줘.",
+            "desc": "업스케일 실행 요청"
           }
         ]
       }

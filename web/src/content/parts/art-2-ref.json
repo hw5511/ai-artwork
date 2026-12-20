@@ -36,38 +36,14 @@
       "title": "스타일 추출 요청",
       "template": "screen",
       "screen": {
-        "kind": "desktop",
-        "capture": "/lectures/images/session3/captures/cli-request.png",
-        "project": "artwork-s2",
-        "prompt": "이 폴더의 reference_apple_portrait.png 그림체를 분석해서 색감, 조명, 질감, 구도 특징을 영어 스타일 프롬프트로 style.txt 에 정리해 줘. 그다음 style.txt 스타일을 그대로 써서 창가 테이블 위에 놓인 유리컵 이미지를 1장 만들어 줘.",
-        "badges": [
-          {
-            "n": 1,
-            "x": 94,
-            "y": 78
-          },
-          {
-            "n": 2,
-            "x": 8,
-            "y": 71
-          }
-        ]
+        "kind": "shot",
+        "src": "/shots/s2/codex-reference.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "프롬프트 복사 입력",
-          "body": "오른쪽 실습 상자에서 문장을 복사해 Codex 입력창에 붙여 넣으세요. 레퍼런스 분석부터 스타일 저장, 새 이미지 생성까지 한 번에 진행합니다."
-        },
-        {
-          "n": 2,
-          "head": "작업 폴더 기준",
-          "body": "레퍼런스 이미지를 현재 프로젝트 폴더에 두면 Codex 가 바로 읽고 style.txt 파일도 같은 폴더에 만듭니다."
-        },
-        {
-          "n": "!",
-          "head": "스타일 조정",
-          "body": "결과가 어색하면 style.txt 의 색감이나 질감 단어만 고쳐서 다시 뽑아 보세요."
+          "head": "레퍼런스 첨부",
+          "body": "연습 이미지를 작업 폴더에 넣고 프롬프트를 붙여 넣으세요. 다음 이미지에도 같은 레퍼런스와 스타일 문장을 함께 줘요."
         }
       ],
       "action": {
@@ -75,64 +51,38 @@
         "items": [
           {
             "kind": "copy",
-            "value": "이 폴더의 reference_apple_portrait.png 그림체를 분석해서 색감, 조명, 질감, 구도 특징을 영어 스타일 프롬프트로 style.txt 에 정리해 줘. 그다음 style.txt 스타일을 그대로 써서 창가 테이블 위에 놓인 유리컵 이미지를 1장 만들어 줘.",
-            "desc": "스타일 추출 · 새 장면 생성 프롬프트"
+            "value": "작업 폴더의 reference_apple_portrait.png를 보고 색감, 조명, 질감, 구도 특징을 글로 풀어 style.txt에 저장해 줘. 이 레퍼런스와 style.txt의 스타일을 함께 참고해 창가 테이블 위 유리컵 이미지를 만들고 glass.png로 저장해 줘.",
+            "desc": "스타일 추출 요청"
           },
           {
             "kind": "download",
             "href": "/downloads/session2/s2-20261220/reference_apple_portrait.png",
-            "text": "연습용 레퍼런스 이미지 (.png)"
+            "text": "연습용 레퍼런스"
           }
         ]
       }
     },
     {
       "id": "art-2-ref-3",
-      "title": "스타일 추출과 로라 비교",
+      "title": "LoRA",
       "template": "table",
       "columns": [
-        "구분",
-        "GPT 스타일 추출",
-        "로라(LoRA)"
+        "용어",
+        "뜻"
       ],
       "rows": [
         {
           "cells": [
-            "역할",
-            "레퍼런스를 글로 정리",
-            "모델에 그림체 · 인물 덧입힘"
-          ]
-        },
-        {
-          "cells": [
-            "준비물",
-            "레퍼런스 이미지 1장",
-            "전용 파일 · 별도 학습"
-          ]
-        },
-        {
-          "cells": [
-            "2회차 실습",
-            "가능",
-            "없음"
+            "LoRA",
+            "모델에 그림체 · 인물을 덧입히는 작은 파일"
           ]
         }
       ],
       "notes": [
         {
           "n": 1,
-          "head": "로라 개념",
-          "body": "로라(LoRA)는 기본 모델에 그림체나 인물을 덧입히는 작은 파일입니다."
-        },
-        {
-          "n": 2,
-          "head": "실습 제외 이유",
-          "body": "Comfy 기본 요금제에서는 개인 로라를 올리기 어렵고, GPT 로 스타일을 글로 뽑아 쓰는 편이 훨씬 빠릅니다. 이번 과정에서는 개념만 알고 넘어갑니다."
-        },
-        {
-          "n": "!",
-          "head": "그림체 변경 대안",
-          "body": "GPT 특유의 그림체를 바꾸고 싶을 때는 다음 파트에서 Comfy 로컬 모델 Krea 2 를 사용하세요."
+          "head": "LoRA 뜻",
+          "body": "모델에 그림체 · 인물을 덧입히는 작은 파일이에요."
         }
       ]
     }

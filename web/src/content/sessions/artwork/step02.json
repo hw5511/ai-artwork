@@ -12,6 +12,9 @@
   ],
   "practice": "제공 프롬프트를 복사해 Codex 에 붙여 넣어 이미지와 720p 영상을 만들고 업스케일까지 마칩니다.",
   "parts": [
-    "art-2-ref"
+    "art-2-ref",
+    "art-2-krea2",
+    "art-2-video-modes",
+    "art-2-upscale"
   ]
 }
