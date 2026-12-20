@@ -1,6 +1,6 @@
 {
   "step": 1,
-  "title": "1회차 ComfyUI란?",
+  "title": "1회차 Comfy와 Codex 첫 작업",
   "hours": "2시간",
   "goal": "",
   "topics": [],
@@ -10,6 +10,7 @@
     "art-1-2",
     "art-1-3",
     "art-1-4",
-    "art-1-5"
+    "art-1-5",
+    "art-1-6"
   ]
 }

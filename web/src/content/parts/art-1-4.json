@@ -1,162 +1,97 @@
 {
   "id": "art-1-4",
-  "title": "SDXL base · Illustrious 비교",
+  "title": "Codex 설치와 기본 설정",
+  "summary": "ChatGPT 데스크톱에서 Codex로 작업 시작",
   "slides": [
     {
-      "title": "SDXL base · Illustrious",
-      "template": "table",
-      "columns": [
-        "항목",
-        "SDXL base",
-        "Illustrious"
-      ],
-      "rows": [
-        {
-          "cells": [
-            "종류",
-            "범용 베이스",
-            "SDXL 계열 일러스트"
-          ]
-        },
-        {
-          "cells": [
-            "모델 파일",
-            "sd_xl_base_1.0.safetensors",
-            "wai-illustrious-sdxl.safetensors"
-          ]
-        },
-        {
-          "cells": [
-            "이미지 크기",
-            "1024×1024",
-            "1024×1024"
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "n": "!",
-          "head": "비교 조건",
-          "body": "다운로드 JSON의 같은 프롬프트·시드 사용"
-        }
-      ],
-      "id": "art-1-4-settings"
-    },
-    {
       "id": "art-1-4-1",
-      "title": "체크포인트 선택",
-      "template": "compare",
-      "left": {
-        "label": "SDXL base",
-        "screen": {
-          "kind": "shot",
-          "src": "/lectures/images/session1/captures/sdxl-loader.png"
-        }
-      },
-      "right": {
-        "label": "WAI Illustrious",
-        "screen": {
-          "kind": "shot",
-          "src": "/lectures/images/session1/captures/illustrious-loader.png"
-        }
+      "title": "ChatGPT 데스크톱 설치",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/chatgpt-desktop-install.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "SDXL base",
-          "body": "체크포인트 파일명에서 모델 선택"
-        },
-        {
-          "n": 2,
-          "head": "WAI Illustrious",
-          "body": "같은 입력·크기로 모델 표현 비교"
-        },
-        {
-          "n": "!",
-          "head": "Cloud 모델명",
-          "body": "모델 목록의 별칭·말줄임 표시 확인"
+          "head": "설치 파일",
+          "body": "컴퓨터에 맞는 ChatGPT 데스크톱 앱을 내려받아 설치하세요."
         }
       ],
       "action": {
         "label": "실습",
         "items": [
           {
-            "kind": "copy",
-            "value": "A man in his 30s walking a golden retriever on a leash along a tree-lined path in a city park, sunny afternoon, natural light, photo",
-            "desc": "모델 비교 공통 프롬프트"
-          },
-          {
-            "kind": "copy",
-            "value": "30대 남성이 화창한 오후, 나무가 늘어선 도심 공원 길에서 골든리트리버의 목줄을 잡고 산책하는 모습. 자연광의 사진.",
-            "desc": "한국어 뜻"
-          },
-          {
-            "kind": "download",
-            "href": "/downloads/session1/step4/sdxl_vs_illustrious.json",
-            "text": "SDXL base와 Illustrious 비교 워크플로우 다운로드 (.json)"
+            "kind": "link",
+            "href": "https://chatgpt.com/download/",
+            "text": "ChatGPT 데스크톱"
           }
         ]
       }
     },
     {
-      "id": "art-1-4-prompt",
-      "title": "모델 비교 공통 프롬프트",
+      "id": "art-1-4-2",
+      "title": "로그인과 Codex 전환",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/lectures/images/session1/captures/model-shared-prompt.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 0,
-            "y": 42
-          }
-        ]
+        "src": "/shots/s1/codex-mode.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "공유 긍정 프롬프트",
-          "body": "두 체크포인트에 같은 공원 산책 문장 적용"
+          "head": "Codex 모드",
+          "body": "ChatGPT 계정으로 로그인한 뒤 Codex로 전환하세요."
         }
       ]
     },
     {
-      "title": "기존 수업 예시",
-      "template": "compare",
-      "left": {
-        "label": "SDXL base",
-        "screen": {
-          "kind": "shot",
-          "src": "/lectures/images/session1/step6/sdxl_1024.png"
-        }
-      },
-      "right": {
-        "label": "WAI Illustrious",
-        "screen": {
-          "kind": "shot",
-          "src": "/lectures/images/session1/step6/wai_illustrous.png"
-        }
+      "id": "art-1-4-3",
+      "title": "모든 권한",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-full-access.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "SDXL base 예시",
-          "body": "기존 수업의 사진 결과"
-        },
-        {
-          "n": 2,
-          "head": "WAI Illustrious 예시",
-          "body": "기존 수업의 일러스트 결과"
-        },
-        {
-          "n": "!",
-          "head": "서로 다른 조건",
-          "body": "프롬프트·시드가 다른 예시 · 동일 조건 비교와 구분"
+          "head": "Full access",
+          "body": "수업용 작업에서는 권한 메뉴에서 모든 권한을 선택하세요. 이 모드에서는 수업 폴더 밖도 접근할 수 있으니 부탁할 범위를 좁혀 적어요."
         }
-      ],
-      "id": "art-1-4-2"
+      ]
+    },
+    {
+      "id": "art-1-4-4",
+      "title": "작업 폴더 선택",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-folder-picker.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수업용 폴더",
+          "body": "수업용으로 만든 빈 폴더를 선택하세요. 이미지와 영상은 이 폴더에 모아요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-4-5",
+      "title": "작업 폴더 신뢰",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-folder-trust.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "폴더 확인",
+          "body": "방금 고른 수업용 폴더가 맞는지 확인한 뒤 신뢰를 선택하세요."
+        }
+      ]
     }
-  ],
-  "summary": "같은 프롬프트·설정에서 모델 표현 비교"
+  ]
 }

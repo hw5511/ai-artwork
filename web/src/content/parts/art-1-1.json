@@ -1,79 +1,21 @@
 {
   "id": "art-1-1",
-  "title": "Comfy 가입",
+  "title": "Comfy 가입과 둘러보기",
+  "summary": "Cloud 계정과 Comfy 앱 목록",
   "slides": [
     {
-      "title": "Comfy Cloud 로그인",
+      "id": "art-1-1-1",
+      "title": "Comfy Cloud 가입",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/lectures/images/session1/step1/comfy-cloud-login.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 8,
-            "y": 8
-          },
-          {
-            "n": 2,
-            "x": 8,
-            "y": 39
-          }
-        ]
+        "src": "/shots/s1/comfy-cloud-signup.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "Comfy Cloud",
-          "body": "브라우저의 ComfyUI · 계정에 워크플로우·결과 연결"
-        },
-        {
-          "n": 2,
-          "head": "Sign up here",
-          "body": "가입 화면으로 이동"
-        }
-      ],
-      "id": "art-1-1-1"
-    },
-    {
-      "title": "Comfy 계정",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/lectures/images/session1/step1/comfy-cloud-signup.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 15,
-            "y": 50
-          },
-          {
-            "n": 2,
-            "x": 15,
-            "y": 59
-          },
-          {
-            "n": 3,
-            "x": 32,
-            "y": 66
-          }
-        ]
-      },
-      "notes": [
-        {
-          "n": 1,
-          "head": "Google 가입",
-          "body": "SIGN UP WITH GOOGLE 선택"
-        },
-        {
-          "n": 2,
-          "head": "GitHub 가입",
-          "body": "SIGN UP WITH GITHUB 선택"
-        },
-        {
-          "n": 3,
-          "head": "이메일 가입",
-          "body": "Use email instead 선택"
+          "head": "가입 시작",
+          "body": "Comfy Cloud를 열고 가입을 시작하세요. 인증 정보는 다른 사람에게 보여 주지 않아요."
         }
       ],
       "action": {
@@ -85,9 +27,49 @@
             "text": "Comfy Cloud"
           }
         ]
+      }
+    },
+    {
+      "id": "art-1-1-2",
+      "title": "Comfy 앱 첫 화면",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/comfy-app-home.png"
       },
-      "id": "art-1-1-2"
+      "notes": [
+        {
+          "n": 1,
+          "head": "첫 화면",
+          "body": "가입을 마치면 앱 페이지를 열어요. 첫 화면에서 앱 목록으로 가는 곳을 찾으세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://app.comfy.org/",
+            "text": "Comfy 앱"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-1-3",
+      "title": "Comfy 앱 목록",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/comfy-app-list.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "앱 카드",
+          "body": "이미지 앱과 영상 앱을 목록에서 찾아보세요. 여기서는 아직 실행하지 않아요."
+        }
+      ]
     }
-  ],
-  "summary": "Comfy 계정 생성과 Cloud 작업 화면 진입"
+  ]
 }

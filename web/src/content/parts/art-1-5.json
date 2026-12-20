@@ -1,75 +1,21 @@
 {
   "id": "art-1-5",
-  "title": "LTX 2.5 T2V 영상 생성",
+  "title": "Comfy 공식 CLI와 스킬 저장",
+  "summary": "Comfy 로그인과 새 대화의 스킬 확인",
   "slides": [
     {
       "id": "art-1-5-1",
-      "title": "LTX 2.5 T2V 템플릿",
+      "title": "Comfy CLI 설치 요청",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/lectures/images/session1/captures/ltx-gallery.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 88,
-            "y": 5
-          },
-          {
-            "n": 2,
-            "x": 42,
-            "y": 25
-          }
-        ]
+        "src": "/shots/s1/codex-comfy-install-prompt.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "템플릿 검색",
-          "body": "LTX 2.5 입력"
-        },
-        {
-          "n": 2,
-          "head": "텍스트 기반 비디오 생성",
-          "body": "T2V 카드 선택 · 첫 이미지 없는 템플릿"
-        }
-      ]
-    },
-    {
-      "id": "art-1-5-2",
-      "title": "공원 산책 영상 프롬프트",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/lectures/images/session1/captures/ltx-prompt-focus.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 0,
-            "y": 25
-          },
-          {
-            "n": 2,
-            "x": 94,
-            "y": 65
-          }
-        ]
-      },
-      "notes": [
-        {
-          "n": 1,
-          "head": "prompt",
-          "body": "장면·피사체 움직임·카메라 움직임 입력"
-        },
-        {
-          "n": 2,
-          "head": "duration · frame_rate",
-          "body": "첫 실행은 길이·초당 프레임 수 유지"
-        },
-        {
-          "n": "!",
-          "head": "캡처 상태",
-          "body": "프롬프트 편집만 진행 · 결과 영상 없음"
+          "head": "설치와 로그인",
+          "body": "프롬프트를 복사해 Codex에 보내세요. 로그인할 차례가 되면 안내가 나와요."
         }
       ],
       "action": {
@@ -77,60 +23,111 @@
         "items": [
           {
             "kind": "copy",
-            "value": "A man walks his golden retriever along a sunny park path, the dog trots ahead wagging its tail, slow side tracking shot, natural light",
-            "desc": "영상 프롬프트"
-          },
-          {
-            "kind": "copy",
-            "value": "남성이 햇빛 드는 공원 길에서 골든리트리버를 산책시킵니다. 개는 꼬리를 흔들며 앞서 종종걸음으로 걷고, 카메라는 옆에서 천천히 따라갑니다. 자연광입니다.",
-            "desc": "한국어 뜻"
-          },
-          {
-            "kind": "download",
-            "href": "/downloads/session1/step5/video_ltx2_5_t2v.json",
-            "text": "공식 LTX 2.5 T2V 워크플로우 다운로드 (.json)"
+            "value": "Comfy 공식 문서에 따라 이 컴퓨터에 Comfy CLI를 설치하고 실행되는지 확인해 주세요. 제가 브라우저에서 Comfy Cloud 계정으로 로그인할 수 있게 인증을 시작하고 로그인 링크를 보여 주세요. 비밀번호나 인증 코드는 채팅에 적지 않게 해 주세요.",
+            "desc": "Codex 프롬프트"
           }
         ]
       }
     },
     {
-      "id": "art-1-5-save",
-      "title": "비디오 저장 노드",
+      "id": "art-1-5-2",
+      "title": "설치 완료와 로그인 링크",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/lectures/images/session1/captures/ltx-output.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 93,
-            "y": 35
-          },
-          {
-            "n": 2,
-            "x": 93,
-            "y": 74
-          }
-        ]
+        "src": "/shots/s1/codex-comfy-login-link.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "파일명 접두사",
-          "body": "영상 저장 경로와 이름"
-        },
-        {
-          "n": 2,
-          "head": "포맷 · 코덱",
-          "body": "기본 auto 유지"
-        },
-        {
-          "n": "!",
-          "head": "실행 전 화면",
-          "body": "저장 설정만 캡처 · 생성 실행 없음"
+          "head": "로그인 링크",
+          "body": "설치 완료 안내를 확인하고 로그인 링크를 여세요. 링크가 나온 것만으로 로그인된 건 아니에요."
         }
       ]
+    },
+    {
+      "id": "art-1-5-3",
+      "title": "브라우저 접근 승인",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/comfy-cli-access-approval.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "권한 확인",
+          "body": "브라우저에 표시된 요청 앱과 계정을 확인하세요. 방금 내가 시작한 로그인 요청이 맞을 때만 접근을 승인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-5-4",
+      "title": "Comfy CLI 스킬 저장 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-comfy-skill-prompt.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "스킬로 저장",
+          "body": "로그인 뒤에 이 프롬프트를 보내세요. 다음 대화에서는 설치 방법을 다시 설명할 필요가 없어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "지금 설치한 Comfy CLI를 다음 Codex 대화에서도 쓸 수 있게 comfy-cli라는 스킬로 저장해 주세요. SKILL.md에 로그인 상태 확인, 이미지와 영상 생성 요청, 결과 확인과 저장 방법을 공식 문서에 맞춰 적어 주세요. 비밀번호, 토큰, 인증 링크는 저장하지 말고 저장한 SKILL.md의 위치를 알려 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-5-5",
+      "title": "저장한 스킬 파일",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-comfy-skill-file.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "SKILL.md",
+          "body": "Codex가 알려 준 SKILL.md를 열어 보세요. 스킬 이름과 사용법이 적혀 있고 인증 정보는 없는지 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-5-6",
+      "title": "새 대화의 스킬",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-comfy-skill-new-chat.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "스킬 불러오기",
+          "body": "같은 작업 폴더에서 새 Codex 대화를 열고 스킬을 불러오세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "저장한 comfy-cli 스킬을 불러와 주세요. 어떤 작업에 쓰는 스킬인지와 지금 로그인된 상태인지 알려 주세요. 이미지나 영상은 아직 만들지 마세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      }
     }
-  ],
-  "summary": "글로 장면·움직임을 설명하는 영상 생성"
+  ]
 }

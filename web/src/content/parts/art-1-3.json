@@ -1,136 +1,169 @@
 {
   "id": "art-1-3",
-  "title": "Z-Image Turbo 이미지 생성",
+  "title": "생성 방식 8가지",
+  "summary": "이미지와 영상의 입력 방식",
   "slides": [
     {
       "id": "art-1-3-1",
-      "title": "Z-Image Turbo 템플릿",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/lectures/images/session1/captures/z-gallery-focus.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 88,
-            "y": 8
-          },
-          {
-            "n": 2,
-            "x": 22,
-            "y": 39
-          }
-        ]
-      },
+      "title": "이미지 생성 방식",
+      "template": "table",
+      "columns": [
+        "방식",
+        "입력",
+        "결과"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "T2I",
+            "문장",
+            "새 이미지"
+          ]
+        },
+        {
+          "cells": [
+            "I2I",
+            "기준 이미지와 문장",
+            "새 버전"
+          ]
+        },
+        {
+          "cells": [
+            "Inpainting",
+            "이미지와 선택 영역",
+            "선택 영역 수정"
+          ]
+        },
+        {
+          "cells": [
+            "Image Edit",
+            "이미지와 편집 지시",
+            "지시를 반영한 이미지"
+          ]
+        }
+      ],
       "notes": [
         {
           "n": 1,
-          "head": "템플릿 검색",
-          "body": "Z-Image Turbo 입력"
+          "head": "이미지 입력",
+          "body": "텍스트로 처음부터 만들거나, 이미지를 넣고 바꿔요."
         },
         {
           "n": 2,
-          "head": "텍스트 기반 이미지 생성",
-          "body": "해당 카드 선택 · 공식 미리보기와 작업 화면 구분"
+          "head": "Image Edit",
+          "body": "Qwen Image Edit에는 사진과 바꿀 내용을 함께 줘요."
         }
       ]
     },
     {
       "id": "art-1-3-2",
-      "title": "Z-Image Turbo 프롬프트",
+      "title": "이미지 앱 목록",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/lectures/images/session1/captures/z-prompt-focus.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 0,
-            "y": 26
-          },
-          {
-            "n": 2,
-            "x": 94,
-            "y": 80
-          }
-        ]
+        "src": "/shots/s1/image-apps.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "prompt",
-          "body": "오른쪽 실습 원문으로 장면 변경"
-        },
-        {
-          "n": 2,
-          "head": "width · height · seed",
-          "body": "크기·시드 유지 · 한 항목씩 변경"
-        },
-        {
-          "n": "!",
-          "head": "캡처 상태",
-          "body": "프롬프트 편집만 진행 · 생성 실행 없음"
+          "head": "이미지 앱",
+          "body": "이미지 생성과 편집에 쓰는 앱을 이 목록에서 골라요."
         }
-      ],
-      "action": {
-        "label": "실습",
-        "items": [
-          {
-            "kind": "copy",
-            "value": "A man in his 30s walking a golden retriever on a leash along a tree-lined path in a city park, sunny afternoon, natural light, photo",
-            "desc": "이미지 프롬프트"
-          },
-          {
-            "kind": "copy",
-            "value": "30대 남성이 화창한 오후, 나무가 늘어선 도심 공원 길에서 골든리트리버의 목줄을 잡고 산책하는 모습. 자연광의 사진.",
-            "desc": "한국어 뜻"
-          },
-          {
-            "kind": "download",
-            "href": "/downloads/session1/step3/image_z_image_turbo.json",
-            "text": "공식 Z-Image Turbo 워크플로우 다운로드 (.json)"
-          }
-        ]
-      }
+      ]
     },
     {
-      "id": "art-1-3-output",
-      "title": "Save Image 결과 위치",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/lectures/images/session1/captures/z-output.png",
-        "badges": [
-          {
-            "n": 1,
-            "x": 91,
-            "y": 10
-          },
-          {
-            "n": 2,
-            "x": 50,
-            "y": 45
-          }
-        ]
+      "id": "art-1-3-3",
+      "title": "Qwen Image Edit 전후",
+      "template": "compare",
+      "left": {
+        "label": "편집 전",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s1/qwen-before.png"
+        }
+      },
+      "right": {
+        "label": "편집 후",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s1/qwen-after.png"
+        }
       },
       "notes": [
         {
           "n": 1,
-          "head": "파일명 접두사",
-          "body": "저장할 이미지의 이름"
+          "head": "원본",
+          "body": "연파랑 컵이 있는 사진을 넣어요."
         },
         {
           "n": 2,
-          "head": "결과 영역",
-          "body": "실행 뒤 생성 이미지 표시 위치"
+          "head": "변경 지시",
+          "body": "컵 색을 노란색으로 바꾸라고 했어요. 컵 말고 달라진 곳이 있는지도 보세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3-4",
+      "title": "영상 생성 방식",
+      "template": "table",
+      "columns": [
+        "방식",
+        "입력",
+        "결과"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "T2V",
+            "문장",
+            "새 영상"
+          ]
         },
         {
-          "n": "!",
-          "head": "실행 전 화면",
-          "body": "이번 캡처의 결과 영역은 빈 상태"
+          "cells": [
+            "I2V",
+            "이미지 한 장과 문장",
+            "이미지에서 출발한 영상"
+          ]
+        },
+        {
+          "cells": [
+            "FLF2V",
+            "첫·끝 이미지와 문장",
+            "두 장을 잇는 영상"
+          ]
+        },
+        {
+          "cells": [
+            "R2V",
+            "참고 이미지와 문장",
+            "참고 요소를 반영한 영상"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "영상 입력",
+          "body": "첫 장면만 정할지, 끝 장면이나 참고 대상까지 정할지에 따라 방식이 달라요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3-5",
+      "title": "영상 앱 목록",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/video-apps.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "영상 앱",
+          "body": "앱마다 받을 수 있는 입력이 달라요. 여기서는 목록만 봐요."
         }
       ]
     }
-  ],
-  "summary": "공식 템플릿 열기 · 프롬프트 변경 · 첫 이미지"
+  ]
 }
