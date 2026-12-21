@@ -1,0 +1,82 @@
+{
+  "id": "art-7-sheets",
+  "title": "시트와 시작 그림",
+  "summary": "25분 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "필요한 시트 선택",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "일관성 기준",
+          "body": "강사가 필요한 시트만 골라요. 내 작업도 안 나오는 인물이나 소품은 만들지 않아요."
+        }
+      ],
+      "id": "art-7-sheets-1",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/reference-sheets.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "project-confirm.md의 확정 내용만 읽고, 인물·장소·소품·제품 중 화면에 나오는 항목의 시트를 Comfy CLI로 만들어 주세요. 같은 인물이나 제품은 색과 비율이 변하지 않게 하고, 항목별로 충분한 여백을 남겨 주세요. 승인되지 않은 내용이나 비용이 드는 모델은 실행하지 마세요."
+          }
+        ]
+      }
+    },
+    {
+      "title": "시트 낱장",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "원본 보존",
+          "body": "강사가 여백과 가장자리를 확인해요. 내 시트도 원본은 남겨요."
+        }
+      ],
+      "id": "art-7-sheets-2",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/cropped-sheets.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "시트 파일을 직접 열어 인물·장소·소품·제품 이미지를 항목마다 잘라 주세요. 원본을 남기고 파일명을 구분한 뒤 잘린 가장자리가 없는지 확인해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "title": "컷별 시작 그림",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷 번호",
+          "body": "강사의 첫 그림과 컷표를 맞춰 봐요. 내 시작 그림도 컷 번호로 찾을 수 있게 저장해요."
+        }
+      ],
+      "id": "art-7-sheets-3",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/start-frames.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "확정된 컷마다 낱장 시트 이미지를 참조해서 Comfy CLI로 시작 그림을 만들어 주세요. 구도와 화면 비율은 project-confirm.md를 따르고, 컷 번호별 시작 그림 경로와 길이, 영상이 필요한지 여부를 cut-list.md에 적어 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

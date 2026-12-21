@@ -1,0 +1,32 @@
+{
+  "id": "art-7-optional",
+  "title": "선택 과제: 레이아웃 히어로 컷",
+  "summary": "5분 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "회색 마네킹 레이아웃",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "선택 실습·미검증",
+          "body": "강사 시연이 가능한 경우에만 따라 해요. 이 조합은 아직 수업 환경에서 검증하지 않았어요."
+        }
+      ],
+      "id": "art-7-optional-1",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s7/hero-layout.mp4"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "선택 실습이에요. 제가 고른 히어로 컷 하나를 위해 회색 마네킹과 카메라 이동 경로만 있는 Blender Python 스크립트를 작성해 주세요. Blender가 설치되어 있으면 레이아웃 영상을 렌더하고, 작업 환경에 MiniMax H3 Fun ControlNet Union이 있으면 지원되는 깊이 또는 포즈 방식에 맞게 레이아웃에서 제어 영상을 준비할 수 있는지 확인해 주세요. 지원과 비용을 확인해 제가 승인한 경우에만 한 컷을 생성하고, 안 되면 레이아웃 영상까지만 남겨 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
