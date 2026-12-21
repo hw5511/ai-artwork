@@ -8,6 +8,15 @@ export default defineConfig({
   base: "/ai-artwork/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "./src") } },
-  server: { host: "0.0.0.0", port: 4174, strictPort: true, allowedHosts: true, fs: { allow: [".."] } },
+  server: {
+    host: "0.0.0.0",
+    port: 4174,
+    strictPort: true,
+    allowedHosts: true,
+    fs: { allow: [".."] },
+    proxy: {
+      "/api": { target: "https://slot.dainchat.com", changeOrigin: true },
+    },
+  },
   preview: { host: "0.0.0.0", port: 4174, strictPort: true },
 })
