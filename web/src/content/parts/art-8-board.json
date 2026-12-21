@@ -1,0 +1,59 @@
+{
+  "id": "art-8-board",
+  "title": "케이스 보드 완성",
+  "summary": "10분 · 강사 시연 뒤 내 작품에 적용",
+  "slides": [
+    {
+      "id": "art-8-board-1",
+      "title": "완성 프레임 고르기",
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷마다 역할",
+          "body": "강사가 먼저 보여 줘요. 그다음 내 작업 폴더에서 같은 순서로 해 보세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "final-work.mp4에서 시작, 핵심 장면, 마지막 장면의 실제 프레임을 골라 보드용 이미지로 뽑아 주세요. 각 이미지에 컷 번호와 그 장면을 고른 이유를 한 줄씩 적어 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/board-stills.png"
+      }
+    },
+    {
+      "id": "art-8-board-2",
+      "title": "케이스 보드 최종본",
+      "notes": [
+        {
+          "n": 1,
+          "head": "결과 항목",
+          "body": "연습본 이미지를 완성 프레임으로 바꿔요. 조회수처럼 모르는 결과는 쓰지 않아요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "7회차 case-board.md의 구조를 유지하며 임시 이미지를 final-work.mp4에서 뽑은 프레임으로 교체해 주세요. RESULT에는 완성 길이와 전후 개선점처럼 확인된 결과만 넣고 발표용 case-board-final.pdf로 내보내 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/case-board-final.png"
+      }
+    }
+  ]
+}
