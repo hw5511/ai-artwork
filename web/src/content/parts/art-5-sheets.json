@@ -1,0 +1,118 @@
+{
+  "id": "art-5-sheets",
+  "title": "인물·장소·소품 시트",
+  "summary": "20분 · 강사 시연 후 내 작품 실습",
+  "slides": [
+    {
+      "id": "art-5-sheets-1",
+      "title": "시트와 낱장 파일",
+      "template": "table",
+      "columns": [
+        "시트",
+        "낱장 기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "인물",
+            "인물별 모습과 표정"
+          ]
+        },
+        {
+          "cells": [
+            "장소",
+            "방향별 공간과 고정 배치"
+          ]
+        },
+        {
+          "cells": [
+            "소품",
+            "소품별 모양과 크기"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "생성 전",
+          "body": "컨펌 문서에서 OK가 난 요소만 써요. 시트에는 칸 사이를 띄워 Codex가 한 장씩 자를 수 있게 해요."
+        }
+      ]
+    },
+    {
+      "id": "art-5-sheets-2",
+      "title": "인물 시트 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/character-sheet.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "진행 순서",
+          "body": "강사 시연을 먼저 보고, 다음에는 같은 순서로 내 주제를 넣어 해 봐요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "episode-confirm.md에서 확정한 인물 두 명을 읽고, Comfy CLI 스킬로 인물별 시트를 한 장씩 만들어 주세요. 얼굴 정면, 옆모습, 전신, 대화의 주요 표정을 겹치지 않게 배치해 주세요. 인물마다 얼굴과 복장, 색을 고정해 주세요. 시트 원본을 남기고 칸마다 잘라 characters 폴더에 인물명과 각도를 붙인 PNG로 저장해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-5-sheets-3",
+      "title": "장소 시트 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/location-sheet.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "진행 순서",
+          "body": "강사 시연을 먼저 보고, 다음에는 같은 순서로 내 주제를 넣어 해 봐요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "컨펌 문서의 한 장소를 Comfy CLI 스킬로 장소 시트 한 장에 만들어 주세요. 공간을 넓게 본 모습과 두 사람이 대화하는 방향의 역각을 넣어 주세요. 가구 배치와 조명 방향은 그대로 유지하고 인물은 빼 주세요. 시트 원본을 남기고 칸마다 잘라 locations 폴더에 방향을 붙인 PNG로 저장해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-5-sheets-4",
+      "title": "소품 시트 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/prop-sheet.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "진행 순서",
+          "body": "강사 시연을 먼저 보고, 다음에는 같은 순서로 내 주제를 넣어 해 봐요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "컨펌 문서의 소품 중 대사나 반전에 쓰는 것만 골라 Comfy CLI 스킬로 소품 시트를 만들어 주세요. 각 소품의 방향과 크기 차이를 알 수 있게 놓고 서로 겹치지 않게 해 주세요. 실제 주소나 개인정보는 넣지 마세요. 시트 원본을 남기고 칸마다 잘라 props 폴더에 소품 이름을 붙인 PNG로 저장해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

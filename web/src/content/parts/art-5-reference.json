@@ -1,0 +1,120 @@
+{
+  "id": "art-5-reference",
+  "title": "숏드라마 1화 분석",
+  "summary": "15분 · 강사 시연 후 내 작품 실습",
+  "slides": [
+    {
+      "id": "art-5-reference-1",
+      "title": "비글루 수상작 목록",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/vigloo-winners.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "작품 선택",
+          "body": "공식 출품 조건은 AI 제작, 세로 9:16, 3분 이내예요. 수상작 목록에서 분석할 1화를 골라 이름과 링크를 적어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://vigshot.com/ko/contests/2026-short-drama-festival",
+            "text": "비글루 숏드라마 페스티벌"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-5-reference-2",
+      "title": "비글루 심사 기준",
+      "template": "table",
+      "columns": [
+        "기준",
+        "비중",
+        "관찰 항목"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "이야기",
+            "35%",
+            "시작·갈등·전환"
+          ]
+        },
+        {
+          "cells": [
+            "몰입도",
+            "25%",
+            "첫 장면과 다음 장면"
+          ]
+        },
+        {
+          "cells": [
+            "여운",
+            "20%",
+            "남는 감정과 대사"
+          ]
+        },
+        {
+          "cells": [
+            "완성도",
+            "20%",
+            "장면 연결·편집·소리"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "장면별 선택",
+          "body": "공모전 페이지의 주최 측 제작 예시는 장면별 프롬프트와 여러 테이크를 보여 줘요. 수상작도 이런 자료를 공개한 경우에만 함께 비교하세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://vigshot.com/ko/contests/2026-short-drama-festival",
+            "text": "비글루 숏드라마 페스티벌"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-5-reference-3",
+      "title": "1화 분석 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/reference-analysis.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "시간표",
+          "body": "무슨 일이 일어났는지와 왜 계속 보게 되는지를 나눠 적어요."
+        },
+        {
+          "n": 2,
+          "head": "진행 순서",
+          "body": "강사 시연을 먼저 보고, 다음에는 같은 순서로 내 주제를 넣어 해 봐요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "작업 폴더에 넣은 1화 영상 또는 제가 붙인 공식 공개 링크를 video-analysis 스킬로 분석해 주세요. 훅, 갈등, 전환, 마지막 질문을 초 단위 표로 정리하고 각 구간의 컷 크기, 행동, 대사와 소리를 기록해 주세요. 공식 페이지에서 볼 수 있는 장면별 프롬프트와 테이크도 비교하고, 내 작품에 가져올 연출 한 가지와 이유를 써 주세요. 영상을 볼 수 없다면 본 것처럼 쓰지 말고 확인 가능한 파일을 요청해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

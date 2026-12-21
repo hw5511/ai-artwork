@@ -1,0 +1,84 @@
+{
+  "id": "art-5-dialogue",
+  "title": "대화 장면 연출",
+  "summary": "15분 · 강사 시연 후 내 작품 실습",
+  "slides": [
+    {
+      "id": "art-5-dialogue-1",
+      "title": "투샷과 샷·리버스샷",
+      "template": "table",
+      "columns": [
+        "구도",
+        "쓰는 곳"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "투샷",
+            "두 사람의 위치와 거리"
+          ]
+        },
+        {
+          "cells": [
+            "샷·리버스샷",
+            "한 사람의 말과 상대 반응"
+          ]
+        },
+        {
+          "cells": [
+            "감정 클로즈업",
+            "판단이 바뀌는 표정"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷의 순서",
+          "body": "투샷으로 자리를 먼저 알려 주면 이후 얼굴만 보여도 누가 어디 있는지 알아요. 반전에서는 말하는 얼굴보다 듣는 쪽의 반응부터 볼 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "art-5-dialogue-2",
+      "title": "시선 방향",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/dialogue-eyelines.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "마주 보는 방향",
+          "body": "한 인물이 화면 오른쪽을 보면 상대는 화면 왼쪽을 보게 맞춰요. 장면 속 두 사람을 잇는 선을 어느 쪽에서 찍는지도 확인해요."
+        }
+      ]
+    },
+    {
+      "id": "art-5-dialogue-3",
+      "title": "대화 콘티 수정 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5/dialogue-board.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "진행 순서",
+          "body": "강사 시연을 먼저 보고, 다음에는 같은 순서로 내 주제를 넣어 해 봐요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "episode-confirm.md의 대화 장면을 다시 짜 주세요. 두 인물의 자리를 보여 주는 투샷, 대사와 반응을 번갈아 보여 주는 샷·리버스샷, 감정이 바뀌는 순간의 클로즈업을 넣어 주세요. 컷마다 카메라 위치, 화면 좌우, 시선 방향과 자르는 이유를 적어 주세요. 인물의 위치나 소품이 갑자기 바뀌지 않게 확인하고 수정 제안은 dialogue-board.md에 저장해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
