@@ -1,0 +1,48 @@
+{
+  "id": "art-4-product",
+  "title": "제품 시트와 컷별 시작 그림",
+  "summary": "15분",
+  "slides": [
+    {
+      "id": "art-4-product-1",
+      "title": "제품 시트",
+      "notes": [
+        {
+          "n": 1,
+          "head": "모양 고정",
+          "body": "제품 사진에서 형태, 재질, 색, 로고 위치를 확인해요. 강사가 먼저 시연해요. 같은 프롬프트의 자료와 제품을 내 것으로 바꿔 실행하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/product-sheet.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "확정한 confirm.md와 제가 제공한 제품 사진을 읽어 주세요. Comfy CLI로 제품의 정면, 옆면, 주요 디테일이 담긴 제품 시트 한 장을 생성해 주세요. 그 시트와 원본 제품 사진을 참조해 각 컷의 첫 장면을 컷 번호별 PNG로 만들어 주세요. 제품 형태·재질·색과 로고 위치는 유지하고, 글자가 틀린 로고는 직접 그리지 말고 후편집용 위치를 따로 기록해 주세요. 아직 영상은 만들지 마세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4-product-2",
+      "title": "컷별 첫 장면",
+      "notes": [
+        {
+          "n": 1,
+          "head": "시트 대조",
+          "body": "컷마다 제품 색과 모양을 원본에 대조하세요. 다음 단계에서 영상으로 만들 컷도 이 그림에서 시작해요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/start-frames.png"
+      }
+    }
+  ]
+}
