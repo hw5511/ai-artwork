@@ -1,0 +1,90 @@
+{
+  "id": "art-2-ref",
+  "title": "레퍼런스와 그림체",
+  "summary": "레퍼런스를 GPT 에 주어 스타일을 글로 뽑아 쓰고, 로라는 개념만 확인합니다.",
+  "slides": [
+    {
+      "id": "art-2-ref-1",
+      "title": "레퍼런스 기반 작업 흐름",
+      "template": "illustration",
+      "illustration": "/illustrations/s2-reference-flow.svg",
+      "notes": [
+        {
+          "n": 1,
+          "head": "레퍼런스 전달",
+          "body": "원하는 그림체와 분위기가 담긴 이미지를 Codex 에 먼저 보여 줍니다. 글로만 설명할 때보다 원하는 톤을 빠르게 맞출 수 있습니다."
+        },
+        {
+          "n": 2,
+          "head": "스타일 문장 추출",
+          "body": "GPT 에게 레퍼런스의 조명, 색감, 선 굵기, 질감을 글로 정리해 달라고 요청하세요. 뽑아 둔 문장을 파일로 저장하면 다음 장면에도 그대로 씁니다."
+        },
+        {
+          "n": 3,
+          "head": "새 장면 반복 생성",
+          "body": "저장한 스타일 문장에 피사체와 상황만 바꿔 넣으면 같은 그림체로 여러 컷을 이어서 만들 수 있습니다."
+        },
+        {
+          "n": "!",
+          "head": "핵심 원칙",
+          "body": "이미지 작업을 시킬 때는 레퍼런스를 항상 함께 줍니다."
+        }
+      ]
+    },
+    {
+      "id": "art-2-ref-2",
+      "title": "스타일 추출 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-reference.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "레퍼런스 첨부",
+          "body": "연습 이미지를 작업 폴더에 넣고 프롬프트를 붙여 넣으세요. 다음 이미지에도 같은 레퍼런스와 스타일 문장을 함께 줘요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "작업 폴더의 reference_apple_portrait.png를 보고 색감, 조명, 질감, 구도 특징을 글로 풀어 style.txt에 저장해 줘. 이 레퍼런스와 style.txt의 스타일을 함께 참고해 창가 테이블 위 유리컵 이미지를 만들고 glass.png로 저장해 줘.",
+            "desc": "스타일 추출 요청"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/s2-20261220/reference_apple_portrait.png",
+            "text": "연습용 레퍼런스"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-ref-3",
+      "title": "LoRA",
+      "template": "table",
+      "columns": [
+        "용어",
+        "뜻"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "LoRA",
+            "모델에 그림체 · 인물을 덧입히는 작은 파일"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "LoRA 뜻",
+          "body": "모델에 그림체 · 인물을 덧입히는 작은 파일이에요."
+        }
+      ]
+    }
+  ]
+}

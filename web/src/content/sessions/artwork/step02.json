@@ -1,13 +1,20 @@
 {
   "step": 2,
-  "title": "2회차 생성 방식 이해하기",
+  "title": "2회차 이미지와 영상 따라 하기",
   "hours": "2시간",
-  "goal": "",
-  "topics": [],
-  "practice": "",
+  "goal": "제공 프롬프트로 Codex 에 시켜 레퍼런스 스타일 추출, Krea 2, 영상 4가지 방식, 720p 시드 고정, 업스케일까지 따라 합니다.",
+  "topics": [
+    "레퍼런스와 GPT 스타일 추출",
+    "특화 로컬 모델 Krea 2",
+    "영상 4가지 방식 (LTX · MiniMax)",
+    "720p 시드 고정",
+    "이미지와 영상 업스케일"
+  ],
+  "practice": "제공 프롬프트를 복사해 Codex 에 붙여 넣어 이미지와 720p 영상을 만들고 업스케일까지 마칩니다.",
   "parts": [
-    "art-2-1",
-    "art-2-2",
-    "art-2-3"
+    "art-2-ref",
+    "art-2-krea2",
+    "art-2-video-modes",
+    "art-2-upscale"
   ]
 }
