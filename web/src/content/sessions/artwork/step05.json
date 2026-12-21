@@ -1,19 +1,17 @@
 {
   "step": 5,
-  "title": "5회차 30초 영상 완성하기",
+  "title": "5회차 숏드라마 기획과 시트",
   "hours": "2시간",
   "goal": "",
   "topics": [],
   "practice": "",
   "parts": [
-    "art-5-1",
-    "art-5-2",
-    "art-5-3",
-    "art-5-4",
-    "art-5-5",
-    "art-5-6",
-    "art-5-7",
-    "art-5-8",
-    "art-5-9"
+    "art-5-writer",
+    "art-5-reference",
+    "art-5-draft",
+    "art-5-confirm",
+    "art-5-dialogue",
+    "art-5-sheets",
+    "art-5-queue"
   ]
 }
