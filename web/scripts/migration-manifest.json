@@ -139,52 +139,47 @@
   "hrefs": []
  },
  {
-  "source": "session2/step1-image-modes.md",
-  "part": "art-2-1",
+  "source": "session2/art-2-ref.json",
+  "part": "art-2-ref",
   "copyHashes": [
-   "5ea882b9883ebb110e7e320e913e813fb1c2c0de1815694c0b6ffc9ae423c4cd",
-   "5754e4f77456b750d5247650223625f98120c8f35c933eeed4cdb9ded78902ed",
-   "70120044736dd0fa7fc9acda2b437bcb66a46a8359c812f55203fadbc936a9b6",
-   "20d8effb5a175610d31845199ec3def7f11a7824d01533856b7c0b4b78ca07d1",
-   "183d6b82f5f5c088a7fc5af953defe0d6f5769550489da305fa7103ff54846c4",
-   "91e989a3ce04868afc234e4abc91c05a2d1388f43414781875dd105492c6c777"
+   "c493458ae772d283176b1f65e4aeb56ee704ab95f8078bc515c2362d17e66d10"
   ],
   "hrefs": [
-   "/downloads/session2/step1/qwen_edit_4tasks.json",
-   "/downloads/session2/step1/park_walk.png",
-   "/downloads/session2/step1/park_walk_mask.png"
+   "/downloads/session2/s2-20261220/reference_apple_portrait.png"
   ]
  },
  {
-  "source": "session2/step2-video-modes.md",
-  "part": "art-2-2",
+  "source": "session2/art-2-krea2.json",
+  "part": "art-2-krea2",
   "copyHashes": [
-   "d14207dc511ca77c69ef3eb749de842b3a0cfeb2bf168437d929de7bf595cc01",
-   "9e1d9273170dd0b97e8e08740e925f41cb99bceda3c8a44c75018c0d2f02a102",
-   "5c4de0aeee6f0fc39cbfeb26950b0136206eb3a4c6abadfaf704d0d42c17d3c0",
-   "cc4e398d39144d5da12ab7cdc4734cc2668aa6980d8c8162f21b2aeec3f3d9a7"
+   "749d8438722ac510e2990138561d52dfaabf65e0a8a84ec23111f87184ac9da0"
+  ],
+  "hrefs": []
+ },
+ {
+  "source": "session2/art-2-video-modes.json",
+  "part": "art-2-video-modes",
+  "copyHashes": [
+   "d1315e647d5f379e45773d23246d1275497d2d8e5ade3758860500dd3deb9552",
+   "3caaf2d19ead5ef2eecc7476b5eaca0f21b3335cc7accf0483ff66f5a83058d4",
+   "81e239650dd926289f61fc69e5eb935c06dc349edfde91779d9bfe35f0a34bb5",
+   "d4e7d86c9904133b18efd3ce9fd9556939791f2051cdf25eb71781247f71bcb3",
+   "d704d2ecd1fbae41c6c00478388a4b697f343282da9dc207752775dd39324e35"
   ],
   "hrefs": [
-   "/downloads/session2/step2/minimax_4modes.json",
-   "/downloads/session2/step2/minimax_4modes_api.json",
-   "/downloads/session2/step2/minimax_subject.png",
+   "/downloads/session2/s2-20261220/reference_apple_portrait.png",
    "/downloads/session2/step2/minimax_first.png",
-   "/downloads/session2/step2/minimax_last.png"
+   "/downloads/session2/step2/minimax_last.png",
+   "/downloads/session2/step2/minimax_subject.png"
   ]
  },
  {
-  "source": "session2/step3-local-api.md",
-  "part": "art-2-3",
+  "source": "session2/art-2-upscale.json",
+  "part": "art-2-upscale",
   "copyHashes": [
-   "5ea882b9883ebb110e7e320e913e813fb1c2c0de1815694c0b6ffc9ae423c4cd",
-   "5754e4f77456b750d5247650223625f98120c8f35c933eeed4cdb9ded78902ed",
-   "d14207dc511ca77c69ef3eb749de842b3a0cfeb2bf168437d929de7bf595cc01",
-   "9e1d9273170dd0b97e8e08740e925f41cb99bceda3c8a44c75018c0d2f02a102"
+   "92da84165c23f5f96e7a0eb133c5236abe404ffaa25d87456e94a38eafcfe07d"
   ],
-  "hrefs": [
-   "/downloads/session2/step3/image_compare_sheet.json",
-   "/downloads/session2/step3/video_compare_5s.json"
-  ]
+  "hrefs": []
  },
  {
   "source": "session3/step1-install.md",

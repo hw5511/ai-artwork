@@ -1,0 +1,111 @@
+{
+  "id": "art-2-krea2",
+  "title": "특화 로컬 모델 Krea 2",
+  "summary": "실사와 그림체를 모두 소화하는 로컬 모델 Krea 2 를 Comfy CLI 로 사용합니다.",
+  "slides": [
+    {
+      "id": "art-2-krea2-1",
+      "title": "Krea 2 템플릿 화면",
+      "template": "screen",
+      "screen": {
+        "kind": "browser",
+        "capture": "/shots/s2/comfy-krea2-templates.jpg",
+        "url": "https://app.comfy.org/",
+        "src": "/shots/s2/comfy-krea2-templates.jpg",
+        "badges": [
+          {
+            "n": 1,
+            "x": 80,
+            "y": 17
+          },
+          {
+            "n": 2,
+            "x": 18,
+            "y": 40
+          },
+          {
+            "n": 3,
+            "x": 81,
+            "y": 40
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Krea 검색",
+          "body": "템플릿에서 Krea를 검색하세요."
+        },
+        {
+          "n": 2,
+          "head": "텍스트 생성",
+          "body": "글로 실사나 원하는 그림체를 만들어요."
+        },
+        {
+          "n": 3,
+          "head": "스타일 참조",
+          "body": "이미지의 스타일을 가져오려면 스타일 참조 템플릿을 고르세요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-krea2-2",
+      "title": "Krea 2 실사와 그림체",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/krea2-styles-clothed.jpg",
+        "badges": [
+          {
+            "n": 1,
+            "x": 13,
+            "y": 89
+          },
+          {
+            "n": 2,
+            "x": 63,
+            "y": 89
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "실사 결과",
+          "body": "창가 빛과 옷감이 어떻게 보이는지 보세요."
+        },
+        {
+          "n": 2,
+          "head": "그림체 결과",
+          "body": "인물과 구도는 비슷해도 선과 색이 달라져요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-krea2-3",
+      "title": "Krea 2 생성 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/codex-krea2.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Krea 2 요청",
+          "body": "레퍼런스 이미지와 스타일 문장이 작업 폴더에 있는지 확인하세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI로 로컬 Krea 2 템플릿을 써 줘. reference_apple_portrait.png와 style.txt의 스타일을 참고해 흰색 니트 상의를 입고 창가에서 커피를 마시는 성인 인물 사진을 만들고 krea2_sample.png로 저장해 줘.",
+            "desc": "Krea 2 생성 요청"
+          }
+        ]
+      }
+    }
+  ]
+}
