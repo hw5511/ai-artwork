@@ -1,0 +1,82 @@
+{
+  "id": "art-7-treatment",
+  "title": "레퍼런스 분석과 연출안",
+  "summary": "25분 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "레퍼런스 컷 분석",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "시각과 소리",
+          "body": "강사의 분석표를 먼저 봐요. 내 레퍼런스에서는 따라 쓸 연출을 한 가지 골라요."
+        }
+      ],
+      "id": "art-7-treatment-1",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/reference-analysis.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "work-brief.md의 레퍼런스를 영상 분석 스킬로 확인해 주세요. 열 수 없으면 제가 작업 폴더에 넣은 합법적인 영상 파일을 요청해 주세요. 앞 3초, 컷별 시각과 구도, 소리, 마지막 장면을 reference-analysis.md에 기록하고, 내 작품에 적용할 연출을 하나 골라 이유를 써 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "title": "내 작품 연출안",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "참고 문서 형식",
+          "body": "강사가 참고 문서에서 형식을 골라요. 내 작품도 내용은 새로 쓰고 형식만 빌려요."
+        }
+      ],
+      "id": "art-7-treatment-2",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/treatment.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "작업 폴더에 넣은 연출안 레퍼런스의 목차, 페이지마다 담긴 정보, 이미지와 글의 배치를 먼저 적어 주세요. work-brief.md와 reference-analysis.md를 참고해 그 구조로 내 treatment.md를 쓰고, 구도·톤·소리를 고른 이유를 한 줄씩 적어 주세요. 무드보드는 제가 준 이미지에만 출처를 붙여 사용해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "title": "컷과 시간 확정",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "OK·수정",
+          "body": "강사의 컨펌 사례를 보고 내 컷마다 OK 또는 수정을 표시해요."
+        }
+      ],
+      "id": "art-7-treatment-3",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/confirm-document.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "treatment.md를 읽고 docs/confirm-doc-template.md가 있으면 그 양식으로 project-confirm.md를 만들어 주세요. 없으면 로그라인 또는 제품·메시지, 인물 또는 제품 카드, 초 단위 비트, 장소·소품, 컷별 시간·구도·행동·소리·시작 그림, 톤과 레퍼런스를 넣어 주세요. 항목마다 OK·수정 칸을 비워 두고 제가 확인하기 전에는 제작하지 마세요."
+          }
+        ]
+      }
+    }
+  ]
+}

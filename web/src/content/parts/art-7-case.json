@@ -1,0 +1,84 @@
+{
+  "id": "art-7-case",
+  "title": "케이스 보드",
+  "summary": "15분 · 강사 시연 후 개인 작업",
+  "slides": [
+    {
+      "title": "출품 보드 구조",
+      "template": "table",
+      "columns": [
+        "확인 항목",
+        "남길 것"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "시작",
+            "표지 · CHALLENGE"
+          ]
+        },
+        {
+          "cells": [
+            "접근",
+            "STRATEGIC SOLUTION"
+          ]
+        },
+        {
+          "cells": [
+            "제작",
+            "실행 컷"
+          ]
+        },
+        {
+          "cells": [
+            "결과",
+            "RESULT · Conclusion"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "문제에서 결과까지",
+          "body": "강사가 LG 출품 보드에서 항목의 순서를 봐요. 내 보드에는 내 작품의 사실만 넣어요."
+        }
+      ],
+      "id": "art-7-case-1",
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://adawards.ad.co.kr/data/entry/file/2026/w19991/w19991.pdf",
+            "text": "LG 트롬 AI 워시콤보 출품 보드"
+          }
+        ]
+      }
+    },
+    {
+      "title": "내 포트폴리오 보드",
+      "template": "screen",
+      "notes": [
+        {
+          "n": 1,
+          "head": "결과는 확인된 것만",
+          "body": "강사의 보드 초안을 본 뒤 내 초안을 만들어요. 아직 완성 전이면 결과를 연습본이라고 적어요."
+        }
+      ],
+      "id": "art-7-case-2",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s7/case-board.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "제공한 출품 보드에서 표지, CHALLENGE, STRATEGIC SOLUTION, 실행 컷, RESULT, Conclusion 순서와 배치를 확인해 주세요. work-brief.md와 treatment.md, practice-rough.mp4에서 확인한 내용으로 같은 구조의 case-board.md를 만들어 주세요. 대표 프레임에는 컷 번호를 붙이고 조회 수나 성과를 꾸며 쓰지 마세요. 다음 시간에 완성 프레임과 결과를 바꿔 넣을 자리를 표시해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
