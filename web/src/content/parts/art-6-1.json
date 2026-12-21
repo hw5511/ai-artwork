@@ -1,0 +1,126 @@
+{
+ "id": "art-6-1",
+ "title": "오늘 만들 것",
+ "summary": "프롬프트 세 번 · 분석 → 기다리는 동안 Typecast → 한 번에 제작",
+ "slides": [
+  {
+   "id": "art-6-1-1",
+   "title": "오늘 순서",
+   "template": "table",
+   "columns": [
+    "순서",
+    "시키는 것",
+    "걸리는 시간",
+    "그동안 사람"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "①",
+      "레퍼런스 채널 분석",
+      "약 40분",
+      "Typecast 키 복사"
+     ]
+    },
+    {
+     "cells": [
+      "②",
+      "Typecast CLI 스킬",
+      "① 도는 중에",
+      "키 붙여넣기"
+     ]
+    },
+    {
+     "cells": [
+      "③",
+      "비슷한 쇼츠 한 번에",
+      "이미지 · 영상 · 음성 · 편집",
+      "중간 결과 확인"
+     ]
+    },
+    {
+     "cells": [
+      "④",
+      "결과 확인 · 다시 시키기",
+      "몇 분",
+      "2초 격자 보기"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "n": 1,
+     "head": "프롬프트 세 번",
+     "body": "분석 · Typecast 스킬 · 제작 · 단계마다 따로 지시하지 않는다"
+    },
+    {
+     "n": 2,
+     "head": "겹쳐 돌리기",
+     "body": "분석이 도는 40분 동안 Typecast 준비를 끝낸다"
+    },
+    {
+     "n": 3,
+     "head": "5회차에서 이어서",
+     "body": "earshot · Remotion 스킬 · 프레임 시트 분석 스킬 그대로"
+    },
+    {
+     "n": 4,
+     "head": "도구",
+     "body": "Codex · Comfy CLI(LTX) · Typecast CLI(필재) · Remotion"
+    }
+   ]
+  },
+  {
+   "id": "art-6-1-2",
+   "title": "결과 예시",
+   "template": "screen",
+   "screen": {
+    "kind": "video",
+    "src": "/downloads/session6/demo/my-short.mp4",
+    "poster": "/lectures/images/session6/final-poster.jpg"
+   },
+   "notes": [
+    {
+     "n": 1,
+     "head": "리허설판",
+     "body": "11-05 리허설 · H3 클립 · 현우 목소리 · 45초"
+    },
+    {
+     "n": 2,
+     "head": "수업판",
+     "body": "LTX 영상 · 필재 목소리 · 약 60초 · 주제는 Codex가 정한다"
+    },
+    {
+     "n": 3,
+     "head": "주제 예",
+     "body": "다리 이음매에는 왜 틈이 있을까"
+    },
+    {
+     "n": 4,
+     "head": "음악 표기",
+     "body": "Floating Cities · Kevin MacLeod · CC BY 4.0"
+    }
+   ],
+   "action": {
+    "label": "실습",
+    "items": [
+     {
+      "kind": "link",
+      "href": "https://wall.woohee.me",
+      "text": "수업 업로드 월"
+     },
+     {
+      "kind": "download",
+      "href": "/downloads/session6/example.zip",
+      "text": "리허설 결과 파일 묶음"
+     },
+     {
+      "kind": "download",
+      "href": "/downloads/session6/demo/my-short.mp4",
+      "text": "리허설 완성본"
+     }
+    ]
+   }
+  }
+ ]
+}

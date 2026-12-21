@@ -1,0 +1,73 @@
+{
+  "id": "art-3-9",
+  "title": "저장한 스킬을 다음 대화에서 사용",
+  "slides": [
+    {
+      "id": "art-3-9-1",
+      "title": "새 대화의 프로젝트 스킬",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session3/captures/project-skill-menu.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 80,
+            "y": 51
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "$comfy 검색",
+          "body": "같은 폴더의 새 대화에서 Comfy 공식 CLI 표시"
+        },
+        {
+          "n": "!",
+          "head": "Project 표시",
+          "body": "현재 프로젝트에서 찾은 스킬"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://learn.chatgpt.com/docs/build-skills",
+            "text": "프로젝트 스킬과 명시적 호출"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-9-selected",
+      "title": "프로젝트 스킬 선택",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session3/captures/project-skill-selected.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 25,
+            "y": 64
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Comfy 공식 CLI",
+          "body": "입력창에 선택한 스킬 표시 · 이어서 작업 요청 입력"
+        },
+        {
+          "n": "!",
+          "head": "캡처 상태",
+          "body": "스킬 선택까지만 · 새 작업 메시지 전송 없음"
+        }
+      ]
+    }
+  ],
+  "summary": "프로젝트 스킬 파일 · 새 대화의 스킬 목록"
+}

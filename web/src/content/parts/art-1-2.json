@@ -1,0 +1,79 @@
+{
+  "id": "art-1-2",
+  "title": "로컬 모델과 유료 모델",
+  "summary": "GPU 사용 방식과 모델 선택",
+  "slides": [
+    {
+      "id": "art-1-2-1",
+      "title": "GPU와 모델 사용료",
+      "template": "illustration",
+      "illustration": "/illustrations/s1-local-vs-paid.svg",
+      "notes": [
+        {
+          "n": 1,
+          "head": "GPU",
+          "body": "AI 모델은 GPU에서 돌아가요. 모델을 공개한 곳에서는 파일을 받아 내 GPU로 돌릴 수 있어요."
+        },
+        {
+          "n": 2,
+          "head": "GPU 대여",
+          "body": "GPU를 직접 사기 부담스러울 때는 Comfy Cloud처럼 GPU를 빌려 주는 곳을 써요. 공개하지 않은 유료 모델은 제공하는 곳에서 사용료를 내고 써요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-2-2",
+      "title": "템플릿 카드의 GB",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/comfy-template-size.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "로컬 카드",
+          "body": "수업에서 보는 템플릿 카드에 GB가 적혀 있으면 받아서 돌릴 수 있는 로컬 모델이에요."
+        },
+        {
+          "n": 2,
+          "head": "유료 카드",
+          "body": "이 목록에서 GB가 없는 유료 카드는 실행 전에 결제 표시를 한 번 더 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-2-3",
+      "title": "용도별 모델 선택",
+      "template": "table",
+      "columns": [
+        "용도",
+        "모델",
+        "기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "여러 번 연습",
+            "로컬 모델",
+            "낮은 반복 비용"
+          ]
+        },
+        {
+          "cells": [
+            "포트폴리오",
+            "유료 모델",
+            "필요한 결과에만 결제"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "연습과 제출",
+          "body": "연습은 로컬 모델로 여러 번 해 보세요. 포트폴리오에 넣을 결과에만 유료 모델을 써요."
+        }
+      ]
+    }
+  ]
+}

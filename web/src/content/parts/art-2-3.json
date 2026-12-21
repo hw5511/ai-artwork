@@ -1,0 +1,231 @@
+{
+  "id": "art-2-3",
+  "title": "로컬 모델과 유료 API 노드",
+  "slides": [
+    {
+      "title": "로컬 모델과 유료 API",
+      "template": "table",
+      "columns": [
+        "구분",
+        "로컬 모델 노드",
+        "유료 API 노드"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "실행 위치",
+            "내 PC · Cloud ComfyUI",
+            "외부 회사 서버"
+          ]
+        },
+        {
+          "cells": [
+            "준비",
+            "모델 파일 · 하드웨어",
+            "Comfy 로그인 · API 크레딧"
+          ]
+        },
+        {
+          "cells": [
+            "비용",
+            "내 장비 · Cloud GPU 사용량",
+            "노드의 실행 크레딧"
+          ]
+        },
+        {
+          "cells": [
+            "장점",
+            "모델·설정 직접 조정",
+            "큰 모델의 파일 설치 생략"
+          ]
+        },
+        {
+          "cells": [
+            "확인",
+            "모델 크기 · 메모리",
+            "실행 전 비용 · 전송 입력"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "노드 구분",
+          "body": "모델 파일 로더 · 회사 이름의 API 노드"
+        },
+        {
+          "n": 2,
+          "head": "같은 조건",
+          "body": "같은 프롬프트와 생성 조건"
+        }
+      ],
+      "id": "art-2-3-1"
+    },
+    {
+      "id": "art-2-3-2",
+      "title": "이미지 비교 공통 프롬프트",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/image-compare-shared-prompt.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 0,
+            "y": 42
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Prompt (shared)",
+          "body": "비교 모델에 같은 공원 산책 문장 적용"
+        },
+        {
+          "n": "!",
+          "head": "실행 그룹",
+          "body": "필요한 그룹만 활성화 · 실행 전 모델·노드 확인"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "A man in his 30s walking a golden retriever on a leash along a tree-lined path in a city park, sunny afternoon, natural light, photo",
+            "desc": "이미지 비교 프롬프트"
+          },
+          {
+            "kind": "copy",
+            "value": "30대 남성이 화창한 오후, 나무가 늘어선 도심 공원 길에서 골든리트리버의 목줄을 잡고 산책하는 모습. 자연광의 사진.",
+            "desc": "한국어 뜻"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-3-image-nodes",
+      "title": "이미지 모델과 API 비용",
+      "template": "compare",
+      "left": {
+        "label": "Z-Image Turbo 로더",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/captures/image-compare-local-loader.png"
+        }
+      },
+      "right": {
+        "label": "GPT Image API",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/captures/image-compare-api-node.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "모델 파일",
+          "body": "UNet 모델 파일명 확인"
+        },
+        {
+          "n": 2,
+          "head": "credits/Run",
+          "body": "API 노드의 실행 비용 · 크기·품질 설정 확인"
+        },
+        {
+          "n": "!",
+          "head": "캡처 상태",
+          "body": "2026-10-29 표시값 · API 실행 없음"
+        }
+      ]
+    },
+    {
+      "id": "art-2-3-video-prompt",
+      "title": "5초 영상 공통 프롬프트",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/video-compare-prompt.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 0,
+            "y": 42
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Prompt (shared)",
+          "body": "영상 비교 모델에 같은 장면·움직임 적용"
+        }
+      ]
+    },
+    {
+      "title": "5초 영상 비교 실습",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/video-compare-api-node.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 73,
+            "y": 4
+          },
+          {
+            "n": 2,
+            "x": 93,
+            "y": 47
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "실행 비용",
+          "body": "노드 오른쪽 위 credits/Run 표시"
+        },
+        {
+          "n": 2,
+          "head": "duration",
+          "body": "5초 설정 · 한 모델씩 비교"
+        },
+        {
+          "n": "!",
+          "head": "캡처 상태",
+          "body": "API 노드 설정 화면 · 영상 생성 없음"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "A man walks his golden retriever along a sunny park path, the dog trots ahead wagging its tail, slow side tracking shot, natural light",
+            "desc": "5초 영상 비교 프롬프트"
+          },
+          {
+            "kind": "copy",
+            "value": "남성이 햇빛 드는 공원 길에서 골든리트리버를 산책시킵니다. 개는 꼬리를 흔들며 앞서 종종걸음으로 걷고, 카메라는 옆에서 천천히 따라갑니다. 자연광입니다.",
+            "desc": "한국어 뜻"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step3/image_compare_sheet.json",
+            "text": "로컬 모델과 API 이미지 비교 시트 (.json)"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step3/video_compare_5s.json",
+            "text": "로컬 모델과 API 5초 영상 비교 템플릿 (.json)"
+          }
+        ]
+      },
+      "id": "art-2-3-3"
+    }
+  ],
+  "summary": "실행 위치·준비물·비용의 차이"
+}

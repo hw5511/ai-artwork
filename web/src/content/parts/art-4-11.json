@@ -1,0 +1,307 @@
+{
+  "id": "art-4-11",
+  "title": "480 확인·720 생성",
+  "summary": "19:30~19:55 · 480p로 방향 확인 뒤 720p 최종 생성",
+  "slides": [
+    {
+      "id": "art-4-11-480",
+      "title": "480p 먼저 생성",
+      "template": "table",
+      "columns": [
+        "항목",
+        "수업 실측"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "화질",
+            "480p · 24fps"
+          ]
+        },
+        {
+          "cells": [
+            "참조",
+            "시트모음 4장"
+          ]
+        },
+        {
+          "cells": [
+            "하드컷",
+            "3초 · 6초"
+          ]
+        },
+        {
+          "cells": [
+            "비용",
+            "클립 3개+재생성 $0.80 · 약 169크레딧"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "수업 프롬프트",
+          "body": "H3 스킬의 타임스탬프·하드컷·참조 방식 · 시트만 참조"
+        },
+        {
+          "n": 2,
+          "head": "480의 용도",
+          "body": "프롬프트 방향 확인 · 720으로 다시 뽑으면 움직임·구도도 새로 생성"
+        },
+        {
+          "n": 3,
+          "head": "클립 2 결과",
+          "body": "자리 교환이 흐림 · 누가·어디서·어디로를 한 문장으로"
+        },
+        {
+          "n": 4,
+          "head": "비용 출처",
+          "body": "수업 청구 기록 $0.80 · 약 1,100원"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "그 스킬을 참고해서 타임스탬프구조와 멀티샷 하드컷구조 그리고 참조방식을 지키면서, comfy cli로 현재 만든 시트들만 레퍼런스로 투입해서, 대본으로 만든 클립 3개를 minimax 로컬모델로 comfy cloud로 480화질로 영상을 생성해줘",
+            "desc": "480p 생성"
+          },
+          {
+            "kind": "copy",
+            "value": "클립 2에서 컷을 넘어 이어지는 자리 교환을 '누가, 어디서, 어디로'가 한 문장에 들어가게 다시 써줘. 그 클립만 480으로 다시 생성하고 다른 클립은 그대로 둬.",
+            "desc": "클립 2 고치기"
+          }
+        ]
+      }
+    },
+    {
+      "title": "720p와 파트너 768P",
+      "template": "table",
+      "columns": [
+        "경로",
+        "실제 설정"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "오늘 경로",
+            "video_minimax_h3_r2v"
+          ]
+        },
+        {
+          "cells": [
+            "생성 노드",
+            "MiniMaxH3ReferenceToVideo"
+          ]
+        },
+        {
+          "cells": [
+            "영상 크기",
+            "width 1280 · height 720"
+          ]
+        },
+        {
+          "cells": [
+            "시간·샘플링",
+            "243프레임 · 24fps · turbo 4스텝"
+          ]
+        },
+        {
+          "cells": [
+            "파트너 H3",
+            "api_minimax_h3_r2v · 768P / 2K"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "실제 720p",
+          "body": "오픈 모델 H3 R2V · Cloud GPU 실행"
+        },
+        {
+          "n": 2,
+          "head": "템플릿 보정",
+          "body": "연결된 ResolutionSelector 대신 크기 직접 지정 · Cloud의 fp16 비디오 VAE"
+        },
+        {
+          "n": 3,
+          "head": "10초 사용",
+          "body": "243프레임은 약 10.125초 · 앞 10초를 CPU로 잘라 업스케일 입력"
+        },
+        {
+          "n": 4,
+          "head": "파트너 옵션",
+          "body": "MinimaxHailuo03ReferenceNode에 720P 없음 · 768P를 720으로 표기 금지"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "download",
+            "href": "/downloads/session4/own-story/workflow-kit.zip",
+            "text": "검증한 워크플로 묶음"
+          }
+        ]
+      },
+      "id": "art-4-11-1"
+    },
+    {
+      "title": "생성 비용",
+      "template": "table",
+      "columns": [
+        "경로",
+        "계산 기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "오픈 모델 H3",
+            "GPU 초 × 약 0.2732크레딧"
+          ]
+        },
+        {
+          "cells": [
+            "참고 실측",
+            "768p 10초·참조 4장 1편 = GPU 720초 · 약 200크레딧"
+          ]
+        },
+        {
+          "cells": [
+            "수업 480p",
+            "클립 3개+재생성 $0.80 · 약 169크레딧"
+          ]
+        },
+        {
+          "cells": [
+            "파트너 H3 768P",
+            "27.16크레딧/초 × 30초 = 814.8"
+          ]
+        },
+        {
+          "cells": [
+            "Standard 플랜",
+            "월 4,200크레딧"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "GPU 단가 출처",
+          "body": "comfy-cli cloud.md·credits.md · 2026-08-26 인보이스 역산 실측"
+        },
+        {
+          "n": 2,
+          "head": "파트너 단가 출처",
+          "body": "공식 Partner Node Pricing · 30초 약 815크레딧 · 참조 5장 이내"
+        },
+        {
+          "n": 3,
+          "head": "제출 전 확인",
+          "body": "CLI 숫자 견적 유무·예산 확인 · 오픈 모델의 파트너 견적 0은 무료 의미 아님"
+        },
+        {
+          "n": 4,
+          "head": "플랜·추가 비용",
+          "body": "공식 연간 50,400÷12 = 월 4,200 환산 · 재생성·업스케일 별도"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "저장한 Comfy 스킬과 session4/references.json을 읽고 Comfy CLI로 클립 3개의 생성 준비를 해줘. 지금은 견적·오프라인 검증·--where cloud --print-prompt까지만. 로그인·계정 조회·업로드·제출·크레딧 사용은 하지 마.\n갤러리 video_minimax_h3_r2v 기반, MiniMaxH3ReferenceToVideo의 width=1280, height=720, length=243, 24fps, 템플릿의 4스텝 turbo 사용. Cloud 목록의 minimax_h3_video_vae_fp16.safetensors를 사용하고 프롬프트·참조 순서를 그대로 반영해 session4/cloud/clip1.api.json~clip3.api.json으로 저장해줘.\n생성과 업스케일은 GPU 사용 초×약 0.2732크레딧의 시간 과금이야(수업 비용 근거 파일의 실측 단가). CLI가 숫자 견적을 주지 않으면 총액 미확정으로 표시하고 예산 확인 뒤 제출할 계획만 써줘. 파트너 견적 0을 무료로 설명하지 마. 생성 후 앞 10초를 쓸 거야. 오류 1026이면 원문을 보여주고 자동 재시도는 멈춰줘.",
+            "desc": "실습 프롬프트"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session4/own-story/cost-sources.txt",
+            "text": "수업 비용 근거"
+          },
+          {
+            "kind": "link",
+            "href": "https://docs.comfy.org/tutorials/partner-nodes/pricing",
+            "text": "파트너 단가"
+          },
+          {
+            "kind": "link",
+            "href": "https://comfy.org/pricing",
+            "text": "Comfy 플랜"
+          }
+        ]
+      },
+      "id": "art-4-11-2"
+    },
+    {
+      "title": "제출과 회수",
+      "template": "table",
+      "columns": [
+        "순서",
+        "확인 항목"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1 · 검증",
+            "노드·해상도·프롬프트·참조 순서"
+          ]
+        },
+        {
+          "cells": [
+            "2 · 미리보기",
+            "--where cloud --print-prompt"
+          ]
+        },
+        {
+          "cells": [
+            "3 · 승인 뒤 제출",
+            "업로드 cloud_name 반영 · 작업 ID"
+          ]
+        },
+        {
+          "cells": [
+            "4 · 완료 뒤 회수",
+            "jobs wait · download · 원본 보관"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "미리보기 결과",
+          "body": "API 입력 검사만 완료 · 로그인·업로드·유료 실행 미검증"
+        },
+        {
+          "n": 2,
+          "head": "업로드 응답",
+          "body": "반환된 cloud_name을 LoadImage에 반영 · 다시 미리보기"
+        },
+        {
+          "n": 3,
+          "head": "실행 승인",
+          "body": "GPU 시간 과금과 예산 확인 뒤 한 클립부터 제출"
+        },
+        {
+          "n": 4,
+          "head": "오류 1026",
+          "body": "원문 확인 후 중단 · 자동 재시도 제외 · 새 비용 확인"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "비용과 예산을 확인했어. 저장한 Comfy 스킬을 읽고 클립1부터 Comfy Cloud에서 생성해줘.\nsession4/references.json의 참조 이미지를 Comfy CLI로 업로드하고, 응답의 cloud_name을 session4/cloud/clip1.api.json의 LoadImage에 반영한 뒤 --where cloud --print-prompt로 다시 확인해줘. 이상이 없으면 --allow-spend로 제출하고 작업 ID를 알려줘.\njobs wait와 download로 결과를 받아 앞 10초를 ffmpeg CPU로 잘라 session4/clips/clip1-720.mp4에 저장해줘. 결과를 열어 확인한 다음 클립2·3도 같은 순서로 진행해줘. 오류 1026이면 원문을 보여주고 자동 재시도는 하지 마.",
+            "desc": "생성 실행"
+          }
+        ]
+      },
+      "id": "art-4-11-3"
+    }
+  ]
+}

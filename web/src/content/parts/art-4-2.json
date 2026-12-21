@@ -1,0 +1,40 @@
+{
+  "id": "art-4-2",
+  "title": "작업 폴더",
+  "summary": "18:00~18:10 · 3회차 작업 폴더와 Comfy 스킬 확인",
+  "slides": [
+    {
+      "title": "같은 작업 폴더",
+      "template": "illustration",
+      "illustration": "/illustrations/project-folder.svg",
+      "notes": [
+        {
+          "n": 1,
+          "head": "폴더 선택",
+          "body": "Codex 데스크톱에서 3회차 작업 폴더 열기"
+        },
+        {
+          "n": 2,
+          "head": "실행 환경",
+          "body": "GPT-6.1 Sol · 전체 권한 · 저장한 Comfy 스킬"
+        },
+        {
+          "n": 3,
+          "head": "파일 확인",
+          "body": "프로젝트 스킬 경로 확인 · 오늘 파일은 session4 아래"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "3회차 작업 폴더를 다시 열었어. 현재 폴더와 저장한 Comfy 스킬 경로, Comfy CLI 버전을 확인해줘. 오늘 파일은 session4 아래에 저장해. 로그인·계정 조회·업로드·유료 생성은 하지 마.",
+            "desc": "실습 프롬프트"
+          }
+        ]
+      },
+      "id": "art-4-2-1"
+    }
+  ]
+}

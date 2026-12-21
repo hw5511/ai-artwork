@@ -1,0 +1,148 @@
+{
+ "id": "art-6-4",
+ "title": "비슷한 쇼츠 한 번에",
+ "summary": "주제 → 이미지 → LTX 영상 → 필재 낭독 → Remotion 60초",
+ "slides": [
+  {
+   "id": "art-6-4-1",
+   "title": "한 번에 맡기기",
+   "template": "table",
+   "columns": [
+    "순서",
+    "Codex가 하는 일",
+    "쓰는 스킬"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1",
+      "분석 결과로 주제 정하기",
+      "Codex"
+     ]
+    },
+    {
+     "cells": [
+      "2",
+      "필요한 이미지",
+      "Codex 이미지 도구"
+     ]
+    },
+    {
+     "cells": [
+      "3",
+      "영상 소스",
+      "Comfy CLI · LTX"
+     ]
+    },
+    {
+     "cells": [
+      "4",
+      "음성 소스",
+      "Typecast CLI · 필재"
+     ]
+    },
+    {
+     "cells": [
+      "5",
+      "60초 쇼츠 편집",
+      "Remotion"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "n": 1,
+     "head": "한 문장",
+     "body": "주제부터 편집까지 한 번에 · 단계별 지시 없음"
+    },
+    {
+     "n": 2,
+     "head": "주제",
+     "body": "분석 결과에 맞춰 Codex가 정한다 · 원하면 주제 한 줄을 덧붙인다"
+    },
+    {
+     "n": 3,
+     "head": "목소리",
+     "body": "Typecast 필재"
+    },
+    {
+     "n": 4,
+     "head": "길이",
+     "body": "약 60초"
+    }
+   ],
+   "action": {
+    "label": "실습",
+    "items": [
+     {
+      "kind": "copy",
+      "desc": "비슷한 쇼츠 만들기",
+      "value": "분석 결과를 토대로 비슷한 영상을 만들어보고 싶어 적절한 주제를 정하고 필요한 이미지를 생성한다음 comfy cli 스킬을 사용해서 ltx 모델로 영상 소스를 만들고, 타입캐스트 cli스킬을 사용해서 '필재'보이스를 사용해서 음성 소스를 만든다음, remotion 스킬을 사용해서 60초 정도되는 쇼츠를 만들어줘"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-6-4-2",
+   "title": "이미지 예시",
+   "template": "screen",
+   "screen": {
+    "kind": "shot",
+    "src": "/lectures/images/session6/short-images.jpg"
+   },
+   "notes": [
+    {
+     "n": 1,
+     "head": "리허설 예",
+     "body": "다리 이음매 편 · 샷 10장 · 같은 그림체"
+    },
+    {
+     "n": 2,
+     "head": "글자 없음",
+     "body": "자막은 편집에서 얹는다"
+    },
+    {
+     "n": 3,
+     "head": "다시 만들기",
+     "body": "Codex가 열어 보고 어긋난 장면을 다시 생성"
+    },
+    {
+     "n": 4,
+     "head": "수업판",
+     "body": "장수와 구성은 Codex가 정한다"
+    }
+   ]
+  },
+  {
+   "id": "art-6-4-3",
+   "title": "영상 소스 예시",
+   "template": "screen",
+   "screen": {
+    "kind": "shot",
+    "src": "/lectures/images/session6/clip-S05-grid.jpg"
+   },
+   "notes": [
+    {
+     "n": 1,
+     "head": "리허설 예",
+     "body": "H3 클립 · 수업에서는 LTX"
+    },
+    {
+     "n": 2,
+     "head": "대사와 비교",
+     "body": "움직임이 대사와 반대면 정지 이미지로 대체"
+    },
+    {
+     "n": 3,
+     "head": "길이",
+     "body": "클립 5~8초 · 나머지 샷은 정지 이미지에 카메라 움직임"
+    },
+    {
+     "n": 4,
+     "head": "대기",
+     "body": "영상 생성은 한 번에 하나씩"
+    }
+   ]
+  }
+ ]
+}
