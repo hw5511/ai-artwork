@@ -1,0 +1,58 @@
+{
+  "id": "art-3-next",
+  "title": "다음 시간 준비",
+  "summary": "수상 광고와 연출 참고 자료",
+  "slides": [
+    {
+      "id": "art-3-next-1",
+      "title": "광고 참고 자료",
+      "template": "table",
+      "columns": [
+        "준비물",
+        "찾는 곳"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "수상 광고 1편",
+            "대한민국광고대상 수상작"
+          ]
+        },
+        {
+          "cells": [
+            "연출 참고 1개",
+            "Behance 감독 트리트먼트"
+          ]
+        },
+        {
+          "cells": [
+            "내 광고 아이템",
+            "한 줄 메모"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "광고 아이템 한 줄",
+          "body": "광고와 연출 참고 자료를 하나씩 고르고 링크를 남겨요. 내가 광고하고 싶은 물건이나 서비스를 한 줄로 적어 오세요."
+        }
+      ],
+      "action": {
+        "label": "자료",
+        "items": [
+          {
+            "kind": "link",
+            "text": "대한민국광고대상",
+            "href": "https://adawards.ad.co.kr/"
+          },
+          {
+            "kind": "link",
+            "text": "Behance 감독 트리트먼트 검색",
+            "href": "https://www.behance.net/search/projects?search=director%27s%20treatment"
+          }
+        ]
+      }
+    }
+  ]
+}

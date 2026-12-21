@@ -1,0 +1,32 @@
+{
+  "id": "art-3-sound",
+  "title": "효과음",
+  "summary": "earshot으로 듣고 고르기",
+  "slides": [
+    {
+      "id": "art-3-sound-1",
+      "title": "문종 · 책장 효과음",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/codex-earshot.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "후보 듣기",
+          "body": "파일 이름만 보고 고르지 말고 후보를 들어 봐요. 말소리를 덮지 않는 짧은 소리를 골라요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "earshot 스킬을 사용해 사용 조건이 확인되는 짧은 문종 소리와 책장 넘기는 소리의 후보를 찾아 직접 들어 주세요. 음성을 가리지 않는 소리를 하나씩 골라 bell.wav와 page.wav로 저장하고, 출처와 사용 조건을 알려 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

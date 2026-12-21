@@ -1,0 +1,46 @@
+{
+  "id": "art-3-music",
+  "title": "배경음",
+  "summary": "Comfy 로컬 음악",
+  "slides": [
+    {
+      "id": "art-3-music-1",
+      "title": "책방 배경음",
+      "template": "table",
+      "columns": [
+        "로컬 모델 후보",
+        "실습 재료"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "ACE-Step",
+            "가사 없는 배경음"
+          ]
+        },
+        {
+          "cells": [
+            "MiniMax Music 3",
+            "가사 없는 배경음"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "목소리 뒤의 음악",
+          "body": "말을 가리지 않도록 가사 없는 곡을 만들어요. 두 모델 중 수업 환경에 준비된 로컬 모델을 골라요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI 스킬로 ACE-Step과 MiniMax Music 3 중 이 환경에서 로컬로 실행할 수 있는 음악 모델을 확인해 주세요. 가능한 모델로 작은 책방에 어울리는 잔잔한 기타와 피아노의 가사 없는 15초 배경음을 만들어 music.wav로 저장해 주세요. 둘 다 로컬에서 실행할 수 없다면 유료 서비스로 바꾸지 말고 알려 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
