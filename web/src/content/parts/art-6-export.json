@@ -1,0 +1,89 @@
+{
+  "id": "art-6-export",
+  "title": "업스케일과 최종 렌더",
+  "summary": "15분",
+  "slides": [
+    {
+      "id": "art-6-export-1",
+      "title": "영상 업스케일 선택",
+      "notes": [
+        {
+          "n": 1,
+          "head": "최종 편집본 기준",
+          "body": "강사가 같은 프레임에서 가장자리를 비교하는 걸 보고 내 영상도 확인해요. 너무 뭉개지면 원본 편집본을 보존하세요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "모델",
+        "대상"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "SeedVR2",
+            "영상 편집본"
+          ]
+        },
+        {
+          "cells": [
+            "RelayVSR",
+            "영상 편집본"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-export-2",
+      "title": "업스케일 실행",
+      "notes": [
+        {
+          "n": 1,
+          "head": "자막 선명도",
+          "body": "내보내기 설정을 본 뒤 내 영상에서 실행하세요. 영상만 키우고 자막은 편집 단계에서 다시 얹어요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/upscale-check.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Comfy CLI로 로컬 SeedVR2 또는 RelayVSR 중 사용할 수 있는 영상 업스케일 모델을 골라 주세요. Remotion에서 제목과 자막을 빼고 영상층을 내보낸 뒤 업스케일하고, 기존 컷과 타이밍은 유지하세요. 원본을 보존하고, 길이나 프레임이 달라지면 합치기 전에 알려 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-export-3",
+      "title": "최종 출력 검사",
+      "notes": [
+        {
+          "n": 1,
+          "head": "영상·음성·자막",
+          "body": "강사 결과를 재생한 뒤 내 최종 파일도 열어요. 길이, 세로 비율, 마지막 자막과 소리를 확인하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s6/episode-final.mp4"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Remotion에서 업스케일한 영상층에 기존 제목·자막과 믹스한 오디오를 다시 얹어 주세요. 9:16, 30~45초의 MP4를 episode-final.mp4로 렌더하고 영상 길이, 대사 싱크, 마지막 장면과 소리가 잘리지 않았는지 확인해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
