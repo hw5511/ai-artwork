@@ -113,7 +113,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI로 로컬 SeedVR2 7B로 krea2_sample.png를 업스케일하고, 로컬 RelayVSR 2x로 best_720p.mp4를 업스케일해 줘. 원본은 그대로 두고 결과를 krea2_upscaled.png와 best_upscaled.mp4로 저장해 줘.",
+            "value": "Comfy CLI로 로컬 SeedVR2 7B로 concept-01.png를 업스케일하고, 로컬 RelayVSR 2x로 1회차에 만든 춤추는 영상을 업스케일해 줘. 원본은 그대로 두고 결과를 concept-01_upscaled.png와 dance_upscaled.mp4로 저장해 줘.",
             "desc": "업스케일 실행 요청"
           }
         ]
