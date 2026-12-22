@@ -1,0 +1,58 @@
+{
+  "id": "art-3-edit",
+  "title": "Remotion 조립",
+  "summary": "30초 세로 MP4",
+  "slides": [
+    {
+      "id": "art-3-short-5",
+      "title": "Remotion 타임라인",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/s3v2-remotion-timeline.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "샷과 소리 배치",
+          "body": "샷 목록과 대본을 기준으로 이미지, 화면 글자, 음악과 효과음을 정확한 시간에 배치해요."
+        },
+        {
+          "n": 2,
+          "head": "렌더 확인",
+          "body": "MP4를 처음부터 끝까지 재생하면서 30초 길이와 타이밍을 확인하세요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Remotion 스킬로 topic.md, shots.md, script.md, sfx-plan.md와 작업 폴더의 실제 재료를 확인해 주세요. 필요한 재료가 빠졌다면 먼저 알려 주세요. 대본의 시간표에 따라 1080×1920 세로 30초 영상으로 배경, 캐릭터 포즈, 스티커와 화면 글자를 배치해 주세요. music.wav를 배경에 깔고 sfx-plan.md에 맞춰 2~4개 효과음을 타임라인에 올려 장면 동작과 맞추세요. 글자가 잘리지 않고 소리가 지나치게 크지 않은지 미리보기로 확인해 주세요. 정확히 30초 MP4로 렌더링해 my-short.mp4에 저장하고 가로·세로 크기, 길이, 재생 여부, 음악·효과음 타이밍을 검사한 결과를 알려 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-edit-2",
+      "title": "완성 쇼츠 예시",
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s3/s3v2-otter-short.mp4"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수달 예시 영상",
+          "body": "기존 수달 이미지로 조립한 영상 예시를 재생할 자리예요. 현재 완성 MP4는 준비 중이에요."
+        },
+        {
+          "n": 2,
+          "head": "내 쇼츠",
+          "body": "내가 만든 30초 MP4도 끝까지 재생해 화면과 소리를 확인하세요."
+        }
+      ]
+    }
+  ]
+}

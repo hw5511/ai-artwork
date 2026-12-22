@@ -1,26 +1,26 @@
 {
   "id": "art-3-skills",
   "title": "스킬 설치",
-  "summary": "earshot과 Remotion 준비",
+  "summary": "earshot · Remotion · 영상 분석",
   "slides": [
     {
       "id": "art-3-skills-1",
-      "title": "earshot · Remotion 설치",
+      "title": "스킬 3종 설치",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/shots/s3/codex-skills.png"
+        "src": "/shots/s3/s3v2-skills.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "Remotion 먼저",
-          "body": "Remotion 설치를 먼저 보내세요. 설치가 도는 동안 다른 대화에서 소리 실습을 시작하세요."
+          "head": "설치 요청",
+          "body": "세 스킬의 설치와 실행 확인을 Codex에 한 번에 맡겨요."
         },
         {
           "n": 2,
-          "head": "earshot 준비",
-          "body": "효과음 실습 전에는 earshot의 검사 결과를 확인해요."
+          "head": "실행 확인",
+          "body": "설치 이름만 확인하지 말고 간단한 실행 검사 결과도 확인하세요."
         }
       ],
       "action": {
@@ -28,7 +28,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "공식 저장소의 안내에 따라 Remotion 스킬(https://www.remotion.dev/docs/ai/skills)부터 설치하고, 이어 earshot(https://github.com/Leonxlnx/earshot) 스킬을 설치해 주세요. 이 작업 폴더에서 두 스킬을 읽고 실행할 수 있게 필요한 프로그램과 패키지를 설정해 주세요. 설치 후 각 스킬이 인식되는지와 간단한 실행 검사가 통과하는지 확인하고, 제가 직접 해야 할 로그인이나 승인이 있다면 그 단계만 알려 주세요."
+            "value": "공식 안내에 따라 earshot(https://github.com/Leonxlnx/earshot), Remotion 스킬(https://www.remotion.dev/docs/ai/skills), 영상 분석 스킬(https://github.com/hw5511/video-analysis-skill)을 이 작업 환경에 사용 가능한 스킬로 직접 설치해 주세요. 필요한 프로그램과 패키지도 직접 설치하고, 세 스킬이 인식되는지와 간단한 실행 검사(영상 분석은 vas doctor)가 통과하는지 확인해 주세요. 설치 파일이 아직 공개되지 않았거나 검사에 실패하면 완료로 표시하지 말고 알려 주세요. 제가 직접 해야 할 로그인이나 승인이 있으면 그때만 알려 주세요."
           }
         ]
       }

@@ -31,7 +31,7 @@
   <text x="724" y="452" font-family="Pretendard" font-size="26" font-weight="400" fill="#43474b">· 조명 방향과 색 온도</text>
   <text x="724" y="502" font-family="Pretendard" font-size="26" font-weight="400" fill="#43474b">· 선 굵기와 질감 표현</text>
   <text x="724" y="552" font-family="Pretendard" font-size="26" font-weight="400" fill="#43474b">· 구도와 렌즈 분위기</text>
-  <text x="724" y="622" font-family="Pretendard" font-size="24" font-weight="400" fill="#6b7178">로라 학습 없이 글로 재사용</text>
+  <text x="724" y="622" font-family="Pretendard" font-size="24" font-weight="400" fill="#6b7178">스타일 문장 재사용</text>
   <!-- Badge 2 -->
   <circle cx="680" cy="185" r="30" fill="#1273c4" stroke="#ffffff" stroke-width="6"/>
   <text x="680" y="196" text-anchor="middle" font-family="Pretendard" font-size="30" font-weight="700" fill="#ffffff">2</text>
