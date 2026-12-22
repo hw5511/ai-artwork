@@ -33,3 +33,26 @@
 - 미디어는 실제 재촬영·생성이 필요한 상태입니다. 콘텐츠 검사에 해당 미디어 및 과거 리허설 프롬프트 해시가 남습니다. 기존 리허설 보존 기준은 새 실습을 실제로 다시 실행하기 전까지 변경하지 않습니다.
 - `npm run build` 통과 (TypeScript + Vite, 2180 모듈).
 - 콘텐츠 검사: 기준 브랜치 78건 → 변경 후 90건. 증가한 12건은 위 촬영 경로 8개와 의도적으로 수정·제거한 이전 리허설 프롬프트 4개입니다. 나머지 기존 검사 실패는 이번 작업 범위 밖입니다.
+
+- 390px 화면의 관련 슬라이드(22~32)에서 가로 넘침이 없고 두 복사 버튼의 클립보드 원문 일치를 확인했습니다.
+- 1920×1080 전체 화면 17쌍을 [docs/review/s179](docs/review/s179/)에 첨부합니다. 새 폴더 슬라이드에는 삽입 위치의 기존 CLI 설치 슬라이드가 변경 전 화면으로 대응합니다. 촬영 필요 화면은 뷰어의 기존 준비 중 표시입니다.
+
+| 슬라이드 ID | 변경 전 | 변경 후 |
+|---|---|---|
+| art-1-4-4 | [전](docs/review/s179/art-1-4-4-before.webp) | [후](docs/review/s179/art-1-4-4-after.webp) |
+| art-1-5-1 | [전](docs/review/s179/art-1-5-1-before.webp) | [후](docs/review/s179/art-1-5-1-after.webp) |
+| art-1-5-2 | [전](docs/review/s179/art-1-5-2-before.webp) | [후](docs/review/s179/art-1-5-2-after.webp) |
+| art-1-5-3 | [전](docs/review/s179/art-1-5-3-before.webp) | [후](docs/review/s179/art-1-5-3-after.webp) |
+| art-1-5-4 | [전](docs/review/s179/art-1-5-4-before.webp) | [후](docs/review/s179/art-1-5-4-after.webp) |
+| art-1-5-5 | [전](docs/review/s179/art-1-5-5-before.webp) | [후](docs/review/s179/art-1-5-5-after.webp) |
+| art-1-5-6 | [전](docs/review/s179/art-1-5-6-before.webp) | [후](docs/review/s179/art-1-5-6-after.webp) |
+| art-1-6-1 | [전](docs/review/s179/art-1-6-1-before.webp) | [후](docs/review/s179/art-1-6-1-after.webp) |
+| art-1-6-2 | [전](docs/review/s179/art-1-6-2-before.webp) | [후](docs/review/s179/art-1-6-2-after.webp) |
+| art-1-6-3 | [전](docs/review/s179/art-1-6-3-before.webp) | [후](docs/review/s179/art-1-6-3-after.webp) |
+| art-1-1-cover | [전](docs/review/s179/art-1-1-cover-before.webp) | [후](docs/review/s179/art-1-1-cover-after.webp) |
+| art-1-2-cover | [전](docs/review/s179/art-1-2-cover-before.webp) | [후](docs/review/s179/art-1-2-cover-after.webp) |
+| art-1-3-cover | [전](docs/review/s179/art-1-3-cover-before.webp) | [후](docs/review/s179/art-1-3-cover-after.webp) |
+| art-1-4-cover | [전](docs/review/s179/art-1-4-cover-before.webp) | [후](docs/review/s179/art-1-4-cover-after.webp) |
+| art-1-5-cover | [전](docs/review/s179/art-1-5-cover-before.webp) | [후](docs/review/s179/art-1-5-cover-after.webp) |
+| art-1-6-cover | [전](docs/review/s179/art-1-6-cover-before.webp) | [후](docs/review/s179/art-1-6-cover-after.webp) |
+| art-1-5-folder | [전](docs/review/s179/art-1-5-folder-before.webp) | [후](docs/review/s179/art-1-5-folder-after.webp) |
