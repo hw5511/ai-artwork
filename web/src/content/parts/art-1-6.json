@@ -1,21 +1,26 @@
 {
   "id": "art-1-6",
   "title": "첫 맡기기",
-  "summary": "이미지 한 장과 5초 영상",
+  "summary": "이미지 한 장을 만들고 8초 영상까지",
   "slides": [
     {
       "id": "art-1-6-1",
-      "title": "첫 이미지",
+      "title": "이미지와 영상 한 번에 맡기기",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/shots/s1/delegate-image.png"
+        "src": "/shots/s1/delegate-dance.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "한 장",
-          "body": "무엇을 그릴지 한 문장으로 적어요. 완성된 파일 위치도 함께 받아요."
+          "head": "한 번에 맡겨요",
+          "body": "프롬프트를 복사해 Codex에 보내세요. 인물 이미지를 만들고 그 이미지로 영상까지 만들어 달라는 요청이에요."
+        },
+        {
+          "n": 2,
+          "head": "Codex가 이미지를 만들어요",
+          "body": "20대 남자 전신 이미지는 Codex가 직접 만들어요. 영상의 첫 장면이 돼요."
         }
       ],
       "action": {
@@ -23,7 +28,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "저장해 둔 Comfy CLI 스킬을 사용해서 햇빛이 드는 창가에 놓인 노란 머그잔 사진을 한 장 만들어 주세요. 결과를 이 작업 폴더에 이미지 파일로 저장하고, 파일 이름과 저장 위치를 알려 주세요.",
+            "value": "테스트로 너가 직접 20대 남자 전신 이미지를 만든다음 그 이미지를 comfy cli의 ltx2.5 i2v를 사용해서 춤추는 8초짜리 영상 만들어줘",
             "desc": "Codex 프롬프트"
           }
         ]
@@ -31,29 +36,24 @@
     },
     {
       "id": "art-1-6-2",
-      "title": "첫 영상",
+      "title": "Comfy CLI로 영상 만들기",
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/shots/s1/delegate-video.png"
+        "src": "/shots/s1/delegate-dance-video.png"
       },
       "notes": [
         {
           "n": 1,
-          "head": "5초·720p",
-          "body": "길이와 해상도를 함께 적어요. 앞에서 만든 이미지가 영상의 첫 장면이에요."
+          "head": "LTX 2.5 i2v",
+          "body": "Codex가 방금 만든 이미지를 Comfy CLI의 LTX 2.5 i2v에 넣어요. 이미지 한 장에서 움직임이 시작되는 방식이에요."
+        },
+        {
+          "n": 2,
+          "head": "춤추는 8초",
+          "body": "요청한 길이는 8초예요. 영상이 만들어질 때까지 기다리며 진행 상황을 확인하세요."
         }
-      ],
-      "action": {
-        "label": "실습",
-        "items": [
-          {
-            "kind": "copy",
-            "value": "저장해 둔 Comfy CLI 스킬을 사용해서 방금 저장한 노란 머그잔 이미지를 첫 장면으로, 카메라가 잔을 향해 천천히 다가가는 5초 영상을 LTX로 만들어 주세요. 해상도는 720p로 맞춰 주세요. 결과를 이 작업 폴더에 영상 파일로 저장하고, 파일 이름과 저장 위치를 알려 주세요.",
-            "desc": "Codex 프롬프트"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "art-1-6-3",
@@ -63,26 +63,26 @@
         "label": "이미지",
         "screen": {
           "kind": "shot",
-          "src": "/shots/s1/first-image.png"
+          "src": "/shots/s1/dance-image.png"
         }
       },
       "right": {
         "label": "영상",
         "screen": {
           "kind": "video",
-          "src": "/shots/s1/first-video.mp4"
+          "src": "/shots/s1/dance-video.mp4"
         }
       },
       "notes": [
         {
           "n": 1,
           "head": "이미지",
-          "body": "저장된 이미지와 영상 첫 장면이 어떻게 이어지는지 보세요."
+          "body": "Codex가 만든 20대 남자 전신 이미지예요. 영상의 첫 장면이 돼요."
         },
         {
           "n": 2,
           "head": "영상",
-          "body": "영상을 재생해서 카메라 움직임과 길이를 확인하세요."
+          "body": "영상을 재생해서 춤추는 움직임과 8초 길이를 확인하세요."
         }
       ]
     }

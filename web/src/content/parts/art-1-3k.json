@@ -1,0 +1,153 @@
+{
+  "id": "art-1-3k",
+  "title": "t2i 실습: Krea2 템플릿",
+  "summary": "Comfy Cloud 템플릿에서 Krea2로 글만으로 이미지 만들기",
+  "slides": [
+    {
+      "id": "art-1-3k-1",
+      "title": "템플릿 버튼 누르기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/krea2-01-template-menu.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "오른쪽 템플릿",
+          "body": "Comfy Cloud 오른쪽에 있는 「템플릿」 버튼을 눌러요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3k-2",
+      "title": "krea2 검색",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/krea2-02-search.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "검색",
+          "body": "검색창에 krea2를 적고 Krea2 text to image 템플릿을 찾아요."
+        },
+        {
+          "n": 2,
+          "head": "이름 확인",
+          "body": "화면에 보이는 이름과 같은지 확인하고 눌러요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3k-3",
+      "title": "그리드 화면으로 열기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/krea2-03-open-grid.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "노드 화면",
+          "body": "템플릿이 노드가 이어진 그리드 화면으로 열려요. 앱 모드가 아니라 이 화면으로 수업해요."
+        },
+        {
+          "n": 2,
+          "head": "프롬프트 노드",
+          "body": "글을 적는 노드가 프롬프트 자리예요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3k-4",
+      "title": "기본 프롬프트 읽기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/krea2-04-default-prompt.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "무엇을 적나",
+          "body": "누가 무엇을 하는지, 어떤 장소인지를 먼저 적어요."
+        },
+        {
+          "n": 2,
+          "head": "어떻게 보이나",
+          "body": "빛, 구도, 질감을 이어서 적어요. 기본 프롬프트가 이 순서로 쓰여 있어요."
+        },
+        {
+          "n": 3,
+          "head": "느낌",
+          "body": "짧은 키워드를 나열하기보다 장면을 문장으로 설명하는 느낌이에요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3k-5",
+      "title": "기본 템플릿 그대로 실행",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/krea2-05-default-result.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 실행",
+          "body": "프롬프트를 바꾸지 않고 실행 버튼을 한 번 눌러요."
+        },
+        {
+          "n": 2,
+          "head": "결과 보기",
+          "body": "기본 프롬프트가 어떤 그림을 만드는지 먼저 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-3k-6",
+      "title": "프롬프트 바꿔 실습",
+      "template": "compare",
+      "left": {
+        "label": "기본 결과",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s1/krea2-05-default-result.png"
+        }
+      },
+      "right": {
+        "label": "바꾼 결과",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s1/krea2-06-changed-result.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "같은 결로",
+          "body": "기본 프롬프트처럼 장소, 빛, 질감을 문장으로 적었어요."
+        },
+        {
+          "n": 2,
+          "head": "비교",
+          "body": "바뀐 말이 그림의 어디에 나타나는지 비교해 보세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "비 온 뒤 이른 아침의 골목 카페 앞, 젖은 돌바닥에 노란 가로등 빛이 비치고 흰 도자기 컵에 담긴 따뜻한 커피가 작은 나무 테이블 위에 놓여 있다. 가까이에서 찍은 실사 사진, 얕은 심도, 차분한 색감.",
+            "desc": "바꿔 보는 프롬프트"
+          }
+        ]
+      }
+    }
+  ]
+}

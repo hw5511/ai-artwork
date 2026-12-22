@@ -1,7 +1,7 @@
 {
   "id": "art-2-ref",
   "title": "레퍼런스와 그림체",
-  "summary": "레퍼런스를 GPT 에 주어 스타일을 글로 뽑아 쓰고, 로라는 개념만 확인합니다.",
+  "summary": "레퍼런스를 GPT 에 주어 스타일을 글로 뽑고, 핀터레스트 레퍼런스로 컨셉 이미지 3장을 만듭니다.",
   "slides": [
     {
       "id": "art-2-ref-1",
@@ -64,25 +64,172 @@
     },
     {
       "id": "art-2-ref-3",
-      "title": "LoRA",
+      "title": "레퍼런스 실습 순서",
       "template": "table",
       "columns": [
-        "용어",
-        "뜻"
+        "순서",
+        "할 일",
+        "결과"
       ],
       "rows": [
         {
           "cells": [
-            "LoRA",
-            "모델에 그림체 · 인물을 덧입히는 작은 파일"
+            "1",
+            "핀터레스트에서 [검색어 미정]를 검색해요",
+            "마음에 드는 그림이 보여요"
+          ]
+        },
+        {
+          "cells": [
+            "2",
+            "그림 4~5장을 저장해 「아트웍」 폴더의 references 폴더에 넣어요",
+            "레퍼런스 4~5장이 모여요"
+          ]
+        },
+        {
+          "cells": [
+            "3",
+            "GPT에게 그림들의 공통점을 말로 분석시켜요",
+            "style.txt가 생겨요"
+          ]
+        },
+        {
+          "cells": [
+            "4",
+            "분석을 줄여 컨셉 프롬프트로 만들고 이미지를 3장 만들어요",
+            "컨셉 이미지 3장이 생겨요"
           ]
         }
       ],
       "notes": [
         {
           "n": 1,
-          "head": "LoRA 뜻",
-          "body": "모델에 그림체 · 인물을 덧입히는 작은 파일이에요."
+          "head": "실습 스타일",
+          "body": "이번 실습의 스타일은 [스타일 이름 미정]이에요."
+        },
+        {
+          "n": 2,
+          "head": "저장 자리",
+          "body": "받은 그림은 모두 「아트웍」 폴더 안 references 폴더에 모아요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-ref-4",
+      "title": "핀터레스트에서 레퍼런스 찾기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/ref-practice-pinterest.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "검색",
+          "body": "검색창에 [검색어 미정]를 적어요."
+        },
+        {
+          "n": 2,
+          "head": "고르기",
+          "body": "색, 빛, 분위기가 서로 비슷한 그림을 4~5장 골라 저장하세요."
+        },
+        {
+          "n": 3,
+          "head": "폴더에 넣기",
+          "body": "저장한 그림을 「아트웍」 폴더의 references 폴더에 넣어요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-ref-5",
+      "title": "GPT에게 레퍼런스 분석 맡기기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/ref-practice-analysis.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "공통점",
+          "body": "그림 속 사물보다 색, 빛, 질감, 구도, 소품이 어떻게 반복되는지 말로 적게 해요."
+        },
+        {
+          "n": 2,
+          "head": "저장",
+          "body": "분석한 글은 style.txt로 저장해서 다음 장면에도 써요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "작업 폴더의 references 폴더에 있는 이미지 4~5장을 모두 보고, 공통으로 보이는 색, 빛, 질감, 구도, 소품을 말로 정리해 줘. 그림마다 다른 내용은 빼고 모든 그림이 함께 가진 분위기만 적어서 style.txt로 저장해 줘.",
+            "desc": "레퍼런스 분석 요청"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-ref-6",
+      "title": "컨셉 이미지 3장 만들기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/ref-practice-concept.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "컨셉 프롬프트",
+          "body": "분석한 글을 한 문단으로 줄이면 새 장면에도 같은 분위기를 이어 쓸 수 있어요."
+        },
+        {
+          "n": 2,
+          "head": "서로 다른 장면",
+          "body": "소재와 상황을 바꿔도 색과 빛은 같은지 확인하세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "style.txt의 내용을 한 문단의 컨셉 프롬프트로 줄여 concept.txt에 저장해 줘. 그 프롬프트에 references 폴더의 레퍼런스를 함께 참고해서, 서로 다른 장면 3장을 만들어 concept-1.png, concept-2.png, concept-3.png로 저장해 줘.",
+            "desc": "컨셉 이미지 요청"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-ref-7",
+      "title": "레퍼런스와 결과 비교",
+      "template": "compare",
+      "left": {
+        "label": "레퍼런스",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/ref-practice-references.png"
+        }
+      },
+      "right": {
+        "label": "컨셉 이미지",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/ref-practice-result.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "비교",
+          "body": "색, 빛, 질감이 레퍼런스와 이어지는지 보세요."
+        },
+        {
+          "n": 2,
+          "head": "다시 맡기기",
+          "body": "달라진 곳이 있으면 style.txt의 문장을 고쳐 다시 요청해요."
         }
       ]
     }
