@@ -5,13 +5,13 @@
 ```text
 경로 | 담을 화면 | 슬라이드 ID
 web/public/shots/s1/comfy-cloud-signup.png | Comfy Cloud 가입 시작 화면, 계정 정보 없이 가입 선택지가 보이게 | art-1-1-1
-web/public/shots/s1/comfy-app-home.png | app.comfy.org 첫 화면, 계정 정보 가림 | art-1-1-2
-web/public/shots/s1/comfy-app-list.png | app.comfy.org 전체 앱 목록, 앱 이름과 분류가 보이게 | art-1-1-3
+web/public/shots/s1/comfy-app-home.png | 재캡처 필요: 앱 첫 화면 대신 ComfyUI 노드 그래프(격자), 계정 정보 가림 | art-1-1-2
+web/public/shots/s1/comfy-app-list.png | 재캡처 필요: 앱 목록 대신 노드 그래프 화면의 템플릿 목록, 이름과 분류가 보이게 | art-1-1-3
 web/public/shots/s1/comfy-template-size.png | 같은 Comfy 템플릿 목록에 모델 용량(GB)이 적힌 로컬 카드와 용량 표시 없는 유료 카드가 함께 보이게 | art-1-2-2
-web/public/shots/s1/image-apps.png | Image Generation and Editing 앱 목록, 카드 이름이 보이게 | art-1-3-2
+web/public/shots/s1/image-apps.png | 재캡처 필요: 노드 그래프의 이미지 생성·편집 템플릿 목록, 카드 이름이 보이게 | art-1-3-2
 web/public/shots/s1/qwen-before.png | 실제 Qwen 편집에 넣은 연파랑 컵 사진 | art-1-3-3
 web/public/shots/s1/qwen-after.png | 같은 사진에서 컵을 노란색으로 바꾼 실제 Qwen 편집 결과 | art-1-3-3
-web/public/shots/s1/video-apps.png | Video Generator 앱 목록, 카드 이름이 보이게 | art-1-3-5
+web/public/shots/s1/video-apps.png | 재캡처 필요: 노드 그래프의 영상 생성 템플릿 목록, 카드 이름이 보이게 | art-1-3-5
 web/public/shots/s1/chatgpt-desktop-install.png | 공식 ChatGPT 데스크톱 다운로드 페이지의 운영체제별 설치 버튼 | art-1-4-1
 web/public/shots/s1/codex-mode.png | 로그인 후 Codex를 고르는 메뉴, 계정과 대화 제목 가림 | art-1-4-2
 web/public/shots/s1/codex-full-access.png | 권한 메뉴의 Full access 옵션 | art-1-4-3
