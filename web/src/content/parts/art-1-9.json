@@ -1,10 +1,10 @@
 {
-  "id": "art-1-3v",
+  "id": "art-1-9",
   "title": "영상 실습: LTX 2.5 · MiniMax 템플릿",
   "summary": "t2v · i2v · flf2v 는 LTX 2.5, r2v 는 MiniMax 템플릿으로 한 번씩 실행하기",
   "slides": [
     {
-      "id": "art-1-3v-templates",
+      "id": "art-1-9-templates",
       "title": "LTX 2.5와 MiniMax 템플릿",
       "template": "compare",
       "left": {
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "id": "art-1-3v-order",
+      "id": "art-1-9-order",
       "title": "Comfy Cloud 작업 순서",
       "template": "table",
       "columns": [
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "art-1-3v-1",
+      "id": "art-1-9-1",
       "title": "영상 템플릿 찾기",
       "template": "screen",
       "screen": {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "id": "art-1-3v-2",
+      "id": "art-1-9-2",
       "title": "t2v 템플릿 열기",
       "template": "screen",
       "screen": {
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "art-1-3v-3",
+      "id": "art-1-9-3",
       "title": "t2v 기본 실행",
       "template": "screen",
       "screen": {
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "id": "art-1-3v-4",
+      "id": "art-1-9-4",
       "title": "t2v 프롬프트 바꿔 실습",
       "template": "screen",
       "screen": {
@@ -149,7 +149,7 @@
       }
     },
     {
-      "id": "art-1-3v-5",
+      "id": "art-1-9-5",
       "title": "i2v 템플릿 열기",
       "template": "screen",
       "screen": {
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "id": "art-1-3v-6",
+      "id": "art-1-9-6",
       "title": "i2v 기본 실행",
       "template": "screen",
       "screen": {
@@ -186,7 +186,7 @@
       ]
     },
     {
-      "id": "art-1-3v-7",
+      "id": "art-1-9-7",
       "title": "i2v 프롬프트 바꿔 실습",
       "template": "screen",
       "screen": {
@@ -205,14 +205,14 @@
         "items": [
           {
             "kind": "copy",
-            "value": "컵에서 김이 천천히 피어오르고 가로등 불빛이 잔잔하게 일렁인다. 카메라는 거의 움직이지 않는다.",
+            "value": "컵 위로 김이 천천히 피어오르고 컵 속 작은 캐릭터가 손을 흔든다. 카메라는 거의 움직이지 않는다.",
             "desc": "i2v 프롬프트"
           }
         ]
       }
     },
     {
-      "id": "art-1-3v-8",
+      "id": "art-1-9-8",
       "title": "flf2v 템플릿 열기",
       "template": "screen",
       "screen": {
@@ -243,7 +243,7 @@
       }
     },
     {
-      "id": "art-1-3v-9",
+      "id": "art-1-9-9",
       "title": "flf2v 기본 실행",
       "template": "screen",
       "screen": {
@@ -259,7 +259,7 @@
       ]
     },
     {
-      "id": "art-1-3v-10",
+      "id": "art-1-9-10",
       "title": "flf2v 프롬프트 바꿔 실습",
       "template": "screen",
       "screen": {
@@ -285,7 +285,7 @@
       }
     },
     {
-      "id": "art-1-3v-11",
+      "id": "art-1-9-11",
       "title": "MiniMax r2v 템플릿 열기",
       "template": "screen",
       "screen": {
@@ -321,7 +321,7 @@
       }
     },
     {
-      "id": "art-1-3v-12",
+      "id": "art-1-9-12",
       "title": "r2v 기본 실행",
       "template": "screen",
       "screen": {
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "art-1-3v-13",
+      "id": "art-1-9-13",
       "title": "r2v 프롬프트 바꿔 실습",
       "template": "screen",
       "screen": {

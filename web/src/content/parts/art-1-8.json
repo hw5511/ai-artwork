@@ -1,10 +1,10 @@
 {
-  "id": "art-1-3m",
+  "id": "art-1-8",
   "title": "image edit 실습: Moss 템플릿",
   "summary": "Moss image edit 템플릿으로 제품 사진 고치기",
   "slides": [
     {
-      "id": "art-1-3m-1",
+      "id": "art-1-8-1",
       "title": "템플릿 버튼 누르기",
       "template": "screen",
       "screen": {
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "art-1-3m-2",
+      "id": "art-1-8-2",
       "title": "moss 검색",
       "template": "screen",
       "screen": {
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "art-1-3m-3",
+      "id": "art-1-8-3",
       "title": "그리드 화면으로 열기",
       "template": "screen",
       "screen": {
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "id": "art-1-3m-4",
+      "id": "art-1-8-4",
       "title": "기본 입력과 프롬프트 읽기",
       "template": "screen",
       "screen": {
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "id": "art-1-3m-5",
+      "id": "art-1-8-5",
       "title": "기본 템플릿 그대로 실행",
       "template": "compare",
       "left": {
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "id": "art-1-3m-6",
+      "id": "art-1-8-6",
       "title": "제품 사진 넣기",
       "template": "screen",
       "screen": {
@@ -145,7 +145,7 @@
       }
     },
     {
-      "id": "art-1-3m-7",
+      "id": "art-1-8-7",
       "title": "제품 사진 고치기 실습",
       "template": "compare",
       "left": {
