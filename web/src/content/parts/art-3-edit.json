@@ -39,13 +39,13 @@
       "template": "screen",
       "screen": {
         "kind": "video",
-        "src": "/shots/s3/s3v2-otter-short.mp4"
+        "src": "/shots/s3/s3v2-example-short.mp4"
       },
       "notes": [
         {
           "n": 1,
-          "head": "수달 예시 영상",
-          "body": "기존 수달 이미지로 조립한 영상 예시를 재생할 자리예요. 현재 완성 MP4는 준비 중이에요."
+          "head": "리허설 예시 영상",
+          "body": "이 슬라이드 순서대로 만든 30초 세로 쇼츠예요. 눈 오는 카페의 흰 고양이, 화면 글자 6줄, 배경음과 효과음 3개가 들어 있어요."
         },
         {
           "n": 2,
