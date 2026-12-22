@@ -1,0 +1,371 @@
+{
+  "id": "art-1-9",
+  "title": "영상 실습: LTX 2.5 · MiniMax 템플릿",
+  "summary": "t2v · i2v · flf2v 는 LTX 2.5, r2v 는 MiniMax 템플릿으로 한 번씩 실행하기",
+  "slides": [
+    {
+      "id": "art-1-9-templates",
+      "title": "LTX 2.5와 MiniMax 템플릿",
+      "template": "compare",
+      "left": {
+        "label": "LTX",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/comfy-ltx25-templates.jpg"
+        }
+      },
+      "right": {
+        "label": "MiniMax R2V (44.5GB · 42.9GB)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/comfy-minimax-r2v.jpg"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "LTX 템플릿",
+          "body": "T2V, I2V, FLF2V는 로컬 LTX를 선택하세요."
+        },
+        {
+          "n": 2,
+          "head": "MiniMax 템플릿",
+          "body": "로컬 R2V는 MiniMax 계열 Pika H3 Flex(44.5GB)나 FastH3 OmniRef(42.9GB)를 골라요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-order",
+      "title": "Comfy Cloud 작업 순서",
+      "template": "table",
+      "columns": [
+        "시점",
+        "할 일"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "대기열 등록",
+            "짧은 영상부터"
+          ]
+        },
+        {
+          "cells": [
+            "영상 실행 중",
+            "다음 프롬프트 준비"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번에 한 영상",
+          "body": "Comfy Cloud는 한 번에 영상 하나를 실행해요. 짧은 것부터 대기열에 넣고 기다리는 동안 다음 지시를 적어 두세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-1",
+      "title": "영상 템플릿 찾기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-01-search.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "LTX 2.5",
+          "body": "템플릿 검색창에 ltx를 적고 LTX 2.5 템플릿을 찾아요."
+        },
+        {
+          "n": 2,
+          "head": "세 가지",
+          "body": "t2v, i2v, flf2v가 모두 LTX 2.5 템플릿이에요."
+        },
+        {
+          "n": 3,
+          "head": "한 번에 하나",
+          "body": "Comfy Cloud는 영상을 한 번에 하나씩 실행해요. 짧은 것부터 실행하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-2",
+      "title": "t2v 템플릿 열기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-t2v-01-open.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "글만 넣어요",
+          "body": "t2v는 글만으로 영상을 만들어요. 프롬프트 노드만 채우면 돼요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-3",
+      "title": "t2v 기본 실행",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-t2v-02-default.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 실행",
+          "body": "기본 프롬프트로 한 번 실행하고 영상을 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-4",
+      "title": "t2v 프롬프트 바꿔 실습",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-t2v-03-changed.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "움직임까지 적어요",
+          "body": "장면과 함께 카메라나 인물이 어떻게 움직이는지 적어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "바람이 부는 가을 공원 길에서 낙엽이 천천히 흩날리고, 카메라가 길을 따라 앞으로 부드럽게 나아간다. 실사 영상, 부드러운 햇빛.",
+            "desc": "t2v 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-9-5",
+      "title": "i2v 템플릿 열기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-i2v-01-open.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "이미지 한 장",
+          "body": "i2v는 이미지 한 장에서 영상이 시작돼요."
+        },
+        {
+          "n": 2,
+          "head": "앞에서 만든 그림",
+          "body": "앞 실습에서 만든 Krea2 결과 그림을 이미지 노드에 넣어요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-6",
+      "title": "i2v 기본 실행",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-i2v-02-default.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 실행",
+          "body": "기본 프롬프트로 한 번 실행해요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-7",
+      "title": "i2v 프롬프트 바꿔 실습",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-i2v-03-changed.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "그림 속 움직임",
+          "body": "그림에 이미 있는 것이 어떻게 움직이는지만 적어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "컵 위로 김이 천천히 피어오르고 컵 속 작은 캐릭터가 손을 흔든다. 카메라는 거의 움직이지 않는다.",
+            "desc": "i2v 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-9-8",
+      "title": "flf2v 템플릿 열기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-flf2v-01-open.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "첫 장면과 끝 장면",
+          "body": "flf2v는 첫 그림과 끝 그림을 모두 넣어요."
+        },
+        {
+          "n": 2,
+          "head": "Moss 결과 이어 쓰기",
+          "body": "첫 그림은 제품 사진(민트색), 끝 그림은 Moss로 고친 사진(노란색)을 넣어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "download",
+            "href": "/downloads/session1/moss/product_camera.png",
+            "text": "첫 그림(제품 사진)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-9-9",
+      "title": "flf2v 기본 실행",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-flf2v-02-default.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 실행",
+          "body": "기본 프롬프트로 한 번 실행해요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-10",
+      "title": "flf2v 프롬프트 바꿔 실습",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/ltx-flf2v-03-changed.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "중간을 설명해요",
+          "body": "첫 그림에서 끝 그림으로 무엇이 바뀌는지 적어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "카메라 본체의 색이 연한 민트색에서 따뜻한 노란색으로 서서히 바뀐다. 카메라와 배경은 움직이지 않는다.",
+            "desc": "flf2v 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-9-11",
+      "title": "MiniMax r2v 템플릿 열기",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/minimax-r2v-01-open.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "참고 그림",
+          "body": "r2v는 참고 그림 속 인물이나 물건의 모습을 유지한 채 새 영상을 만들어요."
+        },
+        {
+          "n": 2,
+          "head": "MiniMax",
+          "body": "이 방식은 MiniMax 템플릿을 써요."
+        },
+        {
+          "n": 3,
+          "head": "참고 그림",
+          "body": "아래 인물 사진을 참고 이미지 노드에 넣어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step2/minimax_subject.png",
+            "text": "참고 인물 사진"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-9-12",
+      "title": "r2v 기본 실행",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/minimax-r2v-02-default.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 실행",
+          "body": "기본 프롬프트로 한 번 실행해요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-9-13",
+      "title": "r2v 프롬프트 바꿔 실습",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/minimax-r2v-03-changed.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "모습은 유지",
+          "body": "참고 그림 속 인물의 얼굴과 옷은 그대로이고 장소와 동작만 바뀌어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "참고 이미지 속 인물이 해 질 녘 강변 산책로를 천천히 걸으며 카메라를 향해 가볍게 미소 짓는다. 실사 영상.",
+            "desc": "r2v 프롬프트"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step2/minimax_subject.png",
+            "text": "참고 인물 사진"
+          }
+        ]
+      }
+    }
+  ]
+}
