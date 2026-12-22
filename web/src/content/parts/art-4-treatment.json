@@ -1,0 +1,126 @@
+{
+  "id": "art-4-treatment",
+  "title": "트리트먼트 레퍼런스와 내 연출안",
+  "summary": "15분",
+  "slides": [
+    {
+      "id": "art-4-treatment-1",
+      "title": "연출안 레퍼런스 위치",
+      "notes": [
+        {
+          "n": 1,
+          "head": "레이아웃",
+          "body": "Behance에서 director's treatment 또는 commercial treatment에 제품 분야를 더해 검색해요. 다른 연출안에서는 표지부터 마지막 페이지까지 순서를 보세요."
+        },
+        {
+          "n": 2,
+          "head": "무드보드",
+          "body": "TVCF, Vimeo, Nowness에서 장면을 찾아요. ShotDeck과 FrameSet은 유료예요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "찾을 것",
+        "검색처"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "레이아웃",
+            "Behance · The Collective Pitch"
+          ]
+        },
+        {
+          "cells": [
+            "레이아웃",
+            "The Betterment Society"
+          ]
+        },
+        {
+          "cells": [
+            "레이아웃",
+            "No Film School · WDMV"
+          ]
+        },
+        {
+          "cells": [
+            "장면 이미지",
+            "TVCF · Vimeo · Nowness"
+          ]
+        },
+        {
+          "cells": [
+            "유료 자료",
+            "ShotDeck · FrameSet"
+          ]
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://www.behance.net/search/projects?search=director%27s%20treatment",
+            "text": "Behance 연출안 검색"
+          },
+          {
+            "kind": "link",
+            "href": "https://thecollectivepitch.com/",
+            "text": "The Collective Pitch"
+          },
+          {
+            "kind": "link",
+            "href": "https://www.thebettermentsociety.com/",
+            "text": "The Betterment Society"
+          },
+          {
+            "kind": "link",
+            "href": "https://www.wedirectmusicvideos.org/",
+            "text": "WDMV 연출안 자료"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4-treatment-2",
+      "title": "레퍼런스 페이지 구조",
+      "notes": [
+        {
+          "n": 1,
+          "head": "파일 준비",
+          "body": "숙제로 고른 연출안과 사용할 이미지, 출처 메모를 작업 폴더에 넣어요. 먼저 레퍼런스의 목차와 페이지 구성을 뜯어봐요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/treatment-reference.png"
+      }
+    },
+    {
+      "id": "art-4-treatment-3",
+      "title": "내 제품 트리트먼트",
+      "notes": [
+        {
+          "n": 1,
+          "head": "형식부터",
+          "body": "강사가 먼저 시연해요. 같은 프롬프트의 자료와 제품을 내 것으로 바꿔 실행하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/treatment-result.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "작업 폴더의 연출안 참고 파일부터 읽고 목차, 페이지마다 담긴 정보, 이미지와 글의 배치 패턴을 표로 정리해 주세요. planning.md와 ad-breakdown.md를 참고해 내 제품의 30초 광고 트리트먼트를 그 형식대로 treatment.md에 작성해 주세요. 무드보드에 이미지를 새로 만들거나 찾지 말고, 제가 제공한 이미지에만 출처를 붙여 넣어 주세요. 각 장면, 조명, 색, 소리를 선택한 이유는 각각 한 줄씩 적고 출처를 모르면 확인 요청을 남겨 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "art-1-6",
+  "title": "첫 맡기기",
+  "summary": "남자 전신 이미지와 8초 춤 영상",
+  "slides": [
+    {
+      "id": "art-1-6-1",
+      "title": "20대 남자 전신 이미지",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/s179-delegate-image.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "이미지부터 영상까지",
+          "body": "프롬프트를 한 번 복사해 Codex에 보내세요. Codex가 직접 20대 남자 전신 이미지를 만든 뒤 영상 생성에 사용해요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "테스트로 너가 직접 20대 남자 전신 이미지를 만든다음 그 이미지를 comfy cli의 ltx2.5 i2v를 사용해서 춤추는 8초짜리 영상 만들어줘",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-6-2",
+      "title": "LTX 2.5 I2V 춤 영상",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/s179-delegate-video.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "8초 춤 영상",
+          "body": "Codex가 앞에서 만든 전신 이미지를 Comfy CLI의 LTX 2.5 I2V에 넣고 춤추는 8초 영상을 만드는지 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-6-3",
+      "title": "첫 결과",
+      "template": "compare",
+      "left": {
+        "label": "이미지",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s1/s179-first-image.png"
+        }
+      },
+      "right": {
+        "label": "영상",
+        "screen": {
+          "kind": "video",
+          "src": "/shots/s1/s179-first-video.mp4"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "전신 이미지",
+          "body": "저장된 남자 전신 이미지와 영상 첫 장면이 어떻게 이어지는지 확인하세요."
+        },
+        {
+          "n": 2,
+          "head": "춤 영상",
+          "body": "영상을 재생해 춤 동작과 8초 길이를 확인하세요."
+        }
+      ]
+    }
+  ]
+}

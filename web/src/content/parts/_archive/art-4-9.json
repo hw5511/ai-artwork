@@ -1,0 +1,198 @@
+{
+  "id": "art-4-9",
+  "title": "참조 묶음",
+  "summary": "18:35~19:15 · 시트 모음 · 단독 컷과 클립별 스토리보드",
+  "slides": [
+    {
+      "id": "art-4-9-sheets",
+      "title": "시트 모음 폴더",
+      "template": "table",
+      "columns": [
+        "파일",
+        "역할"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "01_인물A_시트.png",
+            "인물 A 외형"
+          ]
+        },
+        {
+          "cells": [
+            "02_인물B_시트.png",
+            "인물 B 외형"
+          ]
+        },
+        {
+          "cells": [
+            "03_제품_크로스컷_시트.png",
+            "제품 전체·디테일"
+          ]
+        },
+        {
+          "cells": [
+            "04_장소_시트.png",
+            "장소 여러 시점"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 폴더 정리",
+          "body": "인물·제품·장소 시트 4장 · 번호 붙인 사본"
+        },
+        {
+          "n": 2,
+          "head": "원본 보관",
+          "body": "session4 원본은 그대로 · 시트모음은 생성 입력용"
+        },
+        {
+          "n": 3,
+          "head": "수업 실측",
+          "body": "10-29 4회차 · 시트 4장만 참조로 클립 3개 생성"
+        },
+        {
+          "n": 4,
+          "head": "단독 컷",
+          "body": "얼굴·부품이 작게 나오면 다음 장의 크롭 사용"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "인물,제품,장소시트를 현재폴더에 모아서 정리해줘",
+            "desc": "수업 프롬프트"
+          }
+        ]
+      }
+    },
+    {
+      "title": "시트에서 자른 단독 컷",
+      "template": "compare",
+      "left": {
+        "label": "인물",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session4/own-story/person.png"
+        }
+      },
+      "right": {
+        "label": "장소",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session4/own-story/location.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "인물 단독 컷",
+          "body": "전신에서 얼굴이 작으면 얼굴 근접 컷 선택 · 예제는 person_face.png"
+        },
+        {
+          "n": 2,
+          "head": "장소 단독 컷",
+          "body": "촬영 방향에 맞는 한 시점 · 같은 창과 책상"
+        },
+        {
+          "n": 3,
+          "head": "원본 보관",
+          "body": "sheets는 원본 · views는 영상용 단독 컷"
+        },
+        {
+          "n": 4,
+          "head": "참조 목록",
+          "body": "session4/references.json · 파일 순서와 역할 기록"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "session4/sheets의 원본을 코드로 크롭해 session4/views에 인물·제품 전체·제품 디테일·장소의 단독 컷을 저장해줘. 원본은 보관하고 다른 칸이나 잘린 대상이 섞이지 않았는지 열어 확인해줘.\n각 클립의 참조 순서를 session4/references.json에 기록해줘. 인물·제품 전체·디테일·장소·해당 스토리보드, 최대 5장. 스토리보드는 구도와 순서용이고 외형은 시트용 단독 컷 기준. 재생성·업로드·영상 생성은 하지 마.",
+            "desc": "실습 프롬프트"
+          }
+        ]
+      },
+      "id": "art-4-9-1"
+    },
+    {
+      "title": "클립별 참조 5장",
+      "template": "table",
+      "columns": [
+        "순서",
+        "파일 역할"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Picture 1",
+            "인물 단독 컷"
+          ]
+        },
+        {
+          "cells": [
+            "Picture 2",
+            "제품 전체"
+          ]
+        },
+        {
+          "cells": [
+            "Picture 3",
+            "제품 디테일"
+          ]
+        },
+        {
+          "cells": [
+            "Picture 4",
+            "장소 단독 컷"
+          ]
+        },
+        {
+          "cells": [
+            "Picture 5",
+            "해당 클립 스토리보드"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "외형 기준",
+          "body": "인물·제품·장소는 각 Subject 정의에서 출처 지정"
+        },
+        {
+          "n": 2,
+          "head": "스토리보드",
+          "body": "Picture 5를 해당 Shot 번호에 대응 · 구도·순서 참조"
+        },
+        {
+          "n": 3,
+          "head": "파트너 H3 한도",
+          "body": "호출당 5장까지 참조 이미지 추가료 없음 · 6장째부터 장당 12.07크레딧"
+        },
+        {
+          "n": 4,
+          "head": "오픈 모델",
+          "body": "최대 9장 지원 · 오늘 5장 · GPU 시간에 따른 과금"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://docs.comfy.org/tutorials/partner-nodes/pricing",
+            "text": "참조 이미지 비용 근거"
+          }
+        ]
+      },
+      "id": "art-4-9-2"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "art-6-edit",
+  "title": "Remotion 편집",
+  "summary": "25분",
+  "slides": [
+    {
+      "id": "art-6-edit-1",
+      "title": "편집 기준",
+      "notes": [
+        {
+          "n": 1,
+          "head": "9:16과 길이",
+          "body": "시연에서 대사와 반응이 이어지는 순서를 먼저 봐요. 자기 편집에서도 한 장소와 두 인물을 유지해요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "항목",
+        "편집 기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "화면",
+            "세로 9:16"
+          ]
+        },
+        {
+          "cells": [
+            "길이",
+            "30~45초"
+          ]
+        },
+        {
+          "cells": [
+            "전환",
+            "하드컷"
+          ]
+        },
+        {
+          "cells": [
+            "대사",
+            "MiniMax H3 원본"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-edit-2",
+      "title": "컷 순서와 하드컷",
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷의 끝",
+          "body": "강사가 훅, 반전, 클리프행어를 잇는 걸 본 뒤 내 컷을 같은 방식으로 배치하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/remotion-hard-cuts.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Remotion에서 repair-preview.mp4와 승인된 컷 목록을 읽고 9:16, 30~45초의 1화를 만들어 주세요. 첫 장면의 훅에서 반전과 클리프행어까지 승인 순서대로 하드컷으로 붙이고, 말이 끝나기 전에 대사를 잘라 내지 마세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-edit-3",
+      "title": "제목과 대사 자막",
+      "notes": [
+        {
+          "n": 1,
+          "head": "자막 싱크",
+          "body": "강사 화면에서 제목과 자막이 얼굴을 가리는지 확인해요. 내 영상도 휴대폰 크기로 확인하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/remotion-caption.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "현재 Remotion 편집본에 내 1화 제목을 넣고 MiniMax H3의 실제 대사를 듣고 싱크에 맞게 한국어 자막을 추가해 주세요. 자막은 얼굴과 중요한 소품을 가리지 않게 하고, 잘 들리지 않는 말은 지어내지 말고 확인할 시각을 알려 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-edit-4",
+      "title": "대사·효과·음악 믹스",
+      "notes": [
+        {
+          "n": 1,
+          "head": "대사 가독성",
+          "body": "강사가 대사와 음악을 같이 들어 보는 걸 따라 해요. 음악이 예뻐도 대사를 덮으면 낮춰요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/remotion-audio-mix.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Remotion 편집본에 sound-plan.md의 효과음과 bgm.wav를 넣어 주세요. 대사 구간에서는 음악을 낮추고 효과음을 해당 동작에 맞추세요. 대사를 새로 생성하지 말고, 소리가 끊기거나 과하게 큰 구간을 검사한 뒤 episode-preview.mp4를 렌더해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-edit-5",
+      "title": "편집본 재생 검사",
+      "notes": [
+        {
+          "n": 1,
+          "head": "첫 장면부터 끝까지",
+          "body": "강사 결과를 이어서 본 뒤 내 영상을 한 번 멈추지 않고 틀어요. 손볼 곳은 시각으로 표시해요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s6/episode-preview.mp4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "art-2-ref",
+  "title": "레퍼런스와 그림체",
+  "summary": "Codex가 Pinterest 레퍼런스를 찾아 분석하고 콘셉트 이미지 세 장을 생성합니다.",
+  "slides": [
+    {
+      "id": "art-2-ref-1",
+      "title": "레퍼런스 기반 작업 흐름",
+      "template": "illustration",
+      "illustration": "/illustrations/s2-reference-flow.svg",
+      "notes": [
+        {
+          "n": 1,
+          "head": "레퍼런스 수집",
+          "body": "Codex에게 @브라우저로 Pinterest에서 이미지 4~5장을 찾아 작업 폴더에 저장하도록 맡겨요."
+        },
+        {
+          "n": 2,
+          "head": "스타일 문장 추출",
+          "body": "Codex가 저장한 이미지의 색감, 빛, 질감, 구도, 소품을 비교하고 하나의 콘셉트 프롬프트로 정리해요."
+        },
+        {
+          "n": 3,
+          "head": "콘셉트 이미지 생성",
+          "body": "Codex가 정리한 프롬프트와 레퍼런스를 참고해 이미지 세 장을 생성해요."
+        },
+        {
+          "n": "!",
+          "head": "핵심 원칙",
+          "body": "이미지 작업을 시킬 때는 레퍼런스를 항상 함께 줘요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-ref-4",
+      "title": "Pinterest 레퍼런스 수집",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/reference-pinterest-search.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "스타일과 검색어",
+          "body": "이번 실습의 스타일은 [스타일 이름], Pinterest 검색어는 [검색어]예요. 두 항목은 소재가 확정되면 채워요."
+        },
+        {
+          "n": 2,
+          "head": "이미지 저장",
+          "body": "요청을 복사해 Codex에 보내고 Pinterest 검색, 이미지 저장, 콘셉트 이미지 생성 결과를 차례로 확인해요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 레퍼런스 실습",
+            "value": "@브라우저 도구로 Pinterest를 열고 [검색어]를 검색해 줘. [스타일 이름]의 특징을 잘 보여 주고 저장 가능한 실제 이미지 4~5장을 골라 작업 폴더에 저장해 줘. 이미지마다 출처 링크를 남겨 줘. 저장한 이미지들을 직접 열어 색감, 빛과 조명 방향, 질감, 구도, 소품의 공통점과 차이점을 비교해 줘. 반복되는 특징으로 새 이미지에 쓸 하나의 콘셉트 프롬프트를 작성해 style.txt로 저장해 줘. 레퍼런스와 style.txt를 함께 참고해서 공통 색감, 빛, 질감은 유지하고 구도와 소품을 달리한 콘셉트 이미지 세 장을 만들어 concept-01.png, concept-02.png, concept-03.png로 저장해 줘. 검색·저장·생성에 실패하거나 로그인이 필요하면 실제 상태를 알려 주고 결과를 지어내지 마."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-ref-2",
+      "title": "GPT 스타일 분석",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/reference-gpt-analysis.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "저장한 이미지 확인",
+          "body": "Codex가 작업 폴더에 실제 저장한 이미지 4~5장을 모두 열어 분석했는지 확인해요."
+        },
+        {
+          "n": 2,
+          "head": "콘셉트 프롬프트",
+          "body": "공통점과 차이를 비교한 분석 결과와 style.txt에 저장된 콘셉트 프롬프트를 확인해요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-ref-5",
+      "title": "콘셉트 이미지 세 장",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/reference-concept-results.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "스타일 유지",
+          "body": "Codex가 레퍼런스 4~5장과 style.txt를 함께 참고해 생성했는지 확인해요."
+        },
+        {
+          "n": 2,
+          "head": "콘셉트 변주",
+          "body": "concept-01.png부터 concept-03.png까지 세 장을 비교해요. 공통 색감, 빛, 질감은 유지하고 구도와 소품이 달라졌는지 살펴봐요."
+        }
+      ]
+    }
+  ]
+}

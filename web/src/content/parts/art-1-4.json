@@ -1,0 +1,97 @@
+{
+  "id": "art-1-4",
+  "title": "Codex 설치와 기본 설정",
+  "summary": "ChatGPT 데스크톱에서 Codex로 작업 시작",
+  "slides": [
+    {
+      "id": "art-1-4-1",
+      "title": "ChatGPT 데스크톱 설치",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/chatgpt-desktop-install.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "설치 파일",
+          "body": "컴퓨터에 맞는 ChatGPT 데스크톱 앱을 내려받아 설치하세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://chatgpt.com/download/",
+            "text": "ChatGPT 데스크톱"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-1-4-2",
+      "title": "로그인과 Codex 전환",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-mode.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Codex 모드",
+          "body": "ChatGPT 계정으로 로그인한 뒤 Codex로 전환하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-4-3",
+      "title": "모든 권한",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-full-access.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Full access",
+          "body": "수업용 작업에서는 권한 메뉴에서 모든 권한을 선택하세요. 이 모드에서는 수업 폴더 밖도 접근할 수 있으니 부탁할 범위를 좁혀 적어요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-4-4",
+      "title": "작업 폴더 선택",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-folder-picker.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수업용 폴더",
+          "body": "수업용으로 아트웍이라는 빈 폴더를 만들고 선택하세요. 이미지와 영상은 이 폴더에 모아요."
+        }
+      ]
+    },
+    {
+      "id": "art-1-4-5",
+      "title": "작업 폴더 신뢰",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s1/codex-folder-trust.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "폴더 확인",
+          "body": "방금 고른 수업용 폴더가 맞는지 확인한 뒤 신뢰를 선택하세요."
+        }
+      ]
+    }
+  ]
+}

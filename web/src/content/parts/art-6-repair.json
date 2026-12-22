@@ -1,0 +1,137 @@
+{
+  "id": "art-6-repair",
+  "title": "문제 컷만 교체",
+  "summary": "25분",
+  "slides": [
+    {
+      "id": "art-6-repair-1",
+      "title": "컷 결함 판정",
+      "notes": [
+        {
+          "n": 1,
+          "head": "얼굴·손·연속성",
+          "body": "먼저 강사의 포착 기준을 보고 자기 영상에 표시하세요. 같은 인물의 얼굴, 계약서를 잡은 손, 앞뒤 소품 위치를 봐요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "항목",
+        "비교 지점"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "얼굴",
+            "인물 시트와 컷"
+          ]
+        },
+        {
+          "cells": [
+            "손",
+            "프레임 속 손과 소품"
+          ]
+        },
+        {
+          "cells": [
+            "연속성",
+            "앞 컷 끝과 뒤 컷 시작"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-repair-2",
+      "title": "교체 구간 표시",
+      "notes": [
+        {
+          "n": 1,
+          "head": "시작과 끝",
+          "body": "강사 시연 뒤 내가 다시 뽑을 구간을 골라요. 앞뒤 정상 컷은 그대로 둬요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/repair-range.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "cut-audit.md와 원본 영상을 대조해 얼굴, 손, 시선·동작·소품 연결이 깨진 컷을 찾으세요. 문제 프레임과 시작·끝 시각, 앞뒤 컷과 맞춰야 할 조건을 repair-plan.md에 적어 주세요. 고칠 컷 하나를 제게 먼저 확인받고 아직 생성하지 마세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-repair-3",
+      "title": "싱글샷 재생성",
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 컷만",
+          "body": "강사가 재생성하는 걸 본 뒤 내 승인 컷으로 실행하세요. 멀티샷 전체를 다시 맡기지 않아요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/repair-request.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "repair-plan.md에서 제가 승인한 컷 하나만 MiniMax R2V로 다시 만들어 주세요. 앞에서 사용한 같은 인물·장소·소품 레퍼런스와 대사, 시선 방향 및 동작을 쓰고 길이를 기존 교체 구간에 맞추세요. 컷을 나누지 말고 싱글샷으로 생성해 repair-shot.mp4에 저장하세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6-repair-4",
+      "title": "원본과 재생성 컷",
+      "notes": [
+        {
+          "n": 1,
+          "head": "교체 판단",
+          "body": "재생성본은 문제 프레임만 보지 말고 앞뒤 장면에 이어서 확인해요. 대사가 바뀌었으면 교체 전에 다시 들어요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/repair-before-after.png"
+      }
+    },
+    {
+      "id": "art-6-repair-5",
+      "title": "Remotion 구간 교체",
+      "notes": [
+        {
+          "n": 1,
+          "head": "원본 보존",
+          "body": "강사가 자르는 모습을 보고 같은 방식으로 바꾸세요. 앞뒤 정상 구간의 타이밍은 유지해요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6/repair-remotion.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "Codex 프롬프트",
+            "value": "Remotion 프로젝트가 없으면 새로 만들고 원본을 넣으세요. repair-plan.md의 승인 구간만 repair-shot.mp4로 교체하고 앞뒤 영상과 대사는 그대로 두세요. 교체 음성의 대사가 맞는지 확인하고 싱크가 어긋나면 기존 H3 음성을 살려 주세요. 전체 길이를 바꾸지 말고 검토용 파일을 repair-preview.mp4로 저장하세요."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "art-3-short",
+  "title": "시트 · 배경 · 스티커",
+  "summary": "내 쇼츠의 이미지 재료",
+  "slides": [
+    {
+      "id": "art-3-short-1",
+      "title": "캐릭터 시트",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/character-sheet.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수달 예시",
+          "body": "그림은 기존 수달 쇼츠 예시예요. 내 주제에 맞게 캐릭터와 포즈를 바꿔요."
+        },
+        {
+          "n": 2,
+          "head": "직접 생성",
+          "body": "프롬프트를 ComfyUI의 노드 그래프에서 실행해 결과를 비교하고 시트를 직접 선택하세요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "topic.md와 shots.md를 읽고 내 쇼츠에 나오는 캐릭터의 시트 생성 프롬프트를 만들어 주세요. 같은 캐릭터의 필요한 포즈를 흰 배경에 겹치지 않게 배치하고 색과 비율을 유지해 주세요. 글자는 빼고 잘라 쓸 여백도 충분히 남기세요. 제가 생성한 결과를 고를 수 있도록 프롬프트를 먼저 보여 주세요. 선택한 시트는 mascot-sheet.png로 저장할 수 있게 안내해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-short-2",
+      "title": "포즈별 투명 PNG",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/cropped-poses.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수달 예시",
+          "body": "예시처럼 한 시트의 포즈를 개별 이미지 파일로 분리해요."
+        },
+        {
+          "n": 2,
+          "head": "가장자리 확인",
+          "body": "투명 PNG의 가장자리가 자연스러운지 직접 확인하고, 파일명이 샷 목록과 맞는지 확인하세요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "내가 만든 mascot-sheet.png와 shots.md를 직접 열어 필요한 포즈를 각각 잘라 주세요. 원본은 남기고 배경만 제거한 투명 PNG로 저장해 주세요. 파일 이름은 shots.md의 필요한 이미지 목록과 일치시키고, 캐릭터의 팔이나 몸이 잘리지 않았는지 확인해 각각의 파일을 보여 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-short-3",
+      "title": "배경 · 스티커",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/background-stickers.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "수달 예시",
+          "body": "수달이 나올 책방 배경과 책·문종은 예시 재료예요. 내 주제에 맞는 이미지로 바꿔요."
+        },
+        {
+          "n": 2,
+          "head": "직접 생성",
+          "body": "배경과 소품을 따로 만든 뒤 실제 결과를 고르고 필요한 스티커는 투명 PNG로 정리하세요."
+        }
+      ],
+      "action": {
+        "label": "Codex에 붙여넣기",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "topic.md와 shots.md의 이미지 목록을 읽고 내 주제의 세로 배경과 스티커 생성 프롬프트를 각각 작성해 주세요. 배경에는 글자와 캐릭터를 넣지 않고 캐릭터를 올릴 자리를 비워 두세요. 소품은 뒤에 겹쳐 올릴 수 있도록 서로 떨어뜨려 생성할 수 있게 해 주세요. 제가 ComfyUI에서 직접 생성할 수 있게 샷별 프롬프트와 저장할 파일명을 보여 주세요. 결과를 고른 뒤 스티커 배경 제거와 파일 정리를 도와 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

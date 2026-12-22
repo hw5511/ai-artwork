@@ -1,0 +1,83 @@
+{
+  "id": "art-3-8",
+  "title": "Comfy 공식 CLI를 스킬로 저장",
+  "slides": [
+    {
+      "id": "art-3-8-1",
+      "title": "Comfy 공식 CLI 스킬 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session3/captures/skill-request.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 91,
+            "y": 18
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "/skill-creator",
+          "body": "실습 원문 입력 · 현재 프로젝트에 저장 요청"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "comfy 공식 cli에 관한 걸 /skill-creator 로 스킬로 현재폴더에 저장해줘",
+            "desc": "실습 프롬프트"
+          },
+          {
+            "kind": "link",
+            "href": "https://learn.chatgpt.com/docs/build-skills",
+            "text": "스킬 호출과 저장 위치"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-8-saved",
+      "title": "프로젝트 스킬 저장 파일",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session3/captures/skill-saved.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 24,
+            "y": 74
+          },
+          {
+            "n": 2,
+            "x": 95,
+            "y": 45
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "저장 응답",
+          "body": "실제 .agents/skills/comfy-cli/SKILL.md 생성"
+        },
+        {
+          "n": 2,
+          "head": "파일 보기",
+          "body": "파일 트리의 SKILL.md와 이름·설명 확인"
+        },
+        {
+          "n": "!",
+          "head": "저장 확인",
+          "body": "2026-10-29 · 원문의 /skill-creator 요청으로 저장 확인"
+        }
+      ]
+    }
+  ],
+  "summary": "Comfy 공식 CLI 지침을 현재 폴더에 저장"
+}

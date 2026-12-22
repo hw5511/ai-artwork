@@ -1,0 +1,110 @@
+{
+  "id": "art-4-5",
+  "title": "스토리보드",
+  "summary": "18:35~19:15 · 클립별 샷 순서와 구도 참조",
+  "slides": [
+    {
+      "title": "클립 1 스토리보드",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session4/own-story/storyboard1.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "샷 순서",
+          "body": "카메라 발견 · 들어 올리기 · 로고 근접"
+        },
+        {
+          "n": 2,
+          "head": "구도와 행동",
+          "body": "왼쪽부터 와이드 → 미디엄 → 디테일"
+        },
+        {
+          "n": 3,
+          "head": "이미지 생성",
+          "body": "Codex 내장 이미지 생성 · 클립별 이미지 한 장"
+        },
+        {
+          "n": 4,
+          "head": "참조 역할",
+          "body": "패널 순서·구도·대상 배치 · 영상에 격자·화살표 복제 제외"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "session4/shots.json을 읽고 Codex 내장 이미지 생성으로 클립별 스토리보드 이미지 3장을 만들어줘.\n각 이미지에 해당 클립의 샷을 왼쪽부터 순서대로 배치해. 구도·행동·디테일 확대가 구별되게 하고 session4/storyboards/clip1.png~clip3.png에 저장해줘. 나중에 영상의 구도·순서 참조로 쓸 거야. Comfy와 유료 API는 쓰지 말고 결과를 열어 확인해줘.",
+            "desc": "실습 프롬프트"
+          }
+        ]
+      },
+      "id": "art-4-5-1"
+    },
+    {
+      "title": "클립 2 스토리보드",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session4/own-story/storyboard2.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "네 샷",
+          "body": "윗면으로 시선 · 손 이동 · 다이얼 · 버튼"
+        },
+        {
+          "n": 2,
+          "head": "확대 디테일",
+          "body": "금속 톱니와 주황색 버튼 · 제품 시트에 대응"
+        },
+        {
+          "n": 3,
+          "head": "행동 구분",
+          "body": "이 클립의 버튼은 누르지 않은 상태 · 촬영은 클립 3"
+        }
+      ],
+      "id": "art-4-5-2"
+    },
+    {
+      "title": "클립 3 스토리보드",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session4/own-story/storyboard3.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "촬영 순서",
+          "body": "카메라 방향 전환 · 구도 잡기 · 셔터 누르기"
+        },
+        {
+          "n": 2,
+          "head": "확대 대상",
+          "body": "셔터 버튼과 손끝 · 제품 시트에서 같은 위치 확인"
+        },
+        {
+          "n": 3,
+          "head": "구도 참조",
+          "body": "첫 프레임 고정 모드와 구분 · 컷 시각은 생성 뒤 검수"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "download",
+            "href": "/downloads/session4/own-story/example/storyboards/clip3.png",
+            "text": "예제 스토리보드 3"
+          }
+        ]
+      },
+      "id": "art-4-5-3"
+    }
+  ]
+}

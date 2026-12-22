@@ -1,0 +1,318 @@
+{
+  "id": "art-2-1",
+  "title": "이미지 생성 방식 4가지 - T2I, I2I, Inpainting, Image Edit",
+  "slides": [
+    {
+      "title": "이미지 생성 방식",
+      "template": "table",
+      "columns": [
+        "방식",
+        "입력",
+        "변경 범위"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "T2I",
+            "글",
+            "새 이미지"
+          ]
+        },
+        {
+          "cells": [
+            "I2I",
+            "글 + 이미지",
+            "원본의 구도·형태 참고"
+          ]
+        },
+        {
+          "cells": [
+            "Inpainting",
+            "글 + 이미지 + 마스크",
+            "마스크 영역"
+          ]
+        },
+        {
+          "cells": [
+            "Image Edit",
+            "편집 명령 + 이미지",
+            "말로 지정한 변경"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "방식 선택",
+          "body": "새 생성 · 원본 참고 · 영역 지정 · 편집 명령"
+        },
+        {
+          "n": 2,
+          "head": "입력의 역할",
+          "body": "마스크는 위치 · 편집 명령은 변경 내용"
+        }
+      ],
+      "id": "art-2-1-1"
+    },
+    {
+      "id": "art-2-1-2",
+      "title": "원본과 마스크 업로드",
+      "template": "compare",
+      "left": {
+        "label": "원본 이미지",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/captures/qwen-input.png"
+        }
+      },
+      "right": {
+        "label": "재킷 마스크",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/captures/qwen-mask.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Input image",
+          "body": "park_walk.png 업로드 · I2I·Edit 공통 입력"
+        },
+        {
+          "n": 2,
+          "head": "Load Image + mask",
+          "body": "park_walk_mask.png 업로드 · 재킷 영역 마스크"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "A man in his 30s walking a golden retriever on a leash along a tree-lined path in a city park, sunny afternoon, natural light, photo",
+            "desc": "T2I · I2I 공통 프롬프트"
+          },
+          {
+            "kind": "copy",
+            "value": "30대 남성이 화창한 오후, 나무가 늘어선 도심 공원 길에서 골든리트리버의 목줄을 잡고 산책하는 모습. 자연광의 사진.",
+            "desc": "한국어 뜻"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-1-prompt",
+      "title": "T2I · I2I 공통 프롬프트",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/qwen-prompt.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 0,
+            "y": 42
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Prompt (shared)",
+          "body": "T2I·I2I에 같은 공원 산책 문장 적용"
+        }
+      ]
+    },
+    {
+      "id": "art-2-1-3",
+      "title": "Inpainting 프롬프트",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/qwen-inpaint.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 0,
+            "y": 42
+          },
+          {
+            "n": 2,
+            "x": 0,
+            "y": 64
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Inpaint prompt",
+          "body": "재킷만 연한 파란색 청재킷으로 변경"
+        },
+        {
+          "n": 2,
+          "head": "유지할 요소",
+          "body": "남성·티셔츠·개·목줄·공원·구도·빛"
+        },
+        {
+          "n": "!",
+          "head": "캡처 상태",
+          "body": "입력 노드 편집 화면 · 실행 전 상태"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "In the masked area, change only the man's moss-green field jacket to a light blue denim jacket. Keep the same man, his cream T-shirt, golden retriever, red leash, park, pose, camera angle, and lighting unchanged. His hands stay empty except for the red leash.",
+            "desc": "Inpainting 프롬프트"
+          },
+          {
+            "kind": "copy",
+            "value": "마스크로 칠한 영역에서 남성의 이끼색 재킷만 연한 파란색 청재킷으로 바꿉니다. 남성, 크림색 티셔츠, 골든리트리버, 빨간 목줄, 공원, 자세, 카메라 각도와 빛은 그대로 둡니다. 손에는 빨간 목줄 말고 아무것도 들지 않습니다.",
+            "desc": "한국어 뜻"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-1-4",
+      "title": "Image Edit 지시문",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/qwen-edit.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 0,
+            "y": 42
+          },
+          {
+            "n": 2,
+            "x": 0,
+            "y": 77
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Edit instruction",
+          "body": "개만 주황색 줄무늬 고양이로 변경"
+        },
+        {
+          "n": 2,
+          "head": "유지할 요소",
+          "body": "위치·크기·남성·공원·목줄·목걸이"
+        },
+        {
+          "n": "!",
+          "head": "캡처 상태",
+          "body": "입력 노드 편집 화면 · 실행 전 상태"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Change only the golden retriever into a realistic adult orange tabby cat walking on the same red leash and wearing the same blue collar. Keep the cat the same size and in exactly the same place on the path as the dog. Keep exactly the same man, his moss-green field jacket, the park, pose, camera, lighting, and all other details unchanged. Preserve natural paws and a natural connection between the red leash and blue collar.",
+            "desc": "Image Edit 지시문"
+          },
+          {
+            "kind": "copy",
+            "value": "골든리트리버만 같은 빨간 목줄을 매고 같은 파란 목걸이를 착용한 사실적인 성묘 주황색 줄무늬 고양이로 바꿉니다. 고양이는 개와 같은 크기로 길 위의 정확히 같은 자리에 둡니다. 같은 남성, 남성의 이끼색 필드 재킷, 공원, 자세, 카메라, 빛과 나머지 요소는 그대로 둡니다. 발과 빨간 목줄·파란 목걸이의 연결은 자연스럽게 유지합니다.",
+            "desc": "한국어 뜻"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step1/qwen_edit_4tasks.json",
+            "text": "Qwen 이미지 편집 4가지 비교 템플릿 (.json)"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step1/park_walk.png",
+            "text": "예제 원본 - 공원 산책 장면 (.png)"
+          },
+          {
+            "kind": "download",
+            "href": "/downloads/session2/step1/park_walk_mask.png",
+            "text": "예제 마스크 - 남성 재킷 영역 (.png)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-1-sheet",
+      "title": "비교 시트 저장 위치",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/lectures/images/session2/captures/qwen-sheet.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 92,
+            "y": 15
+          },
+          {
+            "n": 2,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Save comparison sheet",
+          "body": "compare/qwen_edit_sheet 접두사"
+        },
+        {
+          "n": 2,
+          "head": "시트 결과 영역",
+          "body": "실행 뒤 다섯 열 비교 시트 표시 위치"
+        },
+        {
+          "n": "!",
+          "head": "실행 전 화면",
+          "body": "이번 캡처는 빈 출력 노드"
+        }
+      ]
+    },
+    {
+      "id": "art-2-1-results",
+      "title": "기존 수업 결과",
+      "template": "compare",
+      "left": {
+        "label": "Inpainting 결과",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/step1/qwen_inpaint_denim_result.png"
+        }
+      },
+      "right": {
+        "label": "Image Edit 결과",
+        "screen": {
+          "kind": "shot",
+          "src": "/lectures/images/session2/step1/qwen_edit_cat_result.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "청재킷",
+          "body": "기존 수업의 재킷 변경 결과"
+        },
+        {
+          "n": 2,
+          "head": "고양이",
+          "body": "기존 수업의 고양이 교체 결과"
+        }
+      ]
+    }
+  ],
+  "summary": "입력 재료에 따른 네 가지 방식과 결과 비교"
+}

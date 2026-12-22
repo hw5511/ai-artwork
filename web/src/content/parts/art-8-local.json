@@ -1,0 +1,105 @@
+{
+  "id": "art-8-local",
+  "title": "강의실 PC 로컬 실행 맛보기",
+  "summary": "15분 · 강사 시연 뒤 내 작품에 적용",
+  "slides": [
+    {
+      "id": "art-8-local-1",
+      "title": "강의실 GPU 확인",
+      "notes": [
+        {
+          "n": 1,
+          "head": "수치 미정",
+          "body": "강사가 먼저 보여 줘요. 그다음 내 작업 폴더에서 같은 순서로 해 보세요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "강의실 PC 자체에서 GPU 모델명, 총 VRAM, 지금 쓸 수 있는 VRAM을 확인해 주세요. 확인된 수치만 적고, 아직 생성하거나 클라우드에 연결하지 마세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/classroom-gpu.png"
+      }
+    },
+    {
+      "id": "art-8-local-2",
+      "title": "작은 템플릿 선택",
+      "notes": [
+        {
+          "n": 1,
+          "head": "실행 조건",
+          "body": "설치된 모델과 실제 남는 VRAM을 함께 확인해요. 안 맞으면 실행하지 않아요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "강의실 PC에서 설치된 작은 로컬 템플릿을 확인해 SeedVR2 3B 또는 RelayVSR 중 하나가 현재 VRAM에 맞는지 알려 주세요. 고른 템플릿과 필요한 용량을 실제로 확인할 수 없으면 실행하지 말고 알려 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "table",
+      "columns": [
+        "후보",
+        "실행 기준"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "SeedVR2 3B",
+            "실측 뒤 선택"
+          ]
+        },
+        {
+          "cells": [
+            "RelayVSR",
+            "실측 뒤 선택"
+          ]
+        },
+        {
+          "cells": [
+            "확정 모델과 VRAM",
+            "강의실 확인 전 미정"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-8-local-3",
+      "title": "강의실 PC 실행",
+      "notes": [
+        {
+          "n": 1,
+          "head": "로컬 확인",
+          "body": "클라우드 결과가 아니라 눈앞 PC가 만든 파일인지 확인해요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "강사가 고른 작은 템플릿 하나를 강의실 PC 자체에서 짧은 샘플로 한 번 실행해 주세요. 클라우드로 대체하지 말고 모델명, 실행 시간, 관측한 VRAM과 결과 위치를 적어 주세요. 실패하면 이유만 남기고 멈춰 주세요.",
+            "desc": "Codex 프롬프트"
+          }
+        ]
+      },
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s8/classroom-local-run.png"
+      }
+    }
+  ]
+}

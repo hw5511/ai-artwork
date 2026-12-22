@@ -1,0 +1,104 @@
+{
+  "id": "art-4-reference",
+  "title": "수상 광고 분석",
+  "summary": "15분",
+  "slides": [
+    {
+      "id": "art-4-reference-1",
+      "title": "대한민국광고대상 수상작",
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 편 선택",
+          "body": "강사는 SK hynix 「허니바나나맛 HBM Chips」로 먼저 시연해요. 여러분은 숙제로 고른 광고를 사용하세요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "수상작 번호",
+        "시연 후보"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "19971",
+            "UnionPay · Have a Nice Pay"
+          ]
+        },
+        {
+          "cells": [
+            "19987",
+            "SK hynix · 허니바나나맛 HBM Chips"
+          ]
+        },
+        {
+          "cells": [
+            "19991",
+            "LG 트롬 AI 워시콤보"
+          ]
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://adawards.ad.co.kr/annual/winners/19971",
+            "text": "UnionPay · Have a Nice Pay"
+          },
+          {
+            "kind": "link",
+            "href": "https://adawards.ad.co.kr/annual/winners/19987",
+            "text": "SK hynix · 허니바나나맛 HBM Chips"
+          },
+          {
+            "kind": "link",
+            "href": "https://adawards.ad.co.kr/annual/winners/19991",
+            "text": "LG 트롬 AI 워시콤보"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4-reference-2",
+      "title": "광고 레퍼런스 재생",
+      "notes": [
+        {
+          "n": 1,
+          "head": "첫 3초",
+          "body": "처음 무엇이 눈이나 귀를 붙드는지 보세요. 마지막 제품명이나 로고까지 확인해요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s4/award-reference.mp4"
+      }
+    },
+    {
+      "id": "art-4-reference-3",
+      "title": "컷 분석표",
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷과 소리",
+          "body": "강사가 먼저 시연해요. 같은 프롬프트의 자료와 제품을 내 것으로 바꿔 실행하세요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/ad-breakdown.png"
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "제가 고른 대한민국광고대상 수상작 링크를 열어 주세요. 다운로드가 제공되고 수업용 분석이 허용될 때만 작업 폴더에 내려받고, 그 외에는 제가 제공한 합법적인 영상 파일을 요청해 주세요. 영상 분석 스킬로 처음부터 끝까지 확인하고, 컷마다 시작 시각·끝 시각·초수·샷 크기·동작·소리를 표로 적어 주세요. 첫 3초의 훅과 엔드카드는 따로 설명하고, 내 제품 광고에 빌려 쓸 구성 원리와 원작에서 그대로 가져오지 않을 요소를 ad-breakdown.md에 저장해 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "art-5-5",
+  "title": "Remotion 스킬 설치",
+  "summary": "18:55~19:00 · 스킬 찾기 · 프로젝트 안에 설치 · 사용 조건",
+  "slides": [
+    {
+      "id": "art-5-5-1",
+      "title": "스킬 설치 결과",
+      "template": "table",
+      "columns": [
+        "항목",
+        "리허설 결과"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "스킬",
+            "remotion-best-practices 4.0.540"
+          ]
+        },
+        {
+          "cells": [
+            "저장소",
+            "remotion-dev/skills"
+          ]
+        },
+        {
+          "cells": [
+            "설치 위치",
+            "프로젝트의 .agents/skills · 전역 설치 없음"
+          ]
+        },
+        {
+          "cells": [
+            "확인",
+            "파일 147개 원본과 일치"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "저장소 확인",
+          "body": "README와 스킬 폴더를 읽고 공식 저장소인지 확인한 뒤 설치"
+        },
+        {
+          "n": 2,
+          "head": "스킬 저장소 라이선스",
+          "body": "LICENSE 파일 없음 · package.json 선언 없음 · Codex가 있는 그대로 보고"
+        },
+        {
+          "n": 3,
+          "head": "Remotion 사용 조건",
+          "body": "개인 · 직원 3명 이하 영리 조직 · 비영리는 무료 · 그 이상의 영리 조직은 회사 라이선스"
+        },
+        {
+          "n": 4,
+          "head": "Codex 실측",
+          "body": "1.1분"
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "[목표] 영상 편집을 Remotion으로 할 거야. Remotion을 잘 쓰는 법을 담은 스킬 remotion-best-practices를 GitHub에서 찾아서 설치해줘.\n[조건]\n- 공식 Remotion 저장소(remotion-dev/skills)가 맞는지 README와 스킬 폴더를 읽고 확인한 다음 설치해줘.\n- 이 프로젝트에서만 쓰게 .agents/skills 폴더에 넣어줘. 전역에는 설치하지 마.\n[확인] 설치한 폴더, 스킬 이름, 저장소 주소, 라이선스를 알려주고, SKILL.md를 열어서 어떤 규칙이 들어 있는지 세 줄로 요약해줘.",
+            "desc": "Remotion 스킬 설치"
+          },
+          {
+            "kind": "link",
+            "href": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+            "text": "Remotion 라이선스"
+          }
+        ]
+      }
+    }
+  ]
+}
