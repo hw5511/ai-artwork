@@ -1,0 +1,188 @@
+{
+  "id": "art-5p-r2v",
+  "title": "MiniMax R2V 멀티샷",
+  "summary": "30분 · 하드컷 15초 한 블록",
+  "slides": [
+    {
+      "id": "art-5p-r2v-1",
+      "title": "참조 슬롯",
+      "template": "table",
+      "columns": [
+        "슬롯",
+        "넣는 것"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Picture 1",
+            "인물 시트 3:4 전신"
+          ]
+        },
+        {
+          "cells": [
+            "Picture 2",
+            "장소 시트 16:9"
+          ]
+        },
+        {
+          "cells": [
+            "Video 1",
+            "프리비즈, 2~15초"
+          ]
+        },
+        {
+          "cells": [
+            "한도",
+            "이미지 9, 영상 3, 오디오 3"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "역할 나누기",
+          "body": "이미지는 인물과 장소, 영상은 카메라와 동작에만 써요. 동작이 큰 영상을 주면 인물 정체성이 흔들릴 수 있어요."
+        },
+        {
+          "n": 2,
+          "head": "프리비즈 선택",
+          "body": "고정 필요로 표시한 샷만 previz_clean.mp4에서 잘라 15초 안으로 묶어 넣어요."
+        },
+        {
+          "n": 3,
+          "head": "순서 유지",
+          "body": "슬롯 순서가 Picture 번호가 되므로 다시 뽑을 때도 같은 순서로 연결해요."
+        }
+      ]
+    },
+    {
+      "id": "art-5p-r2v-2",
+      "title": "하드컷 프롬프트 칸",
+      "template": "table",
+      "columns": [
+        "칸",
+        "쓰는 내용"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "subject_definitions",
+            "Picture, Video가 무엇인지 정의"
+          ]
+        },
+        {
+          "cells": [
+            "summary",
+            "한 화풍, 위치와 카메라는 Video 1"
+          ]
+        },
+        {
+          "cells": [
+            "detailed_description",
+            "샷마다 [Shot 2] At 00:05.0"
+          ]
+        },
+        {
+          "cells": [
+            "overall_soundscape",
+            "소리"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "하드컷 문장",
+          "body": "샷 사이는 시각을 적은 문장으로 컷을 요청해요. 무브먼트 스튜디오에서 2샷 하드컷은 이 방식으로 성공했어요."
+        },
+        {
+          "n": 2,
+          "head": "시험 범위",
+          "body": "3샷 이상과 참조 영상을 함께 넣은 시험은 아직 없어요. 수업 전에 한 번 돌려 확인해야 해요."
+        },
+        {
+          "n": 3,
+          "head": "글자 새기",
+          "body": "프리비즈에 굽은 샷 번호와 글자가 결과에 새어 나올 수 있어서 참조에는 깨끗한 판을 써요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy Cloud의 MiniMax H3 Reference to Video(api_minimax_h3_r2v)에 보낼 프롬프트를 만들어 주세요. 참조 순서는 Picture 1 = char_01.png(인물), Picture 2 = place_01.png(장소), Video 1 = previz_block_01.mp4(카메라 경로, 위치, 타이밍, 몸 접촉만)예요. Video 1의 모양, 색, 질감, 화면 글자는 따라 하지 말라고 적어 주세요. subject_definitions, summary, detailed_description, overall_soundscape 순서로 쓰고, 샷은 하드컷으로 이어 15초 이하로 해 주세요. 샷마다 [Shot 2] At 00:05.0 형식으로 시각을 적고, 카메라, 인물 위치와 동작, 접촉 시각을 한 줄씩 넣어 주세요. 호출하기 전에 최종 프롬프트와 예상 크레딧을 먼저 보여 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-5p-r2v-3",
+      "title": "R2V 템플릿 연결",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s5p/minimax-r2v-node.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "슬롯 연결",
+          "body": "Picture 1, 2와 Video 1이 프롬프트의 번호와 같은 순서로 연결됐는지 확인해요."
+        },
+        {
+          "n": 2,
+          "head": "제출 전 확인",
+          "body": "설정과 예상 크레딧을 보고 승인한 뒤에만 대기열에 넣어요."
+        }
+      ]
+    },
+    {
+      "id": "art-5p-r2v-4",
+      "title": "블록 하나 비용",
+      "template": "table",
+      "columns": [
+        "항목",
+        "크레딧"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "15초, 768P",
+            "407"
+          ]
+        },
+        {
+          "cells": [
+            "참조 영상 8초",
+            "약 217"
+          ]
+        },
+        {
+          "cells": [
+            "블록 1개",
+            "약 624"
+          ]
+        },
+        {
+          "cells": [
+            "고치기 15초 1회",
+            "407 추가"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "계산 방식",
+          "body": "Comfy 파트너 노드 요율표의 초당 27.16크레딧으로 곱한 값이에요. 달러 환산은 요율표에 명시가 없어서 약 3달러로만 어림해요."
+        },
+        {
+          "n": 2,
+          "head": "누구 계정",
+          "body": "수업에서 누구의 크레딧으로 돌릴지는 정해지지 않았어요."
+        }
+      ]
+    }
+  ]
+}

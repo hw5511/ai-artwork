@@ -2,10 +2,21 @@
   "step": 5,
   "title": "5회차 블렌더 프리비즈로 레퍼런스 영상 만들기",
   "hours": "2시간",
-  "goal": "Codex로 Blender에서 샷의 프리비즈 영상을 만들고, 이를 최종 영상 생성의 레퍼런스로 사용합니다.",
-  "topics": [],
-  "practice": "",
+  "goal": "Codex로 Blender에서 카메라와 동선을 정한 프리비즈 영상을 만들고, R2V 멀티샷 하드컷의 레퍼런스로 넣어 영상을 만듭니다.",
+  "topics": [
+    "레퍼런스 구간 읽기와 샷 설계",
+    "블렌더 프리비즈 스모크 렌더",
+    "MiniMax R2V 멀티샷과 고치기"
+  ],
+  "practice": "회색 박스와 캡슐 인물, 카메라만으로 프리비즈를 만들고 R2V로 영상을 뽑아 찐빠 샷만 다시 뽑습니다.",
   "parts": [
-    "art-5p-intro"
+    "art-5p-ref",
+    "art-5p-pick",
+    "art-5p-design",
+    "art-5p-previz",
+    "art-5p-r2v",
+    "art-5p-compare",
+    "art-5p-repair",
+    "art-5p-assemble"
   ]
 }
