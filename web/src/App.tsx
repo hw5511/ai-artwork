@@ -33,23 +33,29 @@ const site = loadSite()
 
 type Pos = { course: CourseId; step: number; slide: number }
 
+// A part link continues to work after curriculum reordering, while a numeric
+// link always denotes the current session and visible slide position.
+function findPart(course: CourseId, preferredStep: number, partId: string): Pos | undefined {
+  const sessions = site.courses.find(x => x.id === course)?.sessions ?? []
+  const owner = sessions.find(s => s.step === preferredStep && s.parts.some(p => p.id === partId))
+    ?? sessions.find(s => s.parts.some(p => p.id === partId))
+  if (!owner) return undefined
+  const index = flatSlides(owner).findIndex(x => x.part.id === partId)
+  return index >= 0 ? { course, step: owner.step, slide: index + 1 } : undefined
+}
+
 function readHash(): Pos {
   const old = /^#\/lectures\/session(\d+)\/step(\d+)/.exec(location.hash)
   if (old) {
     const step = Number(old[1])
-    const session = site.courses[0].sessions.find(s => s.step === step)
-    const at = session ? flatSlides(session).findIndex(x => x.part.id === `art-${step}-${Number(old[2])}`) : -1
-    return { course: "artwork", step, slide: at >= 0 ? at + 1 : 1 }
+    return findPart("artwork", step, `art-${step}-${Number(old[2])}`)
+      ?? { course: "artwork", step, slide: 1 }
   }
   const [c, s, n] = location.hash.replace(/^#/, "").split("/")
-  const course = (site.courses.find((x) => x.id === c)?.id ?? "artwork") as CourseId
-  const num = (v: string | undefined, d: number) => (v !== undefined && v !== "" && Number.isFinite(Number(v)) ? Math.max(1, Math.floor(Number(v))) : d)
-  // "#artwork/3/art-3-8" opens that part's first slide — the lesson site (woohee.me) links each video to its
-  // part by id, so the link survives slides being added or removed before it.
+  const course = (site.courses.find(x => x.id === c)?.id ?? "artwork") as CourseId
+  const num = (v: string | undefined, d: number) => (v !== undefined && v !== "" && Number.isFinite(Number(v))) ? Math.max(1, Math.floor(Number(v))) : d
   const step = num(s, 1)
-  const session = site.courses.find((x) => x.id === course)?.sessions.find((x) => x.step === step)
-  const at = n && session ? flatSlides(session).findIndex((x) => x.part.id === n) : -1
-  return { course, step, slide: at >= 0 ? at + 1 : num(n, 1) }
+  return (n && findPart(course, step, n)) || { course, step, slide: num(n, 1) }
 }
 
 function CloseMobileContents({ position }: { position: string }) {

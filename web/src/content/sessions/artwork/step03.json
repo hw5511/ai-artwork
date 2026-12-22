@@ -1,9 +1,23 @@
 {
   "step": 3,
-  "title": "3회차 (내용 정하는 중)",
+  "title": "3회차 레퍼런스 광고 분석과 30초 광고 영상 만들기",
   "hours": "2시간",
-  "goal": "",
-  "topics": [],
-  "practice": "",
-  "parts": []
+  "goal": "수상 광고의 화면과 편집을 분석하고, 배운 연출을 30초 제품 광고에 적용합니다.",
+  "topics": [
+    "수상 광고 분석",
+    "광고 기획과 연출",
+    "제품 컷 제작",
+    "편집과 엔드 카드"
+  ],
+  "practice": "레퍼런스 광고를 분석한 뒤 30초 제품 광고 제작",
+  "parts": [
+    "art-4-reference",
+    "art-4-planning",
+    "art-4-treatment",
+    "art-4-storyboard",
+    "art-4-direction",
+    "art-4-product",
+    "art-4-edit",
+    "art-4-endcard"
+  ]
 }

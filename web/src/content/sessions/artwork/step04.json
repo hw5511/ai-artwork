@@ -1,19 +1,28 @@
 {
   "step": 4,
-  "title": "4회차 제품 광고 30초",
+  "title": "4회차 숏드라마 기획부터 완성까지",
   "hours": "2시간",
-  "goal": "",
-  "topics": [],
-  "practice": "",
+  "goal": "숏드라마를 기획하고 장면을 생성해 편집과 발표까지 진행합니다.",
+  "topics": [
+    "레퍼런스·대본·장면 시트",
+    "R2V 멀티샷 제작과 검토",
+    "음향·편집·최종 출력"
+  ],
+  "practice": "장면 시트에서 출발해 소리와 자막을 넣은 숏드라마를 완성합니다.",
   "parts": [
-    "art-4-planning",
-    "art-4-reference",
-    "art-4-treatment",
-    "art-4-storyboard",
-    "art-4-direction",
-    "art-4-product",
-    "art-4-edit",
-    "art-4-endcard",
-    "art-4-next"
+    "art-5-writer",
+    "art-5-reference",
+    "art-5-draft",
+    "art-5-confirm",
+    "art-5-dialogue",
+    "art-5-sheets",
+    "art-5-queue",
+    "art-6-review",
+    "art-6-repair",
+    "art-6-sound",
+    "art-6-edit",
+    "art-6-hero",
+    "art-6-export",
+    "art-6-feedback"
   ]
 }

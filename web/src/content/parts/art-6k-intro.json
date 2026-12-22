@@ -1,0 +1,29 @@
+{
+  "id": "art-6k-intro",
+  "title": "준비 중",
+  "summary": "",
+  "slides": [
+    {
+      "id": "art-6k-intro-1",
+      "title": "준비 중",
+      "template": "table",
+      "rows": [
+        {
+          "cells": [
+            "준비 중"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "실습 준비",
+          "body": "Kling 4.5를 활용한 애니메이션 스타일 영상 실습을 준비합니다."
+        }
+      ],
+      "columns": [
+        "실습 상태"
+      ]
+    }
+  ]
+}

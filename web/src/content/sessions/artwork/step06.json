@@ -1,17 +1,11 @@
 {
   "step": 6,
-  "title": "6회차 숏드라마 완성",
+  "title": "6회차 Kling 4.5 로 애니메이션 스타일 영상 만들기",
   "hours": "2시간",
-  "goal": "",
+  "goal": "Kling 4.5를 활용한 애니메이션 스타일 영상 실습을 준비합니다.",
   "topics": [],
   "practice": "",
   "parts": [
-    "art-6-review",
-    "art-6-repair",
-    "art-6-sound",
-    "art-6-edit",
-    "art-6-hero",
-    "art-6-export",
-    "art-6-feedback"
+    "art-6k-intro"
   ]
 }

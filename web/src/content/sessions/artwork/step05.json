@@ -1,17 +1,11 @@
 {
   "step": 5,
-  "title": "5회차 숏드라마 기획과 시트",
+  "title": "5회차 블렌더 프리비즈로 레퍼런스 영상 만들기",
   "hours": "2시간",
-  "goal": "",
+  "goal": "Codex로 Blender에서 샷의 프리비즈 영상을 만들고, 이를 최종 영상 생성의 레퍼런스로 사용합니다.",
   "topics": [],
   "practice": "",
   "parts": [
-    "art-5-writer",
-    "art-5-reference",
-    "art-5-draft",
-    "art-5-confirm",
-    "art-5-dialogue",
-    "art-5-sheets",
-    "art-5-queue"
+    "art-5p-intro"
   ]
 }

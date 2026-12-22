@@ -1,0 +1,29 @@
+{
+  "id": "art-5p-intro",
+  "title": "준비 중",
+  "summary": "",
+  "slides": [
+    {
+      "id": "art-5p-intro-1",
+      "title": "준비 중",
+      "template": "table",
+      "rows": [
+        {
+          "cells": [
+            "준비 중"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "실습 준비",
+          "body": "Codex로 Blender에서 샷의 프리비즈 영상을 만들고, 이를 최종 영상 생성의 레퍼런스로 사용합니다."
+        }
+      ],
+      "columns": [
+        "실습 상태"
+      ]
+    }
+  ]
+}
