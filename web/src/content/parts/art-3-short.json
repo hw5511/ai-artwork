@@ -1,7 +1,7 @@
 {
   "id": "art-3-short",
-  "title": "15초 세로 쇼츠",
-  "summary": "마스코트 시트와 소리로 Remotion 편집",
+  "title": "15초 세로 쇼츠 만들기",
+  "summary": "노란 목도리 수달이 책방을 소개하는 쇼츠 한 편을 만들어요. 먼저 마스코트 시트, 배경, 스티커를 만들어요.",
   "slides": [
     {
       "id": "art-3-short-1",
@@ -74,101 +74,6 @@
           {
             "kind": "copy",
             "value": "Comfy CLI 스킬로 세로 화면에 쓸 책방 입구와 책장 배경을 만들어 주세요. 수달을 얹을 아래쪽은 비우고, 글자와 캐릭터는 넣지 마세요. 책과 문종은 배경과 따로 스티커처럼 만들어 주세요. 배경은 bg-door.png와 bg-shelf.png, 소품은 sticker-book.png와 sticker-bell.png로 저장해 주세요."
-          }
-        ]
-      }
-    },
-    {
-      "id": "art-3-short-4",
-      "title": "목소리 · 음악 · 효과음",
-      "template": "table",
-      "columns": [
-        "역할",
-        "파일"
-      ],
-      "rows": [
-        {
-          "cells": [
-            "목소리",
-            "voice.wav"
-          ]
-        },
-        {
-          "cells": [
-            "배경음",
-            "music.wav"
-          ]
-        },
-        {
-          "cells": [
-            "효과음",
-            "bell.wav · page.wav"
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "n": 1,
-          "head": "소리 파일",
-          "body": "내레이션을 기준으로 소리를 배치해요. 배경음은 작게 깔고 효과음은 장면이 바뀔 때만 넣어요."
-        }
-      ],
-      "action": {
-        "label": "Codex에 붙여넣기",
-        "items": [
-          {
-            "kind": "copy",
-            "value": "앞에서 만든 voice.wav, music.wav, bell.wav, page.wav를 찾아 주세요. 내레이션은 인사와 책방 소개, 음악은 전체 배경, 효과음은 문이 열릴 때와 책장이 넘어갈 때로 배치할 시점을 적어 audio-plan.md에 저장해 주세요. 빠진 파일이 있으면 앞선 실습과 같은 도구로 준비하되, 유료 음성을 새로 만들 때는 먼저 예상 크레딧과 제 승인을 확인해 주세요."
-          }
-        ]
-      }
-    },
-    {
-      "id": "art-3-short-5",
-      "title": "Remotion 편집",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s3/short-frames.png"
-      },
-      "notes": [
-        {
-          "n": 1,
-          "head": "렌더 확인",
-          "body": "음성이 나올 때 자막이 같은 문장을 보여 주는지 확인하세요. 완성 영상은 처음부터 끝까지 재생해 봐요."
-        }
-      ],
-      "action": {
-        "label": "Codex에 붙여넣기",
-        "items": [
-          {
-            "kind": "copy",
-            "value": "Remotion 스킬로 책방 입구에서 책장과 인사 장면으로 이어지는 15초 세로 쇼츠를 만들어 주세요. 배경 위에 포즈와 스티커를 얹고, audio-plan.md에 맞춰 음성을 배치해 주세요. 내레이션에 맞춰 한글 자막을 띄우고, 배경음과 효과음이 말을 덮지 않게 조절해 주세요. Remotion에서 렌더해 bookshop-short.mp4로 저장하고 길이와 음성·자막을 확인해 주세요."
-          }
-        ]
-      }
-    },
-    {
-      "id": "art-3-short-6",
-      "title": "한 번에 맡기기",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s3/codex-parallel.png"
-      },
-      "notes": [
-        {
-          "n": 1,
-          "head": "동시에 만들 재료",
-          "body": "대본과 이미지 준비는 동시에 시작해요. 목소리는 대본 뒤에, 포즈 자르기는 시트 뒤에 진행해요."
-        }
-      ],
-      "action": {
-        "label": "Codex에 붙여넣기",
-        "items": [
-          {
-            "kind": "copy",
-            "value": "노란 목도리를 두른 수달 마스코트가 작은 책방을 소개하는 세로 쇼츠를 15초 분량으로 만들어 주세요. Remotion 프로젝트 준비, 한국어 내레이션 대본, Comfy의 캐릭터 시트·배경·스티커 생성, 로컬 배경음 만들기, earshot 효과음 고르기를 서로 기다리지 않도록 병렬로 시작해 주세요. 시트가 나오면 포즈별 투명 PNG로 직접 자르고, 대본이 나오면 Comfy에서 음성을 만들어 주세요. 유료 음성은 예상 크레딧을 알려 주고 제 승인 뒤에만 생성해 주세요. 재료가 모이면 Remotion으로 세로 화면에 장면·자막·소리를 조립하고 15초 MP4로 렌더한 뒤 파일 위치를 알려 주세요."
           }
         ]
       }
