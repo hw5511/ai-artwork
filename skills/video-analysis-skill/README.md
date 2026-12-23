@@ -47,6 +47,15 @@ vas all "https://example.com/video.mp4"
 
 자동 요약은 연출 분석의 완성본이 아니에요. SKILL.md를 읽은 에이전트가 접촉 시트와 개별 프레임, 영상 원본, 전사 및 소리 결과를 확인하여 영상별 `analysis.md`를 작성해요. 화면이 충분히 확인되지 않았다면 관찰 한계를 표시해요.
 
+## 분석 뒤에 읽을 문서
+
+| 문서 | 내용 |
+|---|---|
+| [references/page-video-url.md](references/page-video-url.md) | 스크립트로 영상이 열리는 페이지에서 영상 주소를 찾는 방법 |
+| [references/remotion-editing.md](references/remotion-editing.md) | 분석 결과로 영상을 만들 때 `ffmpeg`가 아니라 Remotion 프로젝트로 편집하는 순서, 바뀐 구간만 다시 렌더하는 방법 |
+| [references/comfy-queue.md](references/comfy-queue.md) | Comfy 큐에 빨리 끝나는 작업부터 넣고, 기다리는 동안 미리 할 것을 정하는 순서 |
+| [references/samples/](references/samples/README.md) | 대한민국광고대상 2026 수상작 3편 분석 견본 |
+
 ## 테스트
 
 pytest를 별도로 설치하고 저장소 루트에서 테스트를 실행해요.
