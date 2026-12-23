@@ -71,6 +71,12 @@ ignored copies in `public/` for dev/build. Do not edit staged files or `dist/`.
 ## Check
 
 `node web/scripts/check-content.mjs` must report 0 errors; `cd web && npm run build` must pass.
+The gate also lists 촬영 예정 (planned captures): a missing `/shots/...` file is a warning, not an error, only when a plan
+document (`docs/CAPTURES-sN.md` or a root `CHANGES-*.md`) names both the file and the slide id. The viewer shows
+「화면 자료 준비 중」 for it. Any other missing media is an error. Take the capture, save it at that path, and the line disappears.
+When a rehearsed prompt is changed on purpose, move its old hash into the entry's `superseded` list (hash, commit, reason) and add the new
+hash to `copyHashes`. When a part is replaced for good, move its manifest entry to `scripts/migration-retired.json` with the commit and reason.
+The deploy job in `.github/workflows/deploy.yml` publishes `web/dist` to the `gh-pages` branch (Pages source = branch gh-pages) after a green push to main.
 Review all changed slides using playwright-tool at 1920x1080 and 390px, including clipboard,
 links, hashes, image loading and overflow. Review Korean text with korean-natural-prose/deslop.
 The mobile viewer puts the same slide above the same notes panel and reserves room for the

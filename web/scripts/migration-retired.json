@@ -1,0 +1,337 @@
+[
+ {
+  "part": "art-4-1",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "https://wall.woohee.me",
+   "/downloads/session4/own-story/example.zip"
+  ]
+ },
+ {
+  "part": "art-4-2",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "50438f22df543edcf0c24102c4eb4f7d462f3aabef1f628744a53a4f0e069e06"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-4-3",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "/downloads/session4/own-story/example/idea.md"
+  ]
+ },
+ {
+  "part": "art-4-4",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "/downloads/session4/own-story/example/shots.json"
+  ]
+ },
+ {
+  "part": "art-4-5",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "1b8cabf8796af63d640b75747ff36fac94e7a1e510e7a37862b7077457be5df6"
+  ],
+  "hrefs": [
+   "/downloads/session4/own-story/example/storyboards/clip3.png"
+  ]
+ },
+ {
+  "part": "art-4-6",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "https://learn.chatgpt.com/docs/image-generation"
+  ]
+ },
+ {
+  "part": "art-4-7",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": []
+ },
+ {
+  "part": "art-4-8",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [],
+  "hrefs": []
+ },
+ {
+  "part": "art-4-9",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "5f466a66b0b4abe135a7170056cc0dd410663f3242df4f61798ae4d816b6ee0e"
+  ],
+  "hrefs": [
+   "https://docs.comfy.org/tutorials/partner-nodes/pricing"
+  ]
+ },
+ {
+  "part": "art-4-10",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "b35fa35c478cc5c398dee7226590db818b60eeff94924a6b4ed88a9f5b7b4e90",
+   "b6520d9ceb5d6b0d138253b7afac1eaf5e8b746f5a92e6f25981e4416fa9d249"
+  ],
+  "hrefs": [
+   "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/README.md",
+   "/downloads/session4/own-story/example/prompts/clip1.txt",
+   "/downloads/session4/own-story/example/prompts/clip2.txt",
+   "/downloads/session4/own-story/example/prompts/clip3.txt",
+   "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/references/ref-en.txt"
+  ]
+ },
+ {
+  "part": "art-4-11",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "8656f819eab8b3ad3d588a45578589c718122028de4f880e8cd7b9bc365ee72d",
+   "6736ded59c0b9c584391d244152426b0f11d7c5f646864e95174d1644611e0f4"
+  ],
+  "hrefs": [
+   "/downloads/session4/own-story/workflow-kit.zip",
+   "/downloads/session4/own-story/cost-sources.txt",
+   "https://docs.comfy.org/tutorials/partner-nodes/pricing",
+   "https://comfy.org/pricing"
+  ]
+ },
+ {
+  "part": "art-4-12",
+  "source": "session4v2/rehearsed-student-prompts",
+  "retiredBy": "3fc6c3a",
+  "reason": "SBS-155 12-20 rebuilt session four as a 30-second product ad; the numbered parts art-4-1..12 were replaced by art-4-direction, art-4-planning and the other named parts",
+  "copyHashes": [
+   "26711b1393e6ee728c88a082aa06c4319b688913453b737f072a96fc758ed41c",
+   "516f6386162dea28ec91d273555128468d2e7879c0a6a90da1f7fb184242d6ab",
+   "eacff8926d92645a77e7ced8b85989afaa83a78e42792d43d433f2e618bc66b0"
+  ],
+  "hrefs": [
+   "https://docs.comfy.org/tutorials/partner-nodes/pricing",
+   "/downloads/session4/own-story/workflow-kit.zip",
+   "https://wall.woohee.me"
+  ]
+ },
+ {
+  "part": "art-5-1",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "https://wall.woohee.me",
+   "/downloads/session5/example.zip"
+  ]
+ },
+ {
+  "part": "art-5-2",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "0b9957c73605c265a909ac90c54ce33fc0a40d4f94ed447541144acea6b20143"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-5-3",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "f19e4e75c1954bf8c03e9ba1fbbe6ce1466da05be8d4b6793be58bd88ad72bdc",
+   "1e72fa42ab456f6d3ed6cab06f0a56e2af59f674896749b78efdd2ab8867ec9d",
+   "d69ffcd5bee1192f06c992224e14f01c5e9c5e9ad0882229ca3c57957c8c022d"
+  ],
+  "hrefs": [
+   "/downloads/session5/example/edit.json"
+  ]
+ },
+ {
+  "part": "art-5-4",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "958728e6d739c411d41b228a1cca4e9cb78d8715197c535da51e980511185bef",
+   "f867172199c994810adb3d291709c881af6d4fc59ed5b90f5a7fed6ac376b7ad",
+   "bad6c4151cd875924e874b7aa5d15ec89c949f39fe1787d1126ffde6d68bcdcb"
+  ],
+  "hrefs": [
+   "https://comfy.org/pricing"
+  ]
+ },
+ {
+  "part": "art-5-5",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "a26fcc22b18641fc7bde53b07d087b0d075697d3065642d418f9cf9d0e6d436f"
+  ],
+  "hrefs": [
+   "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+  ]
+ },
+ {
+  "part": "art-5-6",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "5bac8a937a40ca3d0ed6ce9491b70acc53c2f0557c6b2abdb6eb8fb9c6c9d10b"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-5-7",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "ba7767425dec1ec02619adcd64cb353ecd2658f13ca65affcac974fa477b5769"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-5-8",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "44e2b8f0cb7563a9074706b481158ad4a2aa630335461192f0f2273a3756593e",
+   "af82e8f332fb8a936b63c719127f3e3fdf5afc53ea2d99c0db39bd1a0bed6917"
+  ],
+  "hrefs": [
+   "https://github.com/Leonxlnx/earshot"
+  ]
+ },
+ {
+  "part": "art-5-9",
+  "source": "session5/rehearsed-student-prompts",
+  "retiredBy": "30fb5f7",
+  "reason": "SBS-156 12-20 rebuilt session five around short-drama planning; art-5-1..9 were replaced by art-5-writer, art-5-reference and the other named parts",
+  "copyHashes": [
+   "291d047a962b24ef6f888b422eeb8faf263824d4b6da8d16e322db57812c4dba",
+   "863fe669bee3e36b30c5366ebc1592ba2731f6df46fa584b7382c03d6d38cbef"
+  ],
+  "hrefs": [
+   "/downloads/session5/demo/my-short.mp4",
+   "/downloads/session5/example/description.txt",
+   "https://wall.woohee.me"
+  ]
+ },
+ {
+  "part": "art-6-1",
+  "source": "session6-class-2026-11-07 (CEO 11-07: 실제 수업 프롬프트)",
+  "retiredBy": "6a60d7f",
+  "reason": "SBS-157 12-20 completed the short drama production lesson; art-6-1..5 were replaced by art-6-review, art-6-repair and the other named parts",
+  "copyHashes": [],
+  "hrefs": [
+   "https://wall.woohee.me",
+   "/downloads/session6/example.zip",
+   "/downloads/session6/demo/my-short.mp4"
+  ]
+ },
+ {
+  "part": "art-6-2",
+  "source": "session6-class-2026-11-07 (CEO 11-07: 실제 수업 프롬프트)",
+  "retiredBy": "6a60d7f",
+  "reason": "SBS-157 12-20 completed the short drama production lesson; art-6-1..5 were replaced by art-6-review, art-6-repair and the other named parts",
+  "copyHashes": [
+   "a730298b870a3a73958e0635e38a26d973817d7630b146dcea82a82fa1d4d3f1",
+   "5dbd5f0c850fb7773478ff091556eb0a8651e5af37876463e4c5eb8d053e54d1"
+  ],
+  "hrefs": [
+   "https://www.youtube.com/channel/UCeEM8XgdgUyaWE1Z6_5sHbQ/shorts"
+  ]
+ },
+ {
+  "part": "art-6-3",
+  "source": "session6-class-2026-11-07 (CEO 11-07: 실제 수업 프롬프트)",
+  "retiredBy": "6a60d7f",
+  "reason": "SBS-157 12-20 completed the short drama production lesson; art-6-1..5 were replaced by art-6-review, art-6-repair and the other named parts",
+  "copyHashes": [
+   "561cb22407b33a4c9d9ba4098cfa0e81789328b105e2223d77f166281475ece2"
+  ],
+  "hrefs": [
+   "https://typecast.ai"
+  ]
+ },
+ {
+  "part": "art-6-4",
+  "source": "session6-class-2026-11-07 (CEO 11-07: 실제 수업 프롬프트)",
+  "retiredBy": "6a60d7f",
+  "reason": "SBS-157 12-20 completed the short drama production lesson; art-6-1..5 were replaced by art-6-review, art-6-repair and the other named parts",
+  "copyHashes": [
+   "410e6e5cd185c49e526fe4604f91f18355cb4ca33fa2e8d998c411ea98c97040"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-6-5",
+  "source": "session6-class-2026-11-07 (CEO 11-07: 실제 수업 프롬프트)",
+  "retiredBy": "6a60d7f",
+  "reason": "SBS-157 12-20 completed the short drama production lesson; art-6-1..5 were replaced by art-6-review, art-6-repair and the other named parts",
+  "copyHashes": [],
+  "hrefs": []
+ },
+ {
+  "part": "art-7-3",
+  "source": "session7/2026-11-07-ceo-transcript",
+  "retiredBy": "c8fc381",
+  "reason": "SBS-158 12-20 guided individual artwork from brief to rough cut; art-7-1..8 were replaced by art-7-case, art-7-rough and the other named parts",
+  "copyHashes": [
+   "9702da720acc2936d4ad30b8ce9b22ced00691834227ef547be338c41fa10cfa",
+   "bb52a557b6e3cb2e2467ab10cfbbf8ccc61c1367467a9898c00c58b1aceb7c44"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-7-6",
+  "source": "session7/2026-11-07-ceo-transcript",
+  "retiredBy": "c8fc381",
+  "reason": "SBS-158 12-20 guided individual artwork from brief to rough cut; art-7-1..8 were replaced by art-7-case, art-7-rough and the other named parts",
+  "copyHashes": [
+   "bb52a557b6e3cb2e2467ab10cfbbf8ccc61c1367467a9898c00c58b1aceb7c44"
+  ],
+  "hrefs": []
+ },
+ {
+  "part": "art-7-7",
+  "source": "session7/2026-11-07-ceo-transcript",
+  "retiredBy": "c8fc381",
+  "reason": "SBS-158 12-20 guided individual artwork from brief to rough cut; art-7-1..8 were replaced by art-7-case, art-7-rough and the other named parts",
+  "copyHashes": [
+   "d822a5f5d0010f9adee9a5618765fd41b65ac423bf751ce3024bcfdcf449f5d5"
+  ],
+  "hrefs": []
+ }
+]

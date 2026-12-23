@@ -8,6 +8,32 @@ const partsDir = join(root, 'src/content/parts')
 const sessionsDir = join(root, 'src/content/sessions/artwork')
 let errors = 0
 const err = (where, msg) => { errors++; console.log(`  ${where}: ${msg}`) }
+// Captures that are planned but not taken yet. A missing shot/video is only a warning when a plan document
+// (docs/CAPTURES-sN.md or CHANGES-*.md) names both the file and the slide. The viewer shows
+// "화면 자료 준비 중" for these. They are listed in the report and never fail the gate or the deploy.
+const repoRoot = resolve(root, '..')
+const plannedCaptures = new Set()
+const pending = []
+function loadPlannedCaptures() {
+  const files = []
+  const docsDir = join(repoRoot, 'docs')
+  if (existsSync(docsDir)) for (const f of readdirSync(docsDir)) if (/^CAPTURES-s\d+\.md$/.test(f)) files.push(join(docsDir, f))
+  for (const f of readdirSync(repoRoot)) if (/^CHANGES.*\.md$/.test(f)) files.push(join(repoRoot, f))
+  for (const f of files) {
+    for (const line of readFileSync(f, 'utf8').split('\n')) {
+      const names = [...line.matchAll(/([\w.-]+\.(?:png|jpe?g|webp|mp4|webm|svg))/g)].map(m => m[1])
+      const slides = [...line.matchAll(/\b(art-\d[\w-]*)\b/g)].map(m => m[1])
+      for (const n of names) for (const sl of slides) plannedCaptures.add(`${n}#${sl}`)
+    }
+  }
+}
+loadPlannedCaptures()
+function missingMedia(where, src) {
+  const slide = where.split('#')[1] ?? ''
+  const name = String(src).split('/').pop()
+  if (String(src).startsWith('/shots/') && plannedCaptures.has(`${name}#${slide}`)) { pending.push({ where, src }); return }
+  err(where, `missing media ${src}`)
+}
 const read = p => JSON.parse(readFileSync(p, 'utf8'))
 const hash = s => createHash('sha256').update(s).digest('hex')
 const templates = new Set(['screen', 'compare', 'table', 'illustration'])
@@ -31,7 +57,7 @@ function keyword(where, text) {
 }
 function checkScreen(where, screen, badges) {
   if (!screen || !['shot', 'video', 'browser', 'desktop', 'terminal'].includes(screen.kind)) return err(where, `unsupported screen ${screen?.kind}`)
-  if (['shot', 'video', 'browser'].includes(screen.kind) && !localAsset(screen.src)) err(where, `missing media ${screen.src}`)
+  if (['shot', 'video', 'browser'].includes(screen.kind) && !localAsset(screen.src)) missingMedia(where, screen.src)
   if (['browser', 'desktop', 'terminal'].includes(screen.kind) && !localAsset(screen.capture)) err(where, `missing capture provenance ${screen.capture}`)
   if (screen.kind === 'browser') {
     if (!/^https?:\/\//.test(screen.url ?? '')) err(where, 'browser requires observed URL')
@@ -147,14 +173,29 @@ for (let step = 1; step <= 8; step++) {
 for (const id of parts.keys()) if (!used.has(id)) err(id, 'orphan part')
 // Freeze the rehearsed copy text and links from the migration. JSON is the editable source of truth;
 // this inventory is a preservation assertion, not a second rendering input.
+// scripts/migration-retired.json lists baseline entries whose part was replaced on purpose (with the commit and the reason).
+// An entry's `superseded` lists copy hashes that were replaced on purpose (hash, commit, reason).
+const need = (where, o, keys) => { for (const k of keys) if (!String(o?.[k] ?? '').trim()) err(where, `record needs ${k}`) }
+let retired = 0, superseded = 0
+const retiredFile = join(root, 'scripts/migration-retired.json')
+for (const entry of existsSync(retiredFile) ? read(retiredFile) : []) {
+  need(`retired ${entry.part}`, entry, ['part', 'source', 'retiredBy', 'reason'])
+  if (parts.has(entry.part)) err(entry.part, 'retired part exists again: move its entry back to migration-manifest.json')
+  retired++
+}
 for (const entry of read(join(root, 'scripts/migration-manifest.json'))) {
   const p = parts.get(entry.part)
   if (!p) { err(entry.source, 'missing migrated part'); continue }
+  for (const sup of entry.superseded ?? []) { need(`${entry.part} superseded`, sup, ['hash', 'by', 'reason']); superseded++ }
   const items = p.slides.flatMap(s => s.action?.items ?? [])
   const copies = new Set(items.filter(it => it.kind === 'copy').map(it => hash(it.value)))
   const hrefs = new Set(items.map(it => it.href))
   for (const h of entry.copyHashes) if (!copies.has(h)) err(entry.part, `rehearsed copy text missing/changed: ${h.slice(0, 12)}`)
   for (const href of entry.hrefs) if (!hrefs.has(href)) err(entry.part, `original link missing ${href}`)
 }
-console.log(`content check: ${errors} error(s) in ${parts.size} part(s), ${slideIds.size} content slides`)
+if (pending.length) {
+  console.log(`\n촬영 예정 (planned capture, not a failure): ${pending.length} slide(s) wait for a real capture`)
+  for (const x of pending) console.log(`  ${x.where}: ${x.src}`)
+}
+console.log(`content check: ${errors} error(s), ${pending.length} planned capture(s), ${retired} retired baseline(s), ${superseded} superseded hash(es); ${parts.size} part(s), ${slideIds.size} content slides`)
 process.exit(errors ? 1 : 0)
