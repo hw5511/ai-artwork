@@ -4,6 +4,130 @@
   "summary": "earshot · Remotion · 영상 분석",
   "slides": [
     {
+      "id": "art-3-skills-remotion",
+      "title": "Remotion이란?",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/s3-remotion-studio.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "코드로 만드는 영상",
+          "body": "Remotion은 React 코드로 영상을 만드는 도구예요. 화면은 코드로 만든 장면을 미리 보는 Remotion Studio예요."
+        },
+        {
+          "n": 2,
+          "head": "타임라인",
+          "body": "배경 · 캐릭터 · 스티커 · 글자 · 소리가 코드에 적힌 시간대로 층마다 놓여요."
+        },
+        {
+          "n": 3,
+          "head": "Remotion 스킬",
+          "body": "Codex에게 Remotion 프로젝트 작성 · 자막 · 렌더 방법을 알려 주는 공식 스킬 묶음이에요."
+        },
+        {
+          "n": 4,
+          "head": "이번 회차에서",
+          "body": "PART 06에서 자막 기능으로 음성을 받아쓰고, PART 08에서 cue.csv대로 30초 세로 MP4를 조립해요."
+        }
+      ]
+    },
+    {
+      "id": "art-3-skills-earshot",
+      "title": "earshot이란?",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/s3-earshot-request.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "말로 요청",
+          "body": "원하는 소리를 말로 적으면 earshot이 어울리는 효과음을 골라 새 파일로 만들어요."
+        },
+        {
+          "n": 2,
+          "head": "결과 한 줄",
+          "body": "만든 소리의 이름 · 길이 · 음량 · 이상 여부가 한 줄로 나와요."
+        },
+        {
+          "n": 3,
+          "head": "이번 회차에서",
+          "body": "PART 06에서 대사 속 낱말에 맞는 효과음을 earshot으로 골라 만들어요."
+        }
+      ]
+    },
+    {
+      "id": "art-3-skills-earshot-sounds",
+      "title": "earshot 동봉 효과음",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/s3-earshot-sounds.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "동봉 효과음 922가지",
+          "body": "인터페이스 · 생활 · 영화 · 동물 · 날씨 등 11묶음, 922가지 효과음이 earshot 안에 들어 있어요."
+        },
+        {
+          "n": 2,
+          "head": "자유롭게 사용",
+          "body": "earshot이 만든 소리는 상업용을 포함해 출처 표기 없이 쓸 수 있어요."
+        },
+        {
+          "n": 3,
+          "head": "미리 듣기",
+          "body": "earshot 사이트에서 소리를 눌러 바로 들어 볼 수 있어요."
+        }
+      ],
+      "action": {
+        "label": "earshot 사이트",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://leonxlnx.github.io/earshot-site/",
+            "text": "earshot 효과음 목록"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-3-skills-vas",
+      "title": "영상 분석 스킬이란?",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s3/s3-vas-sheet.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷 단위 분석",
+          "body": "영상 링크나 파일을 주면 컷을 나누고, 컷마다 대표 프레임을 모은 접촉 시트를 만들어요."
+        },
+        {
+          "n": 2,
+          "head": "결과 파일",
+          "body": "컷표(시작 · 끝 · 길이), 받아쓰기, 음량 측정을 만들고 Codex가 이것을 보고 연출 분석을 써요."
+        },
+        {
+          "n": 3,
+          "head": "예시 화면",
+          "body": "3회차 실습 광고를 분석한 접촉 시트예요. 컷 번호와 시각이 칸마다 적혀 있어요."
+        },
+        {
+          "n": 4,
+          "head": "3회차부터",
+          "body": "이번 회차에서는 설치만 해요. 3회차 광고 레퍼런스 분석과 4회차 숏드라마 분석에서 써요."
+        }
+      ]
+    },
+    {
       "id": "art-3-skills-1",
       "title": "스킬 3종 설치",
       "template": "screen",
