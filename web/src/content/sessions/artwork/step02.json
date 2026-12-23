@@ -7,18 +7,18 @@
     "업스케일 원리: 계단 현상 · 보간 · 샤프닝 · hires fix",
     "인물 사진 hires fix와 춤 영상 업스케일",
     "Pinterest 레퍼런스 분석과 콘셉트 이미지 3장",
-    "스킬 3종 설치와 쇼츠 주제·샷·대본",
-    "배경음·효과음과 캐릭터 시트·배경·스티커",
+    "스킬 3종 설치와 쇼츠 주제·대본 표(cue.csv)",
+    "배경음 · TTS · 효과음과 캐릭터 시트·배경·스티커",
     "Remotion 조립과 30초 세로 쇼츠"
   ],
-  "practice": "인물 사진 한 장을 hires fix로 키우고 1회차 춤 영상을 RelayVSR 2x로 업스케일합니다. Pinterest 레퍼런스로 콘셉트 이미지 세 장을 만든 뒤 쇼츠 주제를 정하고 샷·대본과 이미지·소리를 준비해 30초 세로 MP4로 렌더링합니다.",
+  "practice": "인물 사진 한 장을 hires fix로 키우고 1회차 춤 영상을 RelayVSR 2x로 업스케일합니다. Pinterest 레퍼런스로 콘셉트 이미지 세 장을 만든 뒤 쇼츠 주제를 정하고 대본 표(cue.csv)에 목소리 · 소리 · 이미지를 채워 30초 세로 MP4로 렌더링합니다.",
   "parts": [
     "art-2-upscale",
     "art-2-ref",
     "art-3-skills",
     "art-3-plan",
     "art-3-music",
-    "art-3-sound",
+    "art-3-tts",
     "art-3-short",
     "art-3-edit"
   ]
