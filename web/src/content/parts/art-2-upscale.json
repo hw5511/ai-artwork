@@ -6,21 +6,31 @@
     {
       "id": "art-2-upscale-jaggies",
       "title": "계단 현상",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s2/upscale-jaggies.png"
+      "template": "compare",
+      "left": {
+        "label": "가까이 (확대)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-jaggies.png"
+        }
+      },
+      "right": {
+        "label": "멀리서 (실제 크기)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-jaggies-far.png"
+        }
       },
       "notes": [
         {
           "n": 1,
           "head": "픽셀 그대로 확대",
-          "body": "가로 16칸 · 세로 12칸 그림을 칸만 크게 늘렸어요. 픽셀 하나가 큰 네모 하나가 돼요."
+          "body": "가로 16칸 · 세로 12칸 그림을 칸만 크게 늘렸어요. 픽셀 하나가 큰 네모 하나가 되고, 비스듬한 경계가 계단처럼 꺾여요."
         },
         {
           "n": 2,
-          "head": "비스듬한 경계",
-          "body": "곧은 대각선이 네모를 따라 계단처럼 꺾여 보여요. 이 꺾임을 계단 현상(jaggies)이라고 해요."
+          "head": "멀리서도 지글지글",
+          "body": "같은 기울기의 경계를 실제 화면 크기의 작은 픽셀로 그렸어요. 칸이 작아도 경계가 톱니처럼 지글거려요. 이 꺾임을 계단 현상(jaggies)이라고 해요."
         }
       ]
     },
@@ -29,34 +39,39 @@
       "title": "계단 가운데 선과 보간",
       "template": "compare",
       "left": {
-        "label": "계단 모서리 가운데",
+        "label": "보간 안 함",
         "screen": {
           "kind": "shot",
-          "src": "/shots/s2/upscale-midline.png"
+          "src": "/shots/s2/upscale-midline-far.png"
         }
       },
       "right": {
-        "label": "보간 결과",
+        "label": "보간",
         "screen": {
           "kind": "shot",
-          "src": "/shots/s2/upscale-smooth.png"
+          "src": "/shots/s2/upscale-smooth-far.png"
         }
       },
       "notes": [
         {
           "n": 1,
-          "head": "가운데를 잇는 선",
-          "body": "계단마다 모서리 가운데에 점을 찍고 이으면 원래의 곧은 선이 나와요."
+          "head": "계단 가운데를 잇는 선",
+          "body": "계단마다 모서리 가운데에 점을 찍고 이으면 원래의 곧은 선이 나와요. 보간을 안 하면 멀리서 봐도 계단이 지글거려요."
         },
         {
           "n": 2,
           "head": "보간 · 안티에일리어싱",
-          "body": "그 선이 지나가는 칸은 선에 걸친 만큼 중간색으로 칠해요. 그 뒤 칸 사이 색을 이어 채우면 경계가 매끈해져요."
+          "body": "그 선이 지나가는 칸을 선에 걸친 만큼 중간색으로 칠해요. 멀리서 보면 매끈한 직선이 돼요."
+        },
+        {
+          "n": 3,
+          "head": "왜 매끈해 보이나",
+          "body": "작은 칸의 중간색을 눈이 양쪽 색과 섞어 봐서, 칸 안 어디쯤에 경계가 있는지로 읽어요."
         },
         {
           "n": "!",
-          "head": "대신 흐려짐",
-          "body": "중간색이 넓게 퍼져 경계가 뿌옇게 보여요. 사진을 그냥 키우면 흐릿해지는 이유예요."
+          "head": "가까이 보면 흐림",
+          "body": "확대하면 중간색이 넓게 퍼져 뿌옇게 보여요. 사진을 그냥 키우면 흐릿해지는 이유예요."
         }
       ]
     },
@@ -233,33 +248,69 @@
       }
     },
     {
-      "id": "art-2-upscale-person-hires",
-      "title": "실습 2 hires fix 업스케일",
+      "id": "art-2-upscale-person-upscaler",
+      "title": "실습 2-1 업스케일러",
       "template": "compare",
       "left": {
         "label": "원본 768×1024",
         "screen": {
           "kind": "shot",
-          "src": "/shots/s2/upscale-person-base.png"
+          "src": "/shots/s2/upscale-crop-original.jpg"
         }
       },
       "right": {
-        "label": "hires fix 1536×2048",
+        "label": "업스케일러 2배",
         "screen": {
           "kind": "shot",
-          "src": "/shots/s2/upscale-person-hiresfix.jpg"
+          "src": "/shots/s2/upscale-crop-upscaler.jpg"
         }
       },
       "notes": [
         {
           "n": 1,
-          "head": "원본",
-          "body": "실습 1에서 만든 person.png예요."
+          "head": "원본 눈가",
+          "body": "실습 1에서 만든 person.png의 눈가를 잘라 화면에 맞게 키웠어요."
         },
         {
           "n": 2,
-          "head": "hires fix 결과",
-          "body": "2배로 키우고 denoise 0.35로 다시 그렸어요. 비교 그림에서 눈가와 볼을 같은 크기로 확대해 봐요."
+          "head": "업스케일 모델",
+          "body": "Upscale Image (using Model) 노드가 학습된 모델로 픽셀을 2배로 늘려요. 경계와 속눈썹은 또렷해져요. 예시는 본부에 있는 2x-AnimeSharpV4 RCAN이에요."
+        },
+        {
+          "n": "!",
+          "head": "새 결은 없음",
+          "body": "원본에 없던 모공이나 주근깨는 생기지 않아요. 사진이 커질 뿐이에요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "desc": "업스케일러로 키우기",
+            "value": "Comfy CLI로 업스케일 모델을 써서 person.png를 2배로 키워 줘. Load Upscale Model과 Upscale Image (using Model) 노드를 쓰고, 모델은 4x-UltraSharpV2 같은 사진용 업스케일 모델로 해 줘(없으면 받아 줘). 4배 모델이면 결과를 절반으로 줄여 2배로 맞추고, person_upscaler.png로 저장해 줘."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-upscale-person-hires",
+      "title": "실습 2-2 hires fix",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/upscale-three-way.jpg"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "같은 눈가 세 장",
+          "body": "원본, 업스케일러, hires fix 결과에서 같은 부분을 같은 크기로 잘라 나란히 붙였어요."
+        },
+        {
+          "n": 2,
+          "head": "업스케일러 vs hires fix",
+          "body": "업스케일러는 픽셀을 늘리며 또렷하게만 해요. hires fix는 denoise 0.35로 다시 그려서 모공, 주근깨, 잔털이 새로 생겨요."
         },
         {
           "n": "!",
@@ -272,8 +323,8 @@
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI로 person.png를 hires fix 방식으로 2배 업스케일해 줘.\n1. lanczos로 2배 키운 그림을 person_lanczos.png로 저장\n2. 키운 그림을 VAE Encode한 뒤 같은 Krea 2 모델과 같은 프롬프트로 KSampler denoise 0.35, 10스텝으로 다시 그리기\n3. 결과를 person_hiresfix.png로 저장\n4. 두 그림에서 같은 눈가 부분을 잘라 나란히 붙인 person_compare.png 만들기",
-            "desc": "hires fix 업스케일"
+            "desc": "hires fix 업스케일",
+            "value": "Comfy CLI로 person.png를 hires fix 방식으로 2배 업스케일해 줘.\n1. lanczos로 2배 키운 그림을 VAE Encode\n2. 같은 Krea 2 모델과 같은 프롬프트로 KSampler denoise 0.35, 10스텝으로 다시 그리기\n3. 결과를 person_hiresfix.png로 저장\n4. person.png · person_upscaler.png · person_hiresfix.png에서 같은 눈가 부분을 같은 크기로 잘라 나란히 붙인 person_compare.png 만들기"
           }
         ]
       }
