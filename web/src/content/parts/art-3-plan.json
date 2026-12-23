@@ -106,11 +106,72 @@
     {
       "id": "art-3-plan-2",
       "title": "대본을 표로",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s3/cue-043-table.png"
-      },
+      "template": "table",
+      "verbatim": true,
+      "columns": [
+        "줄 · 대사",
+        "화면 글자",
+        "예상 길이(초)",
+        "필요한 이미지"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1  마음까지 흐린 날엔, 따뜻한 한 모금.",
+            "따뜻한 한 모금",
+            "3",
+            "cat_01 · bg_01"
+          ]
+        },
+        {
+          "cells": [
+            "2  창밖처럼, 내 마음도 흐리네.",
+            "마음도 흐린 날",
+            "4",
+            "cat_02 · bg_02"
+          ]
+        },
+        {
+          "cells": [
+            "3  괜찮은 척하느라, 조금 지쳤나 봐.",
+            "조금 지쳤나 봐",
+            "4",
+            "cat_03 · bg_03"
+          ]
+        },
+        {
+          "cells": [
+            "4  두 손에 닿는 온기가 포근하다.",
+            "두 손 가득 온기",
+            "4",
+            "cat_04 · bg_04"
+          ]
+        },
+        {
+          "cells": [
+            "5  한 모금 마시니, 마음도 조금 풀린다.",
+            "마음이 사르르",
+            "5",
+            "cat_05 · bg_05"
+          ]
+        },
+        {
+          "cells": [
+            "6  창밖엔 아직 눈이 오지만, 여기는 참 따뜻해.",
+            "여기는 참 따뜻해",
+            "5",
+            "cat_06 · bg_06"
+          ]
+        },
+        {
+          "cells": [
+            "7  오늘은 이 온기 속에서, 조금만 쉬어 가자.",
+            "조금만 쉬어 가자",
+            "5",
+            "cat_07 · bg_07"
+          ]
+        }
+      ],
       "notes": [
         {
           "n": 1,
@@ -223,11 +284,56 @@
     {
       "id": "art-3-plan-voice",
       "title": "보이스 고르기",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s3/cue-044-voice.png"
-      },
+      "template": "table",
+      "verbatim": true,
+      "columns": [
+        "줄 · 대사",
+        "보이스"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1  마음까지 흐린 날엔, 따뜻한 한 모금.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "2  창밖처럼, 내 마음도 흐리네.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "3  괜찮은 척하느라, 조금 지쳤나 봐.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "4  두 손에 닿는 온기가 포근하다.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "5  한 모금 마시니, 마음도 조금 풀린다.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "6  창밖엔 아직 눈이 오지만, 여기는 참 따뜻해.",
+            "Brian (male, american)"
+          ]
+        },
+        {
+          "cells": [
+            "7  오늘은 이 온기 속에서, 조금만 쉬어 가자.",
+            "Brian (male, american)"
+          ]
+        }
+      ],
       "notes": [
         {
           "n": 1,
