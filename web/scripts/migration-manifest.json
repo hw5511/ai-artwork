@@ -371,20 +371,21 @@
   "hrefs": []
  },
  {
-  "source": "session2/s2v3-rehearsal-20261223",
+  "source": "session2/cue-rehearsal-20261223",
   "part": "art-3-short",
   "copyHashes": [
-   "11f59639e1fbb0726ccddcec341cda1758e8f14b638c18107057bcc7ae55f8a0",
-   "d05920dc666696bfdd23c17d6f9d02f5e1835d61c0ba748f7d60a51106f1d2cf",
-   "ef3fea9d1df7dcd863d7ed5db0a818f8e068e74c82654769c33d1aa8b09d85b7"
+   "57d1f241478e68ec8c0f4b9253a1086d46034cead29625e33d76f8caae8184f8",
+   "ecfbe9da826c546d76c9c652b9689729bbd5af3dcbfc51525753567b6548880b",
+   "38f0a6050655223c1880c5a1216b9576d9609157fa96dd8e16d14eb51c0edfe4",
+   "38003b5b4f3c5fe137225665bfcdfd283afd4fb87caa323cf4f60fac1279ecfa"
   ],
   "hrefs": []
  },
  {
-  "source": "session2/s2v3-rehearsal-20261223",
+  "source": "session2/cue-rehearsal-20261223",
   "part": "art-3-edit",
   "copyHashes": [
-   "132ba4906dc7b8198683fdc412cfdc35c9eb84a67877335baeb57ea82ab3b30c"
+   "a67febddaf9036185493379d40633d07ac0447bf8ddceb7f3342d68e3699a2b2"
   ],
   "hrefs": []
  },
