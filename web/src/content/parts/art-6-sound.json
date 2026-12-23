@@ -37,7 +37,7 @@
         {
           "cells": [
             "배경음",
-            "로컬 음악 모델",
+            "Comfy Cloud 음악 모델",
             "낮은 배경 레벨"
           ]
         }
@@ -71,7 +71,7 @@
     },
     {
       "id": "art-6-sound-3",
-      "title": "로컬 배경음",
+      "title": "Comfy Cloud 배경음",
       "notes": [
         {
           "n": 1,
@@ -90,7 +90,7 @@
           {
             "kind": "copy",
             "desc": "Codex 프롬프트",
-            "value": "Comfy CLI로 이 환경에서 쓸 수 있는 로컬 음악 모델을 확인하고, 내 장면의 길이와 분위기에 맞는 가사 없는 배경음을 만들어 bgm.wav에 저장해 주세요. 유료 모델로 바꾸지 말고 모델 이름과 어울리는 구간을 sound-plan.md에 적어 주세요."
+            "value": "Comfy CLI 스킬로 Comfy Cloud 에서 ACE-Step 또는 MiniMax Music 3 음악 모델을 써 주세요. 내 장면의 길이와 분위기에 맞는 가사 없는 배경음을 만들어 bgm.wav에 저장하고, 모델 이름과 어울리는 구간을 sound-plan.md에 적어 주세요. Comfy Cloud 에서 안 되면 결과를 지어내지 말고 실제 상태를 알려 주세요."
           }
         ]
       }

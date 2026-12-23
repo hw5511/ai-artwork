@@ -1,6 +1,6 @@
 {
   "id": "art-7-rough",
-  "title": "로컬 연습본",
+  "title": "Comfy Cloud 연습본",
   "summary": "40분 · 강사 시연 후 개인 작업",
   "slides": [
     {
@@ -43,7 +43,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "cut-list.md를 읽고 영상이 필요한 컷만 골라 주세요. 시작 그림을 움직이는 컷은 로컬 LTX I2V, 인물·장소 참조를 넣는 컷은 로컬 MiniMax R2V로 표시해 주세요. 나머지는 정지 컷으로 두고 검토할 표를 보여 주세요."
+            "value": "cut-list.md를 읽고 영상이 필요한 컷만 골라 주세요. 시작 그림을 움직이는 컷은 Comfy Cloud 의 LTX I2V, 인물·장소 참조를 넣는 컷은 Comfy Cloud 의 MiniMax R2V로 표시해 주세요. 나머지는 정지 컷으로 두고 검토할 표를 보여 주세요."
           }
         ]
       }
@@ -68,7 +68,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "내가 승인한 로컬 영상 컷을 길이가 짧은 순서로 Comfy CLI 대기열에 넣어 주세요. LTX I2V는 해당 컷의 시작 그림, MiniMax R2V는 확정된 인물·장소 참조를 사용하세요. 컷 번호와 작업 ID를 queue.md에 남겨 주세요. 크레딧이 들면 예상량을 보여 주고 승인 전에는 제출하지 마세요."
+            "value": "내가 승인한 영상 컷을 길이가 짧은 순서로 Comfy CLI 스킬로 Comfy Cloud 대기열에 넣어 주세요. LTX I2V는 해당 컷의 시작 그림, MiniMax R2V는 확정된 인물·장소 참조를 사용하세요. 컷 번호와 작업 ID를 queue.md에 남겨 주세요. 크레딧이 들면 예상량을 보여 주고 승인 전에는 제출하지 마세요. Comfy Cloud 에서 안 되면 결과를 지어내지 말고 실제 상태를 알려 주세요."
           }
         ]
       }
