@@ -1,65 +1,286 @@
 {
   "id": "art-2-upscale",
-  "title": "이미지와 영상 업스케일",
-  "summary": "고른 720p 영상과 이미지만 로컬 SeedVR2 · RelayVSR 또는 유료 Nano Banana 3 로 선명하게 키웁니다.",
+  "title": "업스케일 원리와 실습",
+  "summary": "계단 현상, 보간, 샤프닝, hires fix 순서로 업스케일 원리를 보고, 인물 사진과 1회차 춤 영상을 직접 키웁니다.",
   "slides": [
     {
-      "id": "art-2-upscale-1",
-      "title": "업스케일 모델 선택",
+      "id": "art-2-upscale-jaggies",
+      "title": "계단 현상",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/upscale-jaggies.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "픽셀 그대로 확대",
+          "body": "가로 16칸 · 세로 12칸 그림을 칸만 크게 늘렸어요. 픽셀 하나가 큰 네모 하나가 돼요."
+        },
+        {
+          "n": 2,
+          "head": "비스듬한 경계",
+          "body": "곧은 대각선이 네모를 따라 계단처럼 꺾여 보여요. 이 꺾임을 계단 현상(jaggies)이라고 해요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-upscale-midline",
+      "title": "계단 가운데 선과 보간",
+      "template": "compare",
+      "left": {
+        "label": "계단 모서리 가운데",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-midline.png"
+        }
+      },
+      "right": {
+        "label": "보간 결과",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-smooth.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "가운데를 잇는 선",
+          "body": "계단마다 모서리 가운데에 점을 찍고 이으면 원래의 곧은 선이 나와요."
+        },
+        {
+          "n": 2,
+          "head": "보간 · 안티에일리어싱",
+          "body": "그 선이 지나가는 칸은 선에 걸친 만큼 중간색으로 칠해요. 그 뒤 칸 사이 색을 이어 채우면 경계가 매끈해져요."
+        },
+        {
+          "n": "!",
+          "head": "대신 흐려짐",
+          "body": "중간색이 넓게 퍼져 경계가 뿌옇게 보여요. 사진을 그냥 키우면 흐릿해지는 이유예요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-upscale-sharpen",
+      "title": "샤프닝",
+      "template": "compare",
+      "left": {
+        "label": "2배 확대 (lanczos)",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-crop-lanczos.png"
+        }
+      },
+      "right": {
+        "label": "확대 + 샤프닝",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-crop-sharpen.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "확대만 한 얼굴",
+          "body": "아래 실습에서 만든 인물 사진을 2배로 키운 뒤 눈가를 같은 크기로 잘랐어요. 경계가 뿌옇게 번져 있어요."
+        },
+        {
+          "n": 2,
+          "head": "경계 대비 키우기",
+          "body": "샤프닝은 밝은 쪽은 더 밝게, 어두운 쪽은 더 어둡게 경계의 명암 차이를 키워요. 그래서 또렷해 보여요."
+        },
+        {
+          "n": "!",
+          "head": "없던 디테일은 그대로",
+          "body": "모공, 잔머리, 속눈썹처럼 원본에 없던 결은 생기지 않아요. 세게 걸면 경계에 흰 테두리만 생겨요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-upscale-hiresfix",
+      "title": "hires fix",
+      "template": "compare",
+      "left": {
+        "label": "확대 + 샤프닝",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-crop-sharpen.png"
+        }
+      },
+      "right": {
+        "label": "hires fix",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-crop-hiresfix.png"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "같은 위치 비교",
+          "body": "왼쪽은 샤프닝까지 한 결과, 오른쪽은 같은 사진을 hires fix로 키운 결과예요. 같은 눈가를 같은 크기로 잘랐어요."
+        },
+        {
+          "n": 2,
+          "head": "다시 그려 채운 결",
+          "body": "키운 그림을 같은 모델이 한 번 더 살짝 그리면서 피부 결, 속눈썹, 잔머리를 새로 채워요."
+        },
+        {
+          "n": "!",
+          "head": "새로 그린 디테일",
+          "body": "채운 결은 원본에 있던 정보가 아니라 모델이 그린 것이에요. 얼굴 생김새가 바뀌지 않았는지 꼭 확인하세요."
+        }
+      ]
+    },
+    {
+      "id": "art-2-upscale-steps",
+      "title": "hires fix 순서",
       "template": "table",
       "columns": [
-        "대상",
-        "로컬 모델",
-        "용량",
-        "유료 모델"
+        "단계",
+        "노드",
+        "설정"
       ],
       "rows": [
         {
           "cells": [
-            "이미지",
-            "SeedVR2 3B · 7B",
-            "4.0GB · 8.8GB",
-            "Nano Banana 3"
+            "1 작게 생성",
+            "KSampler",
+            "768×1024 · 10스텝"
           ]
         },
         {
           "cells": [
-            "영상",
-            "SeedVR2 3B",
-            "4.0GB",
-            "로컬 우선"
+            "2 크게 늘리기",
+            "Upscale Image By",
+            "lanczos · 2배"
           ]
         },
         {
           "cells": [
-            "영상",
-            "RelayVSR 2x · 4x",
-            "5.2GB",
-            "로컬 우선"
+            "3 잠재 공간으로",
+            "VAE Encode",
+            "1536×2048"
           ]
+        },
+        {
+          "cells": [
+            "4 살짝 다시 그리기",
+            "KSampler",
+            "같은 모델 · 같은 프롬프트 · denoise 0.35"
+          ],
+          "highlight": true
         }
       ],
       "notes": [
         {
           "n": 1,
-          "head": "이미지 업스케일",
-          "body": "일반 연습과 대량 작업은 로컬 SeedVR2 3B(4.0GB) 나 7B(8.8GB) 를 씁니다. 포트폴리오용 핵심 컷만 유료 Nano Banana 3 를 선택하세요."
+          "head": "denoise 값",
+          "body": "0.3~0.5 사이에서 골라요. 낮으면 확대본과 거의 같고, 높으면 얼굴과 구도까지 달라져요."
         },
         {
           "n": 2,
-          "head": "영상 업스케일",
-          "body": "영상은 로컬 SeedVR2 3B(4.0GB)나 RelayVSR 2x · 4x(5.2GB)로 키워요."
+          "head": "로컬 ComfyUI",
+          "body": "Krea 2 템플릿을 열고 VAE Decode 뒤에 위 2~4단계 노드를 이어 붙여요. 위 자료의 워크플로 파일을 열면 같은 그래프가 나와요."
+        },
+        {
+          "n": 3,
+          "head": "Codex로 만들기",
+          "body": "다음 실습 프롬프트처럼 순서와 값을 적어 주면 Codex가 Comfy CLI 그래프를 만들어 실행해요."
+        }
+      ],
+      "action": {
+        "label": "자료",
+        "items": [
+          {
+            "kind": "download",
+            "href": "/downloads/session2/hiresfix-krea2.json",
+            "text": "hires fix 워크플로 (Krea 2)",
+            "desc": "로컬 ComfyUI에서 열기"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-upscale-person",
+      "title": "실습 1 인물 사진 생성",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s2/upscale-person-base.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "얼굴이 크게 보이는 사진",
+          "body": "피부와 머리카락이 화면을 많이 차지해야 업스케일 전후 차이가 잘 보여요."
+        },
+        {
+          "n": 2,
+          "head": "일부러 작게",
+          "body": "768×1024로 작게 만들어요. 크게 그리면 시간이 오래 걸리고 얼굴이 두 개로 나오기도 해요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI로 Krea 2를 써서 얼굴과 피부가 크게 보이는 인물 사진 한 장을 768x1024로 만들어 줘. 창가 옆 자연광, 모공과 잔머리가 보이는 사실적인 피부로 해 줘. 결과를 person.png로 저장해 줘.",
+            "desc": "인물 사진 생성"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-2-upscale-person-hires",
+      "title": "실습 2 hires fix 업스케일",
+      "template": "compare",
+      "left": {
+        "label": "원본 768×1024",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-person-base.png"
+        }
+      },
+      "right": {
+        "label": "hires fix 1536×2048",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s2/upscale-person-hiresfix.jpg"
+        }
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "원본",
+          "body": "실습 1에서 만든 person.png예요."
+        },
+        {
+          "n": 2,
+          "head": "hires fix 결과",
+          "body": "2배로 키우고 denoise 0.35로 다시 그렸어요. 비교 그림에서 눈가와 볼을 같은 크기로 확대해 봐요."
         },
         {
           "n": "!",
-          "head": "업스케일 시점",
-          "body": "모든 후보를 키우지 말고, 720p 에서 마음에 드는 컷을 확정한 뒤 마지막 단계에만 업스케일하세요."
+          "head": "얼굴이 바뀌면",
+          "body": "denoise를 0.3으로 낮춰 다시 시켜요. 결이 부족하면 0.45까지 올려요."
         }
-      ]
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "Comfy CLI로 person.png를 hires fix 방식으로 2배 업스케일해 줘.\n1. lanczos로 2배 키운 그림을 person_lanczos.png로 저장\n2. 키운 그림을 VAE Encode한 뒤 같은 Krea 2 모델과 같은 프롬프트로 KSampler denoise 0.35, 10스텝으로 다시 그리기\n3. 결과를 person_hiresfix.png로 저장\n4. 두 그림에서 같은 눈가 부분을 잘라 나란히 붙인 person_compare.png 만들기",
+            "desc": "hires fix 업스케일"
+          }
+        ]
+      }
     },
     {
-      "id": "art-2-upscale-2",
-      "title": "로컬 업스케일 템플릿",
+      "id": "art-2-upscale-models",
+      "title": "영상 업스케일 모델",
       "template": "compare",
       "left": {
         "label": "SeedVR2 (4.0GB · 8.8GB)",
@@ -79,33 +300,55 @@
         {
           "n": 1,
           "head": "SeedVR2 템플릿",
-          "body": "이미지용 3B와 7B, 영상용 3B 중에서 대상에 맞게 골라요."
+          "body": "영상용 3B(4.0GB)가 있어요. 이미지용 3B · 7B는 hires fix 대신 쓸 수 있는 다른 길이에요."
         },
         {
           "n": 2,
           "head": "RelayVSR 템플릿",
-          "body": "영상용 로컬 템플릿이에요. 2x나 4x를 고를 수 있어요."
+          "body": "영상용 로컬 템플릿이에요. 2x나 4x를 고를 수 있어요. 오늘 실습은 2x로 해요."
+        },
+        {
+          "n": "!",
+          "head": "영상은 다시 그리지 않음",
+          "body": "영상에 hires fix를 쓰면 프레임마다 결이 달라 깜빡여요. 영상은 앞뒤 프레임을 같이 보는 전용 모델로 키워요."
         }
       ]
     },
     {
-      "id": "art-2-upscale-3",
-      "title": "업스케일 실행 요청",
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s2/codex-upscale.png"
+      "id": "art-2-upscale-dance",
+      "title": "실습 3 춤 영상 업스케일",
+      "template": "compare",
+      "left": {
+        "label": "원본 704×1280 위쪽",
+        "screen": {
+          "kind": "video",
+          "src": "/shots/s2/upscale-dance-before.mp4",
+          "loop": true
+        }
+      },
+      "right": {
+        "label": "RelayVSR 2x 1408×2560 위쪽",
+        "screen": {
+          "kind": "video",
+          "src": "/shots/s2/upscale-dance-after.mp4",
+          "loop": true
+        }
       },
       "notes": [
         {
           "n": 1,
-          "head": "업스케일 전후 비교",
-          "body": "원본과 결과의 옷감이나 머리카락을 같은 확대율로 비교하세요."
+          "head": "1회차 결과",
+          "body": "1회차 방식(LTX 2.5 I2V)으로 만든 8초 춤 영상이에요. 차이가 보이게 두 영상의 위쪽 같은 부분을 같은 크기로 잘랐어요."
         },
         {
           "n": 2,
-          "head": "유료 이미지 선택지",
-          "body": "이미지에 유료 모델을 쓸 때는 Nano Banana 3를 지정하세요."
+          "head": "RelayVSR 2x 결과",
+          "body": "가로세로를 2배로 키웠어요. 머리카락, 수염, 티셔츠 주름을 비교하세요."
+        },
+        {
+          "n": "!",
+          "head": "업스케일 시점",
+          "body": "모든 후보를 키우지 말고, 720p에서 마음에 드는 컷을 확정한 뒤 마지막 단계에만 업스케일하세요."
         }
       ],
       "action": {
@@ -113,8 +356,8 @@
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI로 로컬 SeedVR2 7B로 concept-01.png를 업스케일하고, 로컬 RelayVSR 2x로 1회차에 만든 춤추는 영상을 업스케일해 줘. 원본은 그대로 두고 결과를 concept-01_upscaled.png와 dance_upscaled.mp4로 저장해 줘.",
-            "desc": "업스케일 실행 요청"
+            "value": "Comfy CLI로 로컬 RelayVSR 2x로 1회차에 만든 춤추는 영상을 업스케일해 줘. 원본은 그대로 두고 결과를 dance_upscaled.mp4로 저장해 줘.",
+            "desc": "춤 영상 업스케일"
           }
         ]
       }

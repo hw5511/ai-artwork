@@ -56,10 +56,12 @@
   "hrefs": []
  },
  {
-  "source": "session2/s2v3-rehearsal-20261223",
+  "source": "session2/upscale-hiresfix-20261223 (CEO 12-23 10:01; hub run of the same Krea 2 hires fix and RelayVSR 2x graphs)",
   "part": "art-2-upscale",
   "copyHashes": [
-   "cdbbd7d2085c3349bbd98efca19e12e3650859c34954c9279acb52b868ffacf7"
+   "5d76208fc8e1fb4fdad50806116aaa539f5037f789ee26d98da832549134c1df",
+   "186aaa2e305d05925f688cec8b46f19505325719f6d7487c648a22f178af514a",
+   "97a8fbfdf16139d60d3a401bdafdc8b75b4801095b6b5f8f823f25f7576a3a45"
   ],
   "hrefs": []
  },
