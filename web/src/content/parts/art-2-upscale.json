@@ -580,7 +580,7 @@
         "items": [
           {
             "kind": "copy",
-            "value": "Comfy CLI로 로컬 RelayVSR 2x로 1회차에 만든 춤추는 영상을 업스케일해 줘. 원본은 그대로 두고 결과를 dance_upscaled.mp4로 저장해 줘.",
+            "value": "Comfy CLI로 Comfy Cloud에서 RelayVSR 2x로 1회차에 만든 춤추는 영상을 업스케일해 줘. 원본은 그대로 두고 결과를 dance_upscaled.mp4로 저장해 줘.",
             "desc": "춤 영상 업스케일"
           }
         ]
