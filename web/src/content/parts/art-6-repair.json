@@ -86,7 +86,7 @@
           {
             "kind": "copy",
             "desc": "Codex 프롬프트",
-            "value": "repair-plan.md에서 제가 승인한 컷 하나만 MiniMax R2V로 다시 만들어 주세요. 앞에서 사용한 같은 인물·장소·소품 레퍼런스와 대사, 시선 방향 및 동작을 쓰고 길이를 기존 교체 구간에 맞추세요. 컷을 나누지 말고 싱글샷으로 생성해 repair-shot.mp4에 저장하세요."
+            "value": "repair-plan.md에서 제가 승인한 컷 하나만 Comfy CLI 스킬로 Comfy Cloud 의 MiniMax R2V로 다시 만들어 주세요. 앞에서 사용한 같은 인물·장소·소품 레퍼런스와 대사, 시선 방향 및 동작을 쓰고 길이를 기존 교체 구간에 맞추세요. 컷을 나누지 말고 싱글샷으로 생성해 repair-shot.mp4에 저장하세요. Comfy Cloud 에서 안 되면 결과를 지어내지 말고 실제 상태를 알려 주세요."
           }
         ]
       }
