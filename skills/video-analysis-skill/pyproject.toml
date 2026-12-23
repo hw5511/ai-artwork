@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-analysis-skill"
+version = "1.0.0"
+description = "Prepare shot, frame, transcript and audio evidence for video analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["yt-dlp>=2025.1.1", "faster-whisper>=1.1", "Pillow>=10"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+vas = "vas:main"
+
+[tool.setuptools]
+package-dir = {"" = "scripts"}
+py-modules = ["vas", "vas_media", "vas_audio"]
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]
