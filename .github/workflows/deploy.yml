@@ -28,6 +28,12 @@ jobs:
           cache-dependency-path: web/package-lock.json
       - name: Content gate
         run: node web/scripts/check-content.mjs
+      # Every http(s) address in the lesson content must open with no login (HQ-430). A failure stops the build,
+      # and the deploy job needs the build job, so nothing is published. Allowed exceptions: web/scripts/link-allowlist.json.
+      - name: Link gate self test
+        run: node --test web/scripts/check-links.test.mjs
+      - name: Link gate (addresses open without login)
+        run: node web/scripts/check-links.mjs
       - name: Install and build viewer
         working-directory: web
         run: |

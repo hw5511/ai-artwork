@@ -58,6 +58,22 @@ npm run preview -- --host 127.0.0.1 --port 4174
 콘텐츠 검사 0 errors와 빌드 성공이 필수다. 미리보기는 `http://127.0.0.1:4174/ai-artwork/`.
 개발은 `web/`에서 `npm run dev`; 같은 base와 포트를 쓴다. 검사 별칭은 `npm run check`.
 
+**주소 검사(HQ-430, 12-24)**: 수강생에게 보이는 글(`web/src/content/` 의 슬라이드 · 설명 · 복사 프롬프트 · 링크)에 든 모든 http(s) 주소가
+로그인 없이(쿠키 · 토큰 없이) 열려야 한다. 비공개 저장소 · 삭제된 저장소 · 로그인 화면으로 가는 주소를 수업에 넣어 수강생 앞에서 404 가 난 사고(12-23)를 막는다.
+
+```sh
+node web/scripts/check-links.mjs          # 전체 검사. 한 주소에 1번 요청, 초당 2번 이하. 2xx 가 아니면 파일 · 줄 · 주소 · 상태 코드를 찍고 실패(exit 1)
+node web/scripts/check-links.mjs --list   # 요청 없이 주소와 위치만 보기
+node --test web/scripts/check-links.test.mjs   # 검사 도구 자체 시험(로컬 서버, 인터넷 안 씀)
+```
+
+- 배포 워크플로의 「Link gate」 단계가 콘텐츠 검사 바로 뒤에서 돈다. 실패하면 빌드가 멈추고, 배포 작업은 빌드를 기다리므로 게시되지 않는다.
+- 새 주소를 넣거나 공개 설정을 바꾼 날은 올리기 전에 로컬에서 한 번 돌린다. 공개 전환이 필요한 저장소는 **수강생이 써야 하는 것이면 먼저 공개한다**(결재 대상 아님).
+- 스크립트에는 봇 방어벽(403 · 로그인 없는 307 등)으로 답하지만 사람이 브라우저로 열어 보고 열리는 것을 확인한 주소만 `web/scripts/link-allowlist.json` 에
+  `{ "url", "reason", "checked" }` 로 적는다(`reason` · `checked` 가 없으면 검사가 거절). 허용돼도 매번 요청하고 결과에 `allow` 로 찍힌다.
+- CI 에서만 403 이면 본부 PC 로 다시 재고, 200 이면 이 사유(해외 데이터센터 요청만 막힘, 수강생은 한국에서 접속)로 허용 목록에 넣는다.
+- `localhost` · `127.0.0.1` · `example.com` 같은 주소와 `_archive` 폴더는 검사하지 않는다.
+
 변경한 슬라이드를 1920×1080과 390px 폭에서 확인한다. PC의 브라우저 검수 도구는
 `python -X utf8 C:/wi/yuki/.claude/skills/playwright-tool/cli/playwright_tool.py test ... --member codex`.
 이미지·글꼴·겹침·스크롤·복사 원문·다운로드·해시·화살표·준비 중 표시를 확인한다.
