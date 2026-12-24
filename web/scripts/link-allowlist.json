@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "url": "https://www.behance.net/search/projects?search=director%27s%20treatment",
+    "reason": "봇 방어벽 — 서버 요청은 403/307, 로그인 없는 실제 브라우저로는 정상 열림",
+    "checked": "2026-12-24 유키"
+  },
+  {
+    "url": "https://thecollectivepitch.com/",
+    "reason": "봇 방어벽 — 서버 요청은 403/307, 로그인 없는 실제 브라우저로는 정상 열림",
+    "checked": "2026-12-24 유키"
+  }
+]
