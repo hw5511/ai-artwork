@@ -8,5 +8,10 @@
     "url": "https://thecollectivepitch.com/",
     "reason": "봇 방어벽 — 서버 요청은 403/307, 로그인 없는 실제 브라우저로는 정상 열림",
     "checked": "2026-12-24 유키"
+  },
+  {
+    "url": "https://vigshot.com/ko/contests/2026-short-drama-festival",
+    "reason": "해외 데이터센터(GitHub 러너) 요청만 403 — 한국 본부 PC 요청은 200, 수강생은 한국에서 접속",
+    "checked": "2026-12-24 유키"
   }
 ]
