@@ -9,6 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "check": "node scripts/check-content.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test:links": "node --test scripts/check-links.test.mjs",
     "prebuild": "node scripts/prepare-assets.mjs",
     "predev": "node scripts/prepare-assets.mjs"
   },
