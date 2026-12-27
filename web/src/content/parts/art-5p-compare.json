@@ -1,0 +1,68 @@
+{
+  "id": "art-5p-compare",
+  "title": "유료 모델 비교",
+  "summary": "10분 · 선택 시연",
+  "slides": [
+    {
+      "id": "art-5p-compare-1",
+      "title": "프리비즈 입력 비교",
+      "template": "table",
+      "columns": [
+        "모델",
+        "프리비즈 입력",
+        "15초 크레딧"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "MiniMax H3 R2V",
+            "참조 영상 Video 1",
+            "약 407"
+          ]
+        },
+        {
+          "cells": [
+            "MiniMax H3 Max R2V",
+            "참조 파일 합계 12개",
+            "약 362"
+          ]
+        },
+        {
+          "cells": [
+            "Kling 4.0 R2V",
+            "참조 영상 @Video1",
+            "1,064"
+          ]
+        },
+        {
+          "cells": [
+            "Seedance 2.5 Blockout",
+            "video_1 블록아웃",
+            "토큰 요율"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번 비교",
+          "body": "같은 입력으로 Seedance 2.5 Blockout to Video 또는 Kling 4.0 Reference to Video를 한 번만 돌려 비교해요."
+        },
+        {
+          "n": 2,
+          "head": "확인 못 한 값",
+          "body": "Seedance의 초당 크레딧은 토큰 공식을 몰라 계산하지 못했어요. Kling 4.0 R2V의 멀티샷 지원도 문서로 확인하지 못했어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "두 영상에서 카메라 경로와 인물 정체성이 프리비즈와 얼마나 맞는지 표로 비교해 주세요. 열은 영상, 카메라 경로 일치, 접촉 시각 일치, 인물 정체성, 손과 옷 깨짐이에요. 확신이 없는 칸은 사람 확인 필요라고 적어 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}
