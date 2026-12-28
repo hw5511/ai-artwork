@@ -254,6 +254,48 @@
       }
     },
     {
+      "id": "art-4-reference-font",
+      "title": "폰트 스킬 설치",
+      "notes": [
+        {
+          "n": 1,
+          "head": "먼저 설치",
+          "body": "Codex 앱 입력창에 붙여 넣어요. 앞으로 만드는 HTML 화면과 슬라이드의 폰트를 이 스킬로 고릅니다."
+        },
+        {
+          "n": 2,
+          "head": "저장소",
+          "body": "스킬은 GitHub 저장소에서 받아요. 주소는 오른쪽 링크로 열 수 있습니다."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "https://github.com/hw5511/korean-font-skill 을 Codex 스킬로 설치해 주세요. 앞으로 만드는 HTML 화면과 슬라이드의 폰트는 이 스킬로 고릅니다."
+          },
+          {
+            "kind": "link",
+            "href": "https://github.com/hw5511/korean-font-skill",
+            "text": "폰트 스킬 저장소"
+          }
+        ]
+      }
+    },
+    {
       "id": "art-4-reference-5",
       "title": "영상 다운로드",
       "notes": [
