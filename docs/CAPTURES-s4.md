@@ -7,7 +7,6 @@
 web/public/shots/s4/part1-result.png | 리허설로 만든 30초 무드 필름과 콘티 뷰어 결과 화면 (리허설 결과로 교체) | art-4-reference-1
 web/public/shots/s4/analysis-result.png | 스초생 분석 HTML 결과 화면과 Codex 진행 화면 세 장(수상작 찾기, 프레임 확인, 완료)을 이은 이미지 | art-4-reference-11
 web/public/shots/s4/storyboard-sheet-and-crops.png | 강사 시트 원본 한 장과 실제 분리한 컷 PNG, 컷 번호가 대응하게 | art-4-storyboard-2
-web/public/shots/s4/part3-sheets.png | 리허설로 만든 sheets/index.html 의 인물 · 제품 · 소품 · 장소 시트와 키샷 (리허설 후 교체) | art-4-treatment-7
 web/public/shots/s4/confirm-document.png | 실제 시연 confirm.md의 컷 이미지, 시각, 연출 지시, OK·수정 칸 | art-4-storyboard-3
 web/public/shots/s4/product-sheet.png | 실제 시연 제품의 정면·옆면·주요 디테일이 들어간 제품 시트 | art-4-product-1
 web/public/shots/s4/start-frames.png | 컷 번호 순으로 배열한 실제 시작 이미지와 제품 시트 대조 | art-4-product-2

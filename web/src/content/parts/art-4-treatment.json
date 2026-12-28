@@ -317,25 +317,37 @@
       "title": "시트 · 키샷 결과 3-B",
       "notes": [
         {
-          "n": "!",
-          "head": "리허설 후 채움",
-          "body": "샘플 화면입니다. 리허설이 끝나면 sheets/index.html 결과 화면으로 교체합니다."
-        },
-        {
           "n": 1,
-          "head": "시트와 키샷",
-          "body": "인물 · 제품 · 소품 · 장소 시트가 키샷과 나란히 놓여요."
+          "head": "시트 4종",
+          "body": "인물, 제품, 소품, 장소 시트를 Codex 자체 이미지 도구로 만들었어요. 칸마다 이름표가 붙습니다."
         },
         {
           "n": 2,
-          "head": "키샷 2장 · 무드보드 4장",
-          "body": "look/keyvisual/ 과 look/moodboard/ 에 16:9로 저장됩니다."
+          "head": "키샷",
+          "body": "숏 1 인물 키샷과 숏 22 제품 키샷을 Seedream으로 만들었어요. 룩 문장을 프롬프트에 넣습니다."
+        },
+        {
+          "n": 3,
+          "head": "뒤 단계 참조",
+          "body": "이미지나 영상을 만들 때는 요소마다 키샷과 시트를 함께 넣어요."
         }
       ],
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/shots/s4/part3-sheets.png"
+        "src": "/shots/s4/part3-sheets.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 2,
+            "y": 3
+          },
+          {
+            "n": 2,
+            "x": 68,
+            "y": 3
+          }
+        ]
       }
     }
   ]
