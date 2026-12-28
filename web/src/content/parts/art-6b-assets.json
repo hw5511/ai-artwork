@@ -1,0 +1,98 @@
+{
+  "id": "art-6b-assets",
+  "title": "자산 · 재질 · 조명",
+  "summary": "무료 자산을 가져와 장면을 만들고 룩 문장대로 재질과 조명 맞추기",
+  "slides": [
+    {
+      "id": "art-6b-assets-1",
+      "title": "자산 후보",
+      "template": "table",
+      "columns": [
+        "자산",
+        "담긴 것",
+        "블렌더에서"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "NVIDIA Omniverse USD 무료 팩",
+            "USD 장면 · 소품 묶음",
+            "MDL 재질 호환 확인 중"
+          ]
+        },
+        {
+          "cells": [
+            "Blender 기본 도형",
+            "상자 · 원기둥 · 평면",
+            "바로 사용"
+          ]
+        },
+        {
+          "cells": [
+            "내 시트 이미지",
+            "색 · 모양 기준",
+            "참조로만 사용"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "n": 1,
+          "head": "Omniverse 팩",
+          "body": "NVIDIA가 공개한 USD 샘플 묶음이에요. 소개 자료로만 보고, 재질이 블렌더에서 그대로 보이는지는 확인 중입니다."
+        },
+        {
+          "n": 2,
+          "head": "기본 도형",
+          "body": "세트와 소품은 기본 도형으로 먼저 잡고, 필요한 것만 자산으로 바꿔요."
+        }
+      ],
+      "action": {
+        "label": "자료",
+        "items": [
+          {
+            "kind": "link",
+            "href": "https://docs.omniverse.nvidia.com/usd/latest/usd_content_samples/downloadable_packs.html",
+            "text": "Omniverse USD 무료 팩",
+            "desc": "확인 중"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6b-assets-2",
+      "title": "장면 · 재질 · 조명 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s6b/scene-build.png"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "장면",
+          "body": "shotlist.md에 나오는 장소와 소품을 한 번 만들어 모든 샷에서 다시 써요."
+        },
+        {
+          "n": 2,
+          "head": "재질 · 조명",
+          "body": "look.md의 룩 문장에 맞춰 색, 거칠기, 키 라이트 방향을 정해요."
+        },
+        {
+          "n": 3,
+          "head": "확인 화면",
+          "body": "정면 · 위 · 카메라 시점 세 장으로 장면을 보여 줍니다."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "shotlist.md에 나오는 장소와 소품으로 Blender 장면을 만들어 주세요. 세트는 한 번 만들어 모든 샷에서 다시 쓰고, 소품은 기본 도형으로 먼저 잡아 주세요. 재질과 조명은 look.md의 룩 문장에 맞춰 색, 거칠기, 키 라이트 방향을 정해 주세요. 끝나면 정면, 위, 카메라 시점 세 장을 렌더해서 보여 주세요."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "art-6b-render",
+  "title": "렌더와 편집",
+  "summary": "블렌더 본 렌더를 이어 배경음과 자막을 얹은 최종 영상 만들기",
+  "slides": [
+    {
+      "id": "art-6b-render-1",
+      "title": "본 렌더 · 편집 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "본 렌더",
+          "body": "샷 보드에서 문제가 없을 때만 모든 샷을 렌더해요."
+        },
+        {
+          "n": 2,
+          "head": "오래 걸리는 렌더",
+          "body": "렌더가 길어지면 Codex가 Blender를 백그라운드로 돌려요."
+        },
+        {
+          "n": 3,
+          "head": "편집",
+          "body": "샷 순서대로 잇고 배경음과 자막을 얹어 최종 영상을 만들어요."
+        },
+        {
+          "n": 4,
+          "head": "고치기",
+          "body": "어색한 샷은 표의 값만 바꿔 그 샷만 다시 렌더합니다."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "샷 보드에 문제가 없으면 모든 샷을 본 렌더해 주세요. 렌더가 오래 걸리면 Blender를 백그라운드로 실행해 주세요. 렌더한 샷을 shotlist.md 순서대로 이어 배경음과 자막을 얹은 final.mp4를 만들어 주세요. 끝나면 총 길이, 샷 수, 샷마다 렌더에 걸린 시간을 알려 주세요. 어색한 샷은 표의 값만 바꿔 그 샷만 다시 렌더해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-6b-render-2",
+      "title": "블렌더 완성 영상",
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s6b/blender-final.mp4"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "완성 영상",
+          "body": "블렌더 렌더를 그대로 이은 최종 영상이에요. 영상 생성 모델을 거치지 않습니다."
+        }
+      ]
+    }
+  ]
+}

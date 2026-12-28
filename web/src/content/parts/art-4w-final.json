@@ -1,0 +1,75 @@
+{
+  "id": "art-4w-final",
+  "title": "Remotion 최종 편집",
+  "summary": "색보정 · 로고 합성 · 배경음 정리 뒤 최종 렌더와 레퍼런스 비교",
+  "slides": [
+    {
+      "id": "art-4w-final-1",
+      "title": "Remotion 최종 편집 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "컷 순서 · 길이",
+          "body": "콘티 뷰어의 cuts.json을 그대로 씁니다."
+        },
+        {
+          "n": 2,
+          "head": "색보정",
+          "body": "전 컷에 같은 보정을 한 번 걸어 톤을 맞춰요."
+        },
+        {
+          "n": 3,
+          "head": "로고 · 배경음",
+          "body": "리본과 엔드카드에 CAFE WINTER 로고를 합성하고 배경음 끝을 자연스럽게 줄여요."
+        },
+        {
+          "n": 4,
+          "head": "비교 영상",
+          "body": "레퍼런스와 나란히 놓은 영상도 함께 렌더합니다."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "콘티 뷰어의 컷 순서 · 길이로 Remotion 최종 편집을 만들어 주세요. 색보정을 전 컷에 한 번 통일해 걸고, 리본 · 엔드카드에 CAFE WINTER 로고를 합성하고, 배경음 끝을 자연스럽게 줄여 product-ad-30s.mp4 로 렌더해 주세요. 레퍼런스와 나란히 놓은 비교 영상도 만들어 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4w-final-2",
+      "title": "최종 광고 · 레퍼런스 비교",
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s4w/final-compare.mp4"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "나란히 보기",
+          "body": "왼쪽 레퍼런스와 오른쪽 우리 광고를 같은 타임코드로 재생해요."
+        },
+        {
+          "n": 2,
+          "head": "확인할 것",
+          "body": "숏 길이, 카메라 워크, 엔드카드 위치가 레퍼런스와 맞는지 봅니다."
+        }
+      ]
+    }
+  ]
+}

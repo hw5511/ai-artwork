@@ -1,11 +1,19 @@
 {
   "step": 6,
-  "title": "6회차 Kling 4.5 로 애니메이션 스타일 영상 만들기",
+  "title": "6회차 블렌더로 영상 완성",
   "hours": "2시간",
-  "goal": "Kling 4.5를 활용한 애니메이션 스타일 영상 실습을 준비합니다.",
-  "topics": [],
-  "practice": "",
+  "goal": "Codex로 Blender에서 장면 · 재질 · 조명 · 카메라를 만들고, 블렌더 렌더를 그대로 이어 최종 영상을 완성합니다.",
+  "topics": [
+    "블렌더 연결과 완성 순서",
+    "자산 · 재질 · 조명",
+    "카메라와 샷 보드",
+    "본 렌더와 편집"
+  ],
+  "practice": "블렌더 렌더로 만든 내 작품 한 편",
   "parts": [
-    "art-6k-intro"
+    "art-6b-flow",
+    "art-6b-assets",
+    "art-6b-camera",
+    "art-6b-render"
   ]
 }
