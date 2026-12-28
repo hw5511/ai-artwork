@@ -5,7 +5,7 @@
 경로 | 담을 내용 | 슬라이드 ID
 --- | --- | ---
 web/public/shots/s4/part1-result.png | 리허설로 만든 30초 무드 필름과 콘티 뷰어 결과 화면 (리허설 결과로 교체) | art-4-reference-1
-web/public/shots/s4/analysis-result.png | 스초생 분석 HTML 화면. 상단 플레이어, 숏 리스트 행, 사운드 열이 보이게 (E:/wi-data/projects/artwork-s2/sbs207-slides/result-3-7.png 도착 시 교체, 배지 위치 재조정) | art-4-reference-7
+web/public/shots/s4/analysis-result.png | 스초생 분석 HTML 화면. 상단 플레이어, 숏 리스트 행, 사운드 열이 보이게 | art-4-reference-7
 web/public/shots/s4/treatment-reference.png | 수업 활용이 허용된 실제 연출안의 목차와 레이아웃이 보이는 페이지 | art-4-treatment-2
 web/public/shots/s4/treatment-result.png | 시연 제품 연출안의 페이지 구조, 출처가 달린 무드보드와 선택 이유 | art-4-treatment-3
 web/public/shots/s4/storyboard-sheet-and-crops.png | 강사 시트 원본 한 장과 실제 분리한 컷 PNG, 컷 번호가 대응하게 | art-4-storyboard-2
