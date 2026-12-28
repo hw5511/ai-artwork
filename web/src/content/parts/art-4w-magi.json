@@ -1,0 +1,75 @@
+{
+  "id": "art-4w-magi",
+  "title": "MAGI-2 영상 생성",
+  "summary": "움직임이 필요한 숏을 키샷과 시트 참조로 영상 만들기",
+  "slides": [
+    {
+      "id": "art-4w-magi-1",
+      "title": "MAGI-2 영상 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "대상 숏",
+          "body": "움직임이 필요한 숏만 영상으로 만들어요. 나머지는 콘티 그림과 카메라 무브로 둡니다."
+        },
+        {
+          "n": 2,
+          "head": "참조",
+          "body": "그 숏에 나오는 요소의 키샷과 sheets/의 시트를 함께 넣어요."
+        },
+        {
+          "n": 3,
+          "head": "프롬프트",
+          "body": "look.md의 룩 문장에 그 숏의 카메라 워크를 더합니다."
+        },
+        {
+          "n": 4,
+          "head": "콘티 뷰어 연결",
+          "body": "결과를 같은 숏 칸에 넣으면 재생기가 그 숏을 영상으로 틀어요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "움직임이 필요한 숏마다 그 숏에 나오는 요소의 키샷과 sheets/ 의 시트를 함께 참조로 MAGI-2 Reference to Video 영상을 만들고, 프롬프트는 look.md 룩 문장 + 그 숏의 카메라 워크로 써 주세요. 결과는 콘티 뷰어의 같은 숏 칸에 넣어 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4w-magi-2",
+      "title": "MAGI-2 결과 숏",
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s4w/magi-shot.mp4"
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "Reference to Video",
+          "body": "키샷과 시트를 참조로 만든 숏 영상이에요."
+        },
+        {
+          "n": 2,
+          "head": "다음 단계",
+          "body": "숏마다 시트와 같은지 검수한 뒤 다른 숏만 다시 만듭니다."
+        }
+      ]
+    }
+  ]
+}

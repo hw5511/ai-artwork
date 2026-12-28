@@ -1,28 +1,20 @@
 {
   "step": 4,
-  "title": "4회차 숏드라마 기획부터 완성까지",
+  "title": "4회차 윈터베리 광고 완성",
   "hours": "2시간",
-  "goal": "숏드라마를 기획하고 장면을 생성해 편집과 발표까지 진행합니다.",
+  "goal": "3회차에 만든 시트로 키 비주얼과 콘티 · 무드 필름을 만들고, MAGI-2 영상과 Remotion 편집으로 60초 광고를 완성합니다.",
   "topics": [
-    "레퍼런스·대본·장면 시트",
-    "R2V 멀티샷 제작과 검토",
-    "음향·편집·최종 출력"
+    "키 비주얼 · 무드보드",
+    "손글씨 타이포 · 배경음 · 콘티 뷰어",
+    "MAGI-2 영상 생성과 컷 검수",
+    "Remotion 최종 편집"
   ],
-  "practice": "장면 시트에서 출발해 소리와 자막을 넣은 숏드라마를 완성합니다.",
+  "practice": "윈터베리 초코 케이크 60초 광고 완성",
   "parts": [
-    "art-5-writer",
-    "art-5-reference",
-    "art-5-draft",
-    "art-5-confirm",
-    "art-5-dialogue",
-    "art-5-sheets",
-    "art-5-queue",
-    "art-6-review",
-    "art-6-repair",
-    "art-6-sound",
-    "art-6-edit",
-    "art-6-hero",
-    "art-6-export",
-    "art-6-feedback"
+    "art-4w-keyvisual",
+    "art-4w-conti",
+    "art-4w-magi",
+    "art-4w-review",
+    "art-4w-final"
   ]
 }

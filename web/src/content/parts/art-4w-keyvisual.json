@@ -1,0 +1,145 @@
+{
+  "id": "art-4w-keyvisual",
+  "title": "키 비주얼 · 무드보드",
+  "summary": "고른 후보의 키샷과 시트로 Seedream 5.5 키 비주얼 2장과 무드보드 4장 만들기",
+  "slides": [
+    {
+      "id": "art-4w-keyvisual-1",
+      "title": "키 비주얼 · 무드보드 요청",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "이어서 요청",
+          "body": "3회차에 시트까지 만든 아트웍 폴더에서 Codex 앱 입력창에 붙여 넣어요."
+        },
+        {
+          "n": 2,
+          "head": "참조 이미지",
+          "body": "인물 · 제품의 키샷과 시트, 소품 · 장소 시트를 함께 넣고 look/look.md의 룩 문장을 프롬프트에 씁니다."
+        },
+        {
+          "n": 3,
+          "head": "승인 후 생성",
+          "body": "장별 예상 크레딧과 합계가 먼저 나와요. 「승인합니다」로 답하면 생성을 시작합니다."
+        },
+        {
+          "n": 4,
+          "head": "트리트먼트 갱신",
+          "body": "끝나면 treatment/index.html의 CINEMATOGRAPHY · CASTING · 제품 매크로 쪽에 키샷과 시트가 들어가요."
+        }
+      ],
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "시트가 끝나면 Comfy CLI 스킬로 Comfy Cloud 의 Seedream 5.5 를 써서, 인물 · 제품의 키샷과 시트, 소품 · 장소 시트를 이미지 참조로 넣고 look/look.md 의 룩 문장을 프롬프트에 넣어 키샷 2장(look/keyvisual/)과 무드보드 4장(look/moodboard/)을 16:9 로 만들어 주세요. 각 장은 planning/index.html 에서 고른 숏의 레퍼런스 대표 프레임과 구도 · 조명을 맞추고, 인물이 나오는 장은 연예인 · 광고 모델급 비주얼을 유지합니다. 생성 전에 장별 예상 크레딧과 합계를 보여 주고, 제가 「승인합니다」라고 하면 실행해 주세요. 끝나면 treatment/index.html 의 CINEMATOGRAPHY · CASTING · 제품 매크로 쪽에 키샷 · 인물 시트 · 제품 시트를 추가해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4w-keyvisual-2",
+      "title": "키 비주얼 결과",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4w/keyvisual.jpg",
+        "badges": [
+          {
+            "n": 1,
+            "x": 3,
+            "y": 6
+          },
+          {
+            "n": 2,
+            "x": 53,
+            "y": 6
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "숏 1 인물",
+          "body": "젖은 창 너머의 얼굴, 클로즈업이에요. 레퍼런스 숏 1의 구도와 조명을 맞췄습니다."
+        },
+        {
+          "n": 2,
+          "head": "숏 22 제품",
+          "body": "눈 위 케이크 스탠드와 짙은 초록 리본(CAFE WINTER)입니다. 패킹샷의 기준이 돼요."
+        },
+        {
+          "n": 3,
+          "head": "저장 위치",
+          "body": "look/keyvisual/shot-01.png, shot-22.png에 16:9로 저장됩니다."
+        }
+      ]
+    },
+    {
+      "id": "art-4w-keyvisual-3",
+      "title": "무드보드 결과",
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4w/moodboard.jpg",
+        "badges": [
+          {
+            "n": 1,
+            "x": 3,
+            "y": 4
+          },
+          {
+            "n": 2,
+            "x": 53,
+            "y": 4
+          },
+          {
+            "n": 3,
+            "x": 3,
+            "y": 54
+          },
+          {
+            "n": 4,
+            "x": 53,
+            "y": 54
+          }
+        ]
+      },
+      "notes": [
+        {
+          "n": 1,
+          "head": "숏 6",
+          "body": "숲 가장자리를 가로지르는 붉은 설상차, 익스트림 롱숏이에요."
+        },
+        {
+          "n": 2,
+          "head": "숏 10",
+          "body": "차 안에서 턱을 괸 인물, 미디엄숏이에요."
+        },
+        {
+          "n": 3,
+          "head": "숏 14",
+          "body": "망원경을 든 인물의 반응, 미디엄숏이에요."
+        },
+        {
+          "n": 4,
+          "head": "숏 16",
+          "body": "딸기에서 인물의 눈으로 초점이 옮겨 가는 익스트림 클로즈업이에요."
+        }
+      ]
+    }
+  ]
+}
