@@ -1,125 +1,341 @@
 {
   "id": "art-4-treatment",
-  "title": "트리트먼트 레퍼런스와 내 연출안",
-  "summary": "15분",
+  "title": "캐스팅 · 시트 · 키샷",
+  "summary": "인물 후보를 고르고 요소별 시트와 키샷, 무드보드 만들기",
   "slides": [
     {
       "id": "art-4-treatment-1",
-      "title": "연출안 레퍼런스 위치",
+      "title": "시트란",
       "notes": [
         {
           "n": 1,
-          "head": "레이아웃",
-          "body": "Behance에서 director's treatment 또는 commercial treatment에 제품 분야를 더해 검색해요. 다른 연출안에서는 표지부터 마지막 페이지까지 순서를 보세요."
+          "head": "시트",
+          "body": "한 요소를 여러 각도로 한 장에 모은 기준 이미지예요. 칸마다 이름표를 붙입니다."
         },
         {
           "n": 2,
-          "head": "무드보드",
-          "body": "TVCF, Vimeo, Nowness에서 장면을 찾아요. ShotDeck과 FrameSet은 유료예요."
+          "head": "쓰는 이유",
+          "body": "영상 생성은 컷마다 새로 그려서 얼굴과 소품이 달라져요. 같은 시트를 참조로 넣으면 같은 대상으로 이어집니다."
+        },
+        {
+          "n": 3,
+          "head": "만드는 요소",
+          "body": "인물, 제품, 소품, 장소 네 가지예요. 2부 기획표의 필요한 시트 열에서 가져옵니다."
         }
       ],
       "template": "table",
       "columns": [
-        "찾을 것",
-        "검색처"
+        "요소",
+        "시트 칸",
+        "예시"
       ],
       "rows": [
         {
           "cells": [
-            "레이아웃",
-            "Behance · The Collective Pitch"
+            "인물 시트",
+            "정면 · 3/4 측면 · 측면 · 전신 의상",
+            "후보 1명"
           ]
         },
         {
           "cells": [
-            "레이아웃",
-            "The Betterment Society"
+            "제품 시트",
+            "정면 · 윗면 · 단면 · 조각",
+            "윈터베리 초코 케이크"
           ]
         },
         {
           "cells": [
-            "레이아웃",
-            "No Film School · WDMV"
+            "소품 시트",
+            "여러 각도",
+            "붉은 궤도형 설상차"
           ]
         },
         {
           "cells": [
-            "장면 이미지",
-            "TVCF · Vimeo · Nowness"
-          ]
-        },
-        {
-          "cells": [
-            "유료 자료",
-            "ShotDeck · FrameSet"
+            "장소 시트",
+            "여러 각도",
+            "눈 덮인 침엽수 공터 · 설상차 실내"
           ]
         }
-      ],
-      "action": {
-        "label": "실습",
-        "items": [
-          {
-            "kind": "link",
-            "href": "https://www.behance.net/search/projects?search=director%27s%20treatment",
-            "text": "Behance 연출안 검색"
-          },
-          {
-            "kind": "link",
-            "href": "https://thecollectivepitch.com/",
-            "text": "The Collective Pitch"
-          },
-          {
-            "kind": "link",
-            "href": "https://www.thebettermentsociety.com/",
-            "text": "The Betterment Society"
-          },
-          {
-            "kind": "link",
-            "href": "https://www.wedirectmusicvideos.org/",
-            "text": "WDMV 연출안 자료"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "art-4-treatment-2",
-      "title": "레퍼런스 페이지 구조",
+      "title": "키샷 · 시트 역할",
       "notes": [
         {
           "n": 1,
-          "head": "파일 준비",
-          "body": "숙제로 고른 연출안과 사용할 이미지, 출처 메모를 작업 폴더에 넣어요. 먼저 레퍼런스의 목차와 페이지 구성을 뜯어봐요."
+          "head": "키샷",
+          "body": "요소마다 기준이 되는 이미지 한 장이에요. 키샷은 Seedream으로 만듭니다."
+        },
+        {
+          "n": 2,
+          "head": "시트",
+          "body": "키샷을 참조로 Codex 자체 이미지 도구가 만들어요. 시트에는 Seedream을 쓰지 않습니다."
+        },
+        {
+          "n": 3,
+          "head": "뒤 단계 참조",
+          "body": "이미지나 영상을 만들 때는 요소마다 키샷과 시트를 함께 넣어요."
         }
       ],
-      "template": "screen",
-      "screen": {
-        "kind": "shot",
-        "src": "/shots/s4/treatment-reference.png"
-      }
+      "template": "table",
+      "columns": [
+        "구분",
+        "만드는 도구",
+        "쓰는 곳"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "키샷",
+            "Seedream 5.5 (Comfy Cloud)",
+            "시트의 기준 · 뒤 단계 참조"
+          ],
+          "highlight": true
+        },
+        {
+          "cells": [
+            "시트",
+            "Codex 자체 이미지 도구",
+            "뒤 단계 참조"
+          ],
+          "highlight": true
+        },
+        {
+          "cells": [
+            "뒤 단계 참조",
+            "키샷 + 시트",
+            "요소별 키샷 · 시트 세트"
+          ]
+        }
+      ]
     },
     {
       "id": "art-4-treatment-3",
-      "title": "내 제품 트리트먼트",
+      "title": "인물 기준",
       "notes": [
         {
           "n": 1,
-          "head": "형식부터",
-          "body": "강사가 먼저 시연해요. 같은 프롬프트의 자료와 제품을 내 것으로 바꿔 실행하세요."
+          "head": "비주얼 기준",
+          "body": "광고에 나오는 인물은 모두 연예인 · 광고 모델급 비주얼이어야 해요. 프롬프트에도 이 문장이 들어갑니다."
+        },
+        {
+          "n": 2,
+          "head": "실제 모델 분석",
+          "body": "레퍼런스 광고의 실제 모델을 기사에서 확인하고, 인상이 비슷한 배우 2명을 더해 3명을 고릅니다."
+        },
+        {
+          "n": 3,
+          "head": "섞은 인물",
+          "body": "세 배우의 특징을 섞어 새 인물 설명을 쓰고, 특정 한 사람과 똑같아지지 않게 해요."
+        },
+        {
+          "n": 4,
+          "head": "표현 방향",
+          "body": "다큐 인물이 아니라 뷰티 광고 화보처럼 정돈된 조명 · 메이크업 · 피부로 씁니다."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "단계",
+        "할 일",
+        "저장 위치"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "1",
+            "실제 모델 확인 + 비슷한 배우 2명",
+            "cast/refs/sources.md"
+          ]
+        },
+        {
+          "cells": [
+            "2",
+            "배우별 인물 사진 10장 안팎",
+            "cast/refs/<배우 이름>/"
+          ]
+        },
+        {
+          "cells": [
+            "3",
+            "섞은 인물 설명",
+            "cast/model.txt"
+          ]
+        },
+        {
+          "cells": [
+            "4",
+            "변주 3개 · 씨드림 후보 3명",
+            "cast/candidates/"
+          ],
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "id": "art-4-treatment-4",
+      "title": "캐스팅 · 제품 레퍼런스 요청 3-A",
+      "notes": [
+        {
+          "n": 1,
+          "head": "한 번에 요청",
+          "body": "Codex 앱 입력창에 붙여 넣어요. 배우 조사, 섞은 인물 설명, 후보 3명, 제품 사진 수집이 이어집니다."
+        },
+        {
+          "n": 2,
+          "head": "승인 후 생성",
+          "body": "후보를 만들기 전에 장별 예상 크레딧과 합계가 나와요. 「승인합니다」라고 답하면 실행됩니다."
+        },
+        {
+          "n": 3,
+          "head": "먼저 필요한 것",
+          "body": "2부의 planning, treatment, look 폴더가 같은 작업 폴더에 있어야 해요."
         }
       ],
       "template": "screen",
       "screen": {
         "kind": "shot",
-        "src": "/shots/s4/treatment-result.png"
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
       },
       "action": {
         "label": "실습",
         "items": [
           {
             "kind": "copy",
-            "value": "작업 폴더의 연출안 참고 파일부터 읽고 목차, 페이지마다 담긴 정보, 이미지와 글의 배치 패턴을 표로 정리해 주세요. planning.md와 ad-breakdown.md를 참고해 내 제품의 30초 광고 트리트먼트를 그 형식대로 treatment.md에 작성해 주세요. 무드보드에 이미지를 새로 만들거나 찾지 말고, 제가 제공한 이미지에만 출처를 붙여 넣어 주세요. 각 장면, 조명, 색, 소리를 선택한 이유는 각각 한 줄씩 적고 출처를 모르면 확인 요청을 남겨 주세요."
+            "value": "planning/index.html 의 「필요한 시트」 열과 treatment/index.html 의 CASTING 쪽을 바탕으로 캐스팅과 제품 레퍼런스를 준비해 주세요. 이 광고에 나오는 인물은 모두 연예인 · 광고 모델급 비주얼이어야 합니다.\n먼저 브라우저 도구로 레퍼런스 광고(ref/ad.mp4, 투썸플레이스 「겨울은 스초생, 스초생은 지금」)의 실제 모델이 누구인지 기사에서 확인하고, 그 배우와 인상이 비슷한 한국 여배우 2명을 더해 모두 3명을 고릅니다. Pinterest 에서 배우마다 정면 · 측면 인물 사진을 10장 안팎 모아 cast/refs/<배우 이름>/ 에 저장하고 출처를 cast/refs/sources.md 에 적어 주세요.\n사진을 보고 얼굴형 · 눈매 · 코와 입매 · 피부 표현 · 메이크업 · 헤어 · 분위기를 분석해, 세 배우의 특징을 섞은 새 인물 설명을 cast/model.txt 에 씁니다. 특정 한 사람과 똑같아지지 않게 섞되, 다큐 인물처럼 모공 · 비대칭 · 생활감을 강조하지 말고 뷰티 광고 화보처럼 정돈된 조명 · 메이크업 · 피부 표현으로 씁니다.\n그다음 model.txt 를 바탕으로 변주를 조금씩 준 프롬프트 3개(섞는 비율 · 얼굴형 · 눈매 · 헤어를 조금씩 다르게)를 써서, Comfy CLI 스킬로 Comfy Cloud 의 Seedream 5.5 를 써서 1024 × 1024 정면 상반신 캐스팅 후보 3명을 cast/candidates/ 에 만들어 주세요. 의상은 갈색 털모자 · 버건디 코트 · 보라 니트이고, 조명과 색은 look/look.md 의 룩 문장을 따릅니다. cast/index.html 에 세 후보를 나란히 놓고 각 후보의 변주를 한 줄씩 적어 주세요. 생성 전에 장별 예상 크레딧과 합계를 보여 주고, 제가 「승인합니다」라고 하면 실행해 주세요.\n같은 때 브라우저 도구로 윈터베리 초코 케이크와 가장 비슷한 실제 딸기 초코 생크림 홀케이크 제품 사진(정면 · 윗면 · 단면 · 조각)을 찾아 refs/product/ 에 저장하고 출처를 refs/product/sources.md 에 적어 주세요. 「윈터베리」는 실제 열매 이름이기도 하니 검색어는 「딸기 초코 생크림 홀케이크」로 쓰고 열매 사진은 모으지 않습니다."
           }
         ]
+      }
+    },
+    {
+      "id": "art-4-treatment-5",
+      "title": "캐스팅 후보 결과 3-A",
+      "notes": [
+        {
+          "n": 1,
+          "head": "후보 1",
+          "body": "단발, 날카로운 눈매입니다."
+        },
+        {
+          "n": 2,
+          "head": "후보 2",
+          "body": "둥근 얼굴, C컬입니다."
+        },
+        {
+          "n": 3,
+          "head": "후보 3",
+          "body": "갸름한 얼굴, 느슨한 웨이브입니다."
+        },
+        {
+          "n": 4,
+          "head": "참조 배우",
+          "body": "레퍼런스 광고의 실제 모델 박규영(경향신문 스포츠 2025-11-17 기사)과 김태리, 전여빈을 섞었어요. 한 명을 골라 「후보 N번」으로 답합니다."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/cast-candidates.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 2,
+            "y": 4
+          },
+          {
+            "n": 2,
+            "x": 35,
+            "y": 4
+          },
+          {
+            "n": 3,
+            "x": 68,
+            "y": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4-treatment-6",
+      "title": "시트 · 키샷 · 무드보드 요청 3-B",
+      "notes": [
+        {
+          "n": 1,
+          "head": "후보 선택",
+          "body": "첫 줄의 「후보 N번」을 고른 번호로 바꿔 보내요. 그 이미지가 인물 키샷이 됩니다."
+        },
+        {
+          "n": 2,
+          "head": "제품 키샷",
+          "body": "2부에서 만든 윈터베리 케이크 이미지, 곧 treatment 표지 이미지입니다."
+        },
+        {
+          "n": 3,
+          "head": "만들어지는 것",
+          "body": "인물 · 제품 · 소품 · 장소 시트, 키샷 2장, 무드보드 4장이에요."
+        },
+        {
+          "n": 4,
+          "head": "승인 후 생성",
+          "body": "Seedream 단계 앞에 장별 예상 크레딧과 합계가 나옵니다."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/prompt-pasted.png",
+        "badges": [
+          {
+            "n": 1,
+            "x": 50,
+            "y": 50
+          }
+        ]
+      },
+      "action": {
+        "label": "실습",
+        "items": [
+          {
+            "kind": "copy",
+            "value": "cast/candidates/ 에서 「후보 N번」으로 하겠습니다. 이 후보 이미지가 인물 키샷이고, 2부에서 만든 윈터베리 케이크 이미지(treatment 표지 이미지)가 제품 키샷입니다. 이 광고에 나오는 인물은 모두 연예인 · 광고 모델급 비주얼이어야 합니다.\nplanning/index.html 의 「필요한 시트」 열에 나온 요소마다 Codex 자체 이미지 생성 도구로 시트를 만들어 sheets/ 에 저장해 주세요.\n- 인물 시트: 인물 키샷을 참조로 같은 얼굴 · 헤어 · 메이크업을 유지한 채 정면 · 3/4 측면 · 측면 얼굴과 전신 의상(갈색 털모자 · 버건디 코트 · 보라 니트)을 한 장에 칸을 나눠 만듭니다.\n- 제품 시트: 제품 키샷과 refs/product/ 의 실제 사진을 참조로 정면 · 윗면 · 단면 · 조각을 한 장에 만들고, 둘레에 짙은 초록 리본 띠(흰 글씨 CAFE WINTER)를 두릅니다.\n- 소품 시트(붉은 궤도형 설상차)와 장소 시트(눈 덮인 침엽수 공터 · 설상차 실내): 레퍼런스 대표 프레임(analysis/frames)을 보고 같은 대상이 여러 각도에서 일관되게 보이도록 만듭니다.\n시트마다 칸에 이름표를 붙이고, sheets/index.html 에 키샷과 시트를 나란히 보여 주세요. 뒤 단계에서 이미지나 영상을 만들 때 참조로는 요소마다 키샷과 시트를 함께 넣습니다.\n시트가 끝나면 Comfy CLI 스킬로 Comfy Cloud 의 Seedream 5.5 를 써서, 인물 · 제품의 키샷과 시트, 소품 · 장소 시트를 이미지 참조로 넣고 look/look.md 의 룩 문장을 프롬프트에 넣어 키샷 2장(look/keyvisual/)과 무드보드 4장(look/moodboard/)을 16:9 로 만들어 주세요. 각 장은 planning/index.html 에서 고른 숏의 레퍼런스 대표 프레임과 구도 · 조명을 맞추고, 인물이 나오는 장은 연예인 · 광고 모델급 비주얼을 유지합니다. 생성 전에 장별 예상 크레딧과 합계를 보여 주고, 제가 「승인합니다」라고 하면 실행해 주세요. 끝나면 treatment/index.html 의 CINEMATOGRAPHY · CASTING · 제품 매크로 쪽에 키샷 · 인물 시트 · 제품 시트를 추가해 주세요."
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-4-treatment-7",
+      "title": "시트 · 키샷 결과 3-B",
+      "notes": [
+        {
+          "n": "!",
+          "head": "리허설 후 채움",
+          "body": "샘플 화면입니다. 리허설이 끝나면 sheets/index.html 결과 화면으로 교체합니다."
+        },
+        {
+          "n": 1,
+          "head": "시트와 키샷",
+          "body": "인물 · 제품 · 소품 · 장소 시트가 키샷과 나란히 놓여요."
+        },
+        {
+          "n": 2,
+          "head": "키샷 2장 · 무드보드 4장",
+          "body": "look/keyvisual/ 과 look/moodboard/ 에 16:9로 저장됩니다."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "shot",
+        "src": "/shots/s4/part3-sheets.png"
       }
     }
   ]
