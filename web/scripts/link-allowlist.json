@@ -28,5 +28,10 @@
     "url": "https://lbbonline.com/",
     "reason": "봇 방어벽 — 서버 요청은 403, 실제 브라우저로는 정상 열림 (로그인 없음)",
     "checked": "2026-12-28 유키"
+  },
+  {
+    "url": "https://www.behance.net/gallery/68811023/Directors-Treatment-TV-Commercial-Muller",
+    "reason": "봇 방어벽 — 서버 요청은 403, 로그인 없는 실제 브라우저로는 정상 열림",
+    "checked": "2026-12-28 유키"
   }
 ]
