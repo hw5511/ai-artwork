@@ -169,11 +169,6 @@
           "n": 2,
           "head": "엔드카드",
           "body": "숏 19 · 20 · 22에 assets/typo의 손글씨 PNG가 들어갑니다."
-        },
-        {
-          "n": "!",
-          "head": "현재 화면",
-          "body": "지금 화면은 이미지 생성 버전입니다. 콜라주 버전으로 다시 만든 뒤 교체합니다."
         }
       ]
     },
@@ -183,7 +178,7 @@
       "template": "screen",
       "screen": {
         "kind": "video",
-        "src": "/shots/s4/moodfilm.mp4",
+        "src": "/shots/s4w/moodfilm.mp4",
         "poster": "/shots/s4w/moodfilm-poster.jpg"
       },
       "notes": [
@@ -201,11 +196,6 @@
           "n": 3,
           "head": "숏 사이",
           "body": "레퍼런스의 트랜지션(컷 · 디졸브)을 따라요."
-        },
-        {
-          "n": "!",
-          "head": "현재 화면",
-          "body": "지금 화면은 이미지 생성 버전입니다. 콜라주 버전으로 다시 렌더링한 뒤 교체합니다."
         }
       ]
     }
