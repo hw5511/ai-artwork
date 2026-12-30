@@ -15,16 +15,18 @@
 
 결과 장의 그림은 12-28 리허설 결과(`rehearsal-1228/아트웍-3회차/`)에서 가져왔습니다. 수업 결과물을 받으면 교체합니다.
 
+## 4회차 결과 화면 (12-30)
+
+MAGI-2 Reference to Video 로 6 · 14 · 16번 숏을 만들어 채웠습니다(4초 요청, 1080p). magi-shot.mp4 = 16번 숏, cut-audit.png = 시트 대조 판정,
+final-compare.mp4 = 레퍼런스와 60초 비교. 비교 영상의 오른쪽은 세 숏만 영상이고 나머지 19개 숏은 콘티 그림에 카메라 움직임을 준 것입니다.
+
 ## 그림 없음 (리허설 결과가 아직 없는 화면)
 
-리허설이 무드 필름까지만 진행돼서 아래 화면은 결과가 없습니다. 뷰어에는 「화면 자료 준비 중」으로 보입니다.
+아래 화면은 아직 결과가 없습니다. 뷰어에는 「화면 자료 준비 중」으로 보입니다.
 
 | 경로 | 담을 화면 | 슬라이드 |
 | --- | --- | --- |
-| web/public/shots/s4w/magi-shot.mp4 | MAGI-2 Reference to Video 결과 숏 하나 | art-4w-magi-2 |
-| web/public/shots/s4w/cut-audit.png | footage 컷과 시트를 대조한 판정 표 | art-4w-review-2 |
 | web/public/shots/s4w/regen-before-after.png | 다시 만든 컷의 교체 전후 비교 | art-4w-review-3 |
-| web/public/shots/s4w/final-compare.mp4 | Remotion 최종본과 레퍼런스 비교 영상 | art-4w-final-2 |
 | web/public/shots/s5k/kling45-draft.mp4 | Kling 4.5 480p 초안 | art-5k-kling-3 |
 | web/public/shots/s6b/blender-connect.png | Blender 연결 뒤 장면 물체 목록 요약 | art-6b-flow-3 |
 | web/public/shots/s6b/scene-build.png | 장면 정면 · 위 · 카메라 시점 렌더 세 장 | art-6b-assets-2 |
