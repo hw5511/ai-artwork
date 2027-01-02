@@ -15,4 +15,3 @@ web/public/shots/s5/character-sheet.png | 강사 시연의 두 인물 시트와 
 web/public/shots/s5/location-sheet.png | 같은 카페의 배치를 유지한 방향별 장소 시트와 낱장 | art-5-sheets-3
 web/public/shots/s5/prop-sheet.png | 계약서 등 확정 소품의 실제 시트와 잘라 낸 낱장 | art-5-sheets-4
 web/public/shots/s5/r2v-scene-sets.png | 장면별 인물·장소·소품 파일과 컷 순서가 매칭된 실제 Codex 작업 결과 | art-5-queue-2
-web/public/shots/s5/comfy-r2v-queue.png | Comfy Cloud에서 여러 장면의 멀티샷 작업 ID와 대기·실행 상태가 보이는 실제 화면 | art-5-queue-3
