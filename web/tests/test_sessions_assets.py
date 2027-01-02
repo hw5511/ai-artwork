@@ -76,7 +76,7 @@ def test_toc_matches_parts():
         4: ["art-4w-keyvisual", "art-4w-conti", "art-4w-magi", "art-4w-review", "art-4w-final"],
         5: ["art-5-reference", "art-5-draft", "art-5-sheets", "art-5-queue", "art-6-review", "art-6-repair",
             "art-6-edit", "art-5k-sheets", "art-5k-minimax", "art-5k-kling",
-            "art-5k-edit"],
+            "art-5k-edit", "art-5-srs"],
         6: ["art-6b-flow", "art-6b-assets", "art-6b-camera", "art-6b-render"],
     }
     used = {}
