@@ -1,0 +1,85 @@
+{
+  "id": "art-5k-edit",
+  "title": "애니 PV 편집",
+  "summary": "5분",
+  "slides": [
+    {
+      "id": "art-5k-edit-1",
+      "title": "AI 기본 편집 결과",
+      "notes": [
+        {
+          "n": 1,
+          "head": "AI의 몫",
+          "body": "영상 소스를 만들고 컷, 전환, 글자 배치까지 기본 편집을 해요. 이 15초 영상은 Kling 4.5 소스를 Codex가 Remotion으로 편집한 결과예요."
+        },
+        {
+          "n": 2,
+          "head": "사람의 몫",
+          "body": "카피 문구, 효과음, VFX 같은 세밀한 편집 지시는 사람이 해요."
+        }
+      ],
+      "template": "screen",
+      "screen": {
+        "kind": "video",
+        "src": "/shots/s5k-edit/pv-remotion.mp4",
+        "poster": "/shots/s5k-edit/pv-poster.jpg"
+      }
+    },
+    {
+      "id": "art-5k-edit-2",
+      "title": "편집 역할 분담",
+      "notes": [
+        {
+          "n": 1,
+          "head": "재지시 항목",
+          "body": "결과를 보고 초반 카피 문구와 효과음부터 내 의도에 맞게 구체적으로 다시 시켜요."
+        }
+      ],
+      "template": "table",
+      "columns": [
+        "작업",
+        "담당"
+      ],
+      "rows": [
+        { "cells": ["영상 소스", "AI"] },
+        { "cells": ["컷·전환 기본 편집", "AI"] },
+        { "cells": ["카피 문구", "사람"], "highlight": true },
+        { "cells": ["효과음", "사람"], "highlight": true },
+        { "cells": ["VFX", "사람"], "highlight": true }
+      ]
+    },
+    {
+      "id": "art-5k-edit-3",
+      "title": "흑백 전환 연출",
+      "notes": [
+        {
+          "n": 1,
+          "head": "타격 직전",
+          "body": "색이 있는 화면에서 못이 고래의 눈으로 떨어져요."
+        },
+        {
+          "n": 2,
+          "head": "타격 순간",
+          "body": "화면을 흑백으로 뒤집고 음악을 멈춰요. 언제 무엇을 바꿀지 시각으로 정해 지시해요."
+        }
+      ],
+      "template": "compare",
+      "left": {
+        "label": "전환 전",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s5k-edit/pv-color.jpg",
+          "badges": [{ "n": 1, "x": 6, "y": 8 }]
+        }
+      },
+      "right": {
+        "label": "흑백 전환",
+        "screen": {
+          "kind": "shot",
+          "src": "/shots/s5k-edit/pv-bw.jpg",
+          "badges": [{ "n": 2, "x": 6, "y": 8 }]
+        }
+      }
+    }
+  ]
+}
