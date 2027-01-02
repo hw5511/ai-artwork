@@ -27,7 +27,6 @@ final-compare.mp4 = 레퍼런스와 60초 비교. 비교 영상의 오른쪽은 
 | 경로 | 담을 화면 | 슬라이드 |
 | --- | --- | --- |
 | web/public/shots/s4w/regen-before-after.png | 다시 만든 컷의 교체 전후 비교 | art-4w-review-3 |
-| web/public/shots/s5k/kling45-draft.mp4 | Kling 4.5 480p 초안 | art-5k-kling-3 |
 | web/public/shots/s6b/blender-connect.png | Blender 연결 뒤 장면 물체 목록 요약 | art-6b-flow-3 |
 | web/public/shots/s6b/scene-build.png | 장면 정면 · 위 · 카메라 시점 렌더 세 장 | art-6b-assets-2 |
 | web/public/shots/s6b/shot-board.png | 샷마다 가운데 프레임을 모은 shot_board.png | art-6b-camera-2 |
