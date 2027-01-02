@@ -75,7 +75,8 @@ def test_toc_matches_parts():
     expected = {
         4: ["art-4w-keyvisual", "art-4w-conti", "art-4w-magi", "art-4w-review", "art-4w-final"],
         5: ["art-5-reference", "art-5-draft", "art-5-sheets", "art-5-queue", "art-6-review", "art-6-repair",
-            "art-6-edit", "art-5k-style", "art-5k-kling"],
+            "art-6-edit", "art-5k-sheets", "art-5k-minimax", "art-5k-kling",
+            "art-5k-edit"],
         6: ["art-6b-flow", "art-6b-assets", "art-6b-camera", "art-6b-render"],
     }
     used = {}
@@ -117,6 +118,22 @@ MEASURED = {
     "19": "rehearsal-1228 conti/boards/shot-19.jpg (손글씨 타이포)",
     "20": "rehearsal-1228 conti/boards/shot-20.jpg (손글씨 타이포)",
     "480": "PR #33 art-6k-kling 프롬프트 원문 (Kling 4.5 480p 초안)",
+    # Session 5 animation parts (SBS-240). Balance differences, job times and ffprobe values are in the SBS-234 rehearsal record.
+    "21": "SBS-232 시트 2장 잔액 차 21 · SBS-234 키샷 2장 11 + 10",
+    "168": "SBS-234 MiniMax H3 잔액 차 1,953 -> 1,785",
+    "163": "SBS-234 Kling 합계 1,163 = 11 + 10 + 201 + 198 + 743 (검사식이 「Kling 1」을 제품명으로 떼고 남은 값)",
+    "399": "SBS-234 Kling 초안 2개 201 + 198",
+    "743": "SBS-234 Draft to Final 잔액 차 2,696 -> 1,953",
+    "400": "SBS-234 MiniMax 지시문의 크레딧 상한",
+    "243": "SBS-234 MiniMax 지시문의 프레임 수",
+    "1344": "SBS-234 source_minimax.mp4 ffprobe 1344x768",
+    "768": "SBS-234 source_minimax.mp4 ffprobe 1344x768",
+    "5.75": "SBS-234 MiniMax 눈 컷 시각 (ffmpeg scene 0.25)",
+    "7.5": "SBS-234 Kling 낙하 컷 시각 (ffmpeg scene 0.25)",
+    "3.5": "SBS-234 Kling 육안 확인 구간 2.0~3.5초",
+    "23": "SBS-234 Kling 초안 1 제출 -> 완료 9분 23초",
+    "211": "Comfy Cloud 요금 환산 1달러 = 211크레딧 (잔액 8.46달러 = 1,785크레딧)",
+    "1,470": "SBS-240 환율 가정 1달러 1,470원",
 }
 
 

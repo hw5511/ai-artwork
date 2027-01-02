@@ -2,14 +2,15 @@
   "step": 5,
   "title": "5회차 숏드라마와 Kling 4.5 애니메이션",
   "hours": "2시간",
-  "goal": "숏드라마 1화를 짧게 기획해 R2V로 만들고 편집한 뒤, Kling 4.5로 애니메이션 스타일 영상을 만듭니다.",
+  "goal": "숏드라마 1화를 짧게 기획해 R2V로 만들고 편집한 뒤, Seedream 시트로 MiniMax와 Kling 4.5 애니메이션을 만들어 비교합니다.",
   "topics": [
     "1화 분석 · 대본 · 시트",
     "R2V 멀티샷과 문제 컷 교체",
     "Remotion 편집",
-    "Kling 4.5 애니메이션 스타일"
+    "Seedream 시트와 키샷",
+    "MiniMax H3 · Kling 4.5 애니메이션"
   ],
-  "practice": "짧은 숏드라마 1화와 15초 애니메이션 초안",
+  "practice": "짧은 숏드라마 1화와 10초 애니메이션",
   "parts": [
     "art-5-reference",
     "art-5-draft",
@@ -18,7 +19,8 @@
     "art-6-review",
     "art-6-repair",
     "art-6-edit",
-    "art-5k-style",
+    "art-5k-sheets",
+    "art-5k-minimax",
     "art-5k-kling",
     "art-5k-edit"
   ]
